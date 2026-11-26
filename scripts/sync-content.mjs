@@ -396,7 +396,11 @@ function parseEssayMarkdown(filePath, slug, sourceRepo, sourceFile, chapterSlugM
     return `<blockquote>${inner}</blockquote>\n`;
   };
 
-  const html = marked.parse(bodyMd, { renderer, gfm: true, breaks: false });
+  let html = marked.parse(bodyMd, { renderer, gfm: true, breaks: false });
+  html = html.replace(
+    /https:\/\/quangpao\.github\.io\/HowToLiveBetter\/\?legal=1/g,
+    '/#tim-phap-luat-vn'
+  );
   const words = stripMarkdownToText(bodyMd).split(/\s+/).length;
   const readingMinutes = Math.max(3, Math.round(words / 210));
 
@@ -609,14 +613,17 @@ function main() {
     };
     fs.writeFileSync(path.join(DATA_DIR, 'meta.json'), JSON.stringify(meta, null, 2));
 
-    // Build compact client-side search index with accent-stripped fields
+    // Build compact client-side search index with accent-stripped fields & ranking hints
     const searchItems = [
       ...chapters.map((ch) => ({
         t: 'c',
         id: ch.slug,
+        ch: ch.num,
         title: `${ch.num}. ${ch.title}`,
         sub: `${ch.entriesCount} lời khuyên · ~${ch.readingMinutes} phút đọc`,
         url: `/chuong/${ch.slug}`,
+        tl: `${ch.num}. ${ch.title}`.toLowerCase(),
+        tn: normalizeVi(`${ch.num} ${ch.title}`),
         n: normalizeVi(`${ch.num} ${ch.title}`),
       })),
       ...essays.map((es) => ({
@@ -625,18 +632,25 @@ function main() {
         title: es.title,
         sub: `Chuyên đề dài · ~${es.readingMinutes} phút đọc`,
         url: `/chuyen-de/${es.slug}`,
+        tl: String(es.title || '').toLowerCase(),
+        tn: normalizeVi(es.title),
         n: normalizeVi(`${es.title} ${es.headings.map((h) => h.text).join(' ')}`),
       })),
       ...chapters.flatMap((ch) =>
         ch.entries.map((e) => ({
           t: 'i',
           id: e.id,
+          ch: ch.num,
           title: e.title,
           sub: `Ch.${ch.num} · Hạng ${e.grade}${e.tags?.money === '0' ? ' · 0đ' : ''}`,
           plain: stripMarkdownToText(e.plain).slice(0, 160),
           url: `/chuong/${ch.slug}#${e.id}`,
           g: e.grade,
           m: e.tags?.money || '',
+          b: e.tags?.benefit || '',
+          l: e.vnLaw ? 1 : 0,
+          tl: String(e.title || '').toLowerCase(),
+          tn: normalizeVi(e.title),
           n: normalizeVi(`${e.title} ${stripMarkdownToText(e.plain)} ${stripMarkdownToText(e.vnLaw)}`),
         }))
       ),

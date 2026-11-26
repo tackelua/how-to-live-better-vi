@@ -1,0 +1,460 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import chapters from '@/data/chapters.json';
+import essays from '@/data/essays.json';
+import pillars from '@/data/pillars.json';
+import meta from '@/data/meta.json';
+import { withBase } from '@/lib/paths';
+
+const baseUrl = withBase('/');
+const chapterByNum = new Map(chapters.map((c) => [c.num, c]));
+const pillarChapterIds = pillars.map((p) => {
+  const entryIds = p.chapters.flatMap((num) => chapterByNum.get(num)?.entries.map((e) => e.id) || []);
+  return {
+    id: p.id,
+    shortName: p.shortName,
+    name: p.name,
+    total: entryIds.length,
+    entryIds,
+  };
+});
+const essayTotals = essays.map((e) => ({
+  slug: e.slug,
+  title: e.title,
+}));
+---
+
+<BaseLayout
+  title="Sổ tay của tôi · Sống Đáng Giá"
+  description="Quản lý các lời khuyên bạn đã lưu đọc sau, tiến độ 785 mục đã áp dụng theo 6 trụ cột và checklist chuyên đề. Lưu hoàn toàn cục bộ trên thiết bị."
+>
+  <div class="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-12">
+    <header class="border-b border-[var(--border)] pb-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-5">
+        <div class="max-w-2xl">
+          <h1 class="font-display text-3xl sm:text-5xl font-semibold tracking-tight text-[var(--ink)] leading-tight">
+            Sổ tay cá nhân của bạn
+          </h1>
+          <p class="mt-3 text-base text-[var(--ink-secondary)] leading-relaxed">
+            Mọi mục <strong>Lưu sau</strong>, <strong>Đã làm</strong> và tiến độ checklist đều lưu cục bộ ngay trên trình duyệt này — không tài khoản, không gửi lên máy chủ.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2 shrink-0">
+          <button
+            type="button"
+            id="saved-copy-md"
+            class="min-h-[42px] rounded-lg border border-[var(--border-strong)] bg-[var(--surface)] px-3.5 py-2 text-xs font-medium text-[var(--ink)] hover:border-[var(--accent)] cursor-pointer"
+          >
+            Chép Markdown
+          </button>
+          <button
+            type="button"
+            id="saved-export-json"
+            class="min-h-[42px] rounded-lg border border-[var(--border-strong)] bg-[var(--surface)] px-3.5 py-2 text-xs font-medium text-[var(--ink)] hover:border-[var(--accent)] cursor-pointer"
+          >
+            Xuất JSON
+          </button>
+          <label class="min-h-[42px] inline-flex items-center rounded-lg bg-[var(--accent)] px-3.5 py-2 text-xs font-medium text-[var(--accent-ink)] hover:bg-[var(--accent-hover)] cursor-pointer">
+            <span>Nhập JSON</span>
+            <input type="file" id="saved-import-file" accept=".json,application/json" class="sr-only" />
+          </label>
+        </div>
+      </div>
+
+      <!-- Global Stats Strip -->
+      <div class="mt-6 grid grid-cols-2 sm:grid-cols-4 gap-3">
+        <div class="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4">
+          <div id="stat-bookmarks" class="font-mono-num text-2xl font-semibold text-[var(--amber)]">0</div>
+          <div class="text-xs text-[var(--ink-muted)] mt-0.5">Mục đã lưu đọc sau</div>
+        </div>
+        <div class="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4">
+          <div id="stat-done" class="font-mono-num text-2xl font-semibold text-[var(--grade-a)]">0</div>
+          <div class="text-xs text-[var(--ink-muted)] mt-0.5">Trên {meta.counts.entries} mục đã làm</div>
+        </div>
+        <div class="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4">
+          <div id="stat-pct" class="font-mono-num text-2xl font-semibold text-[var(--accent)]">0%</div>
+          <div class="text-xs text-[var(--ink-muted)] mt-0.5">Tiến độ toàn cẩm nang</div>
+        </div>
+        <div class="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4">
+          <div id="stat-checklists" class="font-mono-num text-2xl font-semibold text-[var(--ink)]">0</div>
+          <div class="text-xs text-[var(--ink-muted)] mt-0.5">Bước chuyên đề đã tick</div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Resume Last Read Card -->
+    <div id="saved-resume-box" hidden class="mt-6 rounded-xl border border-[var(--accent-border)] bg-[var(--accent-soft)] p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+      <div>
+        <span class="font-mono-num text-[11px] font-semibold text-[var(--accent)]">ĐANG ĐỌC DỞ GẦN ĐÂY</span>
+        <p id="saved-resume-title" class="mt-1 text-base font-semibold text-[var(--ink)]"></p>
+      </div>
+      <a
+        id="saved-resume-cta"
+        href={withBase('/')}
+        class="inline-flex min-h-[42px] shrink-0 items-center justify-center rounded-lg bg-[var(--accent)] px-4 py-2 text-xs font-semibold text-[var(--accent-ink)] no-underline hover:bg-[var(--accent-hover)]"
+      >
+        Đọc tiếp ngay →
+      </a>
+    </div>
+
+    <!-- Tabs -->
+    <div class="mt-8 flex flex-nowrap items-center gap-2 overflow-x-auto no-scrollbar border-b border-[var(--border)] pb-3" role="tablist">
+      <button type="button" data-saved-tab="bookmarks" class="saved-tab-btn whitespace-nowrap min-h-[42px] rounded-lg px-4 py-2 text-sm font-medium bg-[var(--accent)] text-[var(--accent-ink)] cursor-pointer">
+        Đã lưu đọc sau (<span id="tab-cnt-bm">0</span>)
+      </button>
+      <button type="button" data-saved-tab="progress" class="saved-tab-btn whitespace-nowrap min-h-[42px] rounded-lg border border-[var(--border-strong)] bg-[var(--surface)] px-4 py-2 text-sm font-medium text-[var(--ink-secondary)] cursor-pointer">
+        Tiến độ đã làm (<span id="tab-cnt-done">0</span>)
+      </button>
+      <button type="button" data-saved-tab="pillars" class="saved-tab-btn whitespace-nowrap min-h-[42px] rounded-lg border border-[var(--border-strong)] bg-[var(--surface)] px-4 py-2 text-sm font-medium text-[var(--ink-secondary)] cursor-pointer">
+        6 Trụ cột &amp; Chuyên đề
+      </button>
+    </div>
+
+    <!-- Panel 1: Bookmarks -->
+    <section id="panel-bookmarks" class="mt-6 space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <input
+          id="bm-filter-input"
+          type="search"
+          placeholder="Lọc nhanh trong các mục bạn đã lưu..."
+          class="w-full sm:max-w-sm rounded-lg border border-[var(--border-strong)] bg-[var(--surface)] px-3.5 py-2.5 text-sm text-[var(--ink)] placeholder:text-[var(--ink-muted)]"
+        />
+      </div>
+      <div id="bm-list" class="grid gap-4 md:grid-cols-2"></div>
+    </section>
+
+    <!-- Panel 2: Completed Items -->
+    <section id="panel-progress" hidden class="mt-6 space-y-4">
+      <div id="done-list" class="grid gap-4 md:grid-cols-2"></div>
+    </section>
+
+    <!-- Panel 3: 6 Pillars Progress & Essay Checklists -->
+    <section id="panel-pillars" hidden class="mt-6 space-y-8">
+      <div>
+        <h2 class="font-display text-2xl font-semibold text-[var(--ink)] mb-4">Tiến độ theo 6 trụ cột cuộc sống</h2>
+        <div id="pillar-progress-grid" class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {pillarChapterIds.map((p) => (
+            <div class="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4">
+              <div class="flex items-baseline justify-between gap-2">
+                <span class="text-sm font-semibold text-[var(--ink)]">{p.name}</span>
+                <span data-pillar-count={p.id} class="font-mono-num text-xs text-[var(--accent)]">0 / {p.total}</span>
+              </div>
+              <div class="mt-2.5 h-1.5 w-full overflow-hidden rounded-full bg-[var(--surface-muted)]">
+                <div data-pillar-bar={p.id} class="h-full w-0 bg-[var(--accent)] transition-[width] duration-200"></div>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <div>
+        <h2 class="font-display text-2xl font-semibold text-[var(--ink)] mb-4">Tiến độ Checklist 10 bài chuyên đề</h2>
+        <div id="essay-checklists-summary" class="grid gap-3 sm:grid-cols-2"></div>
+      </div>
+    </section>
+  </div>
+</BaseLayout>
+
+<script id="htlb-saved-meta" type="application/json" set:html={JSON.stringify({ pillarChapterIds, essayTotals, totalEntries: meta.counts.entries })} />
+
+<script define:vars={{ searchIndexUrl: withBase('/search-index.json'), baseUrl }}>
+  window.__HTLB_SAVED_CONF__ = { searchIndexUrl, baseUrl };
+</script>
+
+<script>
+  import {
+    getStoredBookmarks,
+    toggleBookmark,
+    getStoredProgress,
+    toggleEntryProgress,
+    getLastRead,
+    getEssayChecks,
+    exportAllUserData,
+    importAllUserData,
+    showToast,
+  } from '@/lib/storage';
+
+  function normalizeClient(s: string): string {
+    return String(s || '')
+      .toLowerCase()
+      .replace(/đ/g, 'd')
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '');
+  }
+
+  function joinUrl(base: string, p: string): string {
+    const clean = base.endsWith('/') ? base.slice(0, -1) : base;
+    return `${clean}${p}`;
+  }
+
+  async function initSavedPage() {
+    const conf = (window as any).__HTLB_SAVED_CONF__;
+    const metaEl = document.getElementById('htlb-saved-meta');
+    if (!conf || !metaEl) return;
+    const savedMeta = JSON.parse(metaEl.textContent || '{}');
+
+    let indexItems: any[] = window.__HTLB_SEARCH_INDEX__ || [];
+    if (indexItems.length === 0) {
+      try {
+        const res = await fetch(conf.searchIndexUrl);
+        indexItems = await res.json();
+        window.__HTLB_SEARCH_INDEX__ = indexItems;
+      } catch {
+        indexItems = [];
+      }
+    }
+
+    const entryById = new Map<string, any>();
+    for (const item of indexItems) {
+      if (item.t === 'i') entryById.set(item.id, item);
+    }
+
+    let currentTab = 'bookmarks';
+    const bmFilterInput = document.getElementById('bm-filter-input') as HTMLInputElement | null;
+
+    function escapeHtml(s: string): string {
+      return String(s || '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c] || c));
+    }
+
+    function render() {
+      const bookmarks = getStoredBookmarks();
+      const progress = getStoredProgress();
+      const essayChecks = getEssayChecks() as Record<string, Record<string, boolean>>;
+      const lastRead = getLastRead();
+
+      const bmIds = Object.keys(bookmarks).sort((a, b) => (bookmarks[b] || 0) - (bookmarks[a] || 0));
+      const doneIds = Object.keys(progress).filter((id) => progress[id]);
+
+      let totalCheckedSteps = 0;
+      for (const slug of Object.keys(essayChecks)) {
+        totalCheckedSteps += Object.keys(essayChecks[slug] || {}).length;
+      }
+
+      document.getElementById('stat-bookmarks')!.textContent = String(bmIds.length);
+      document.getElementById('stat-done')!.textContent = String(doneIds.length);
+      document.getElementById('stat-pct')!.textContent = `${Math.round((doneIds.length / (savedMeta.totalEntries || 785)) * 100)}%`;
+      document.getElementById('stat-checklists')!.textContent = String(totalCheckedSteps);
+      document.getElementById('tab-cnt-bm')!.textContent = String(bmIds.length);
+      document.getElementById('tab-cnt-done')!.textContent = String(doneIds.length);
+
+      // Resume box
+      const resumeBox = document.getElementById('saved-resume-box');
+      const resumeTitle = document.getElementById('saved-resume-title');
+      const resumeCta = document.getElementById('saved-resume-cta') as HTMLAnchorElement | null;
+      if (resumeBox && resumeTitle && resumeCta && lastRead) {
+        resumeBox.hidden = false;
+        if (lastRead.type === 'chapter') {
+          resumeTitle.textContent = lastRead.entryTitle
+            ? `Chương ${lastRead.chapterNum}: ${lastRead.entryTitle}`
+            : `Chương ${lastRead.chapterNum}: ${lastRead.title}`;
+          resumeCta.href = joinUrl(conf.baseUrl, `/chuong/${lastRead.slug}${lastRead.entryId ? `#${lastRead.entryId}` : ''}`);
+        } else {
+          resumeTitle.textContent = `Chuyên đề: ${lastRead.title}`;
+          resumeCta.href = joinUrl(conf.baseUrl, `/chuyen-de/${lastRead.slug}`);
+        }
+      }
+
+      // Render Bookmarks
+      const bmListEl = document.getElementById('bm-list')!;
+      const filterQ = normalizeClient(bmFilterInput?.value || '');
+      const filteredBmIds = bmIds.filter((id) => {
+        if (!filterQ) return true;
+        const item = entryById.get(id);
+        return item && item.n && item.n.includes(filterQ);
+      });
+
+      if (bmIds.length === 0) {
+        bmListEl.innerHTML = `<div class="md:col-span-2 rounded-xl border border-dashed border-[var(--border-strong)] p-8 text-center text-sm text-[var(--ink-secondary)]">Chưa có mục nào được lưu. Khi đọc bất kỳ chương nào, hãy bấm <strong>“Lưu sau”</strong> để gom các lời khuyên quan trọng vào đây.</div>`;
+      } else if (filteredBmIds.length === 0) {
+        bmListEl.innerHTML = `<div class="md:col-span-2 rounded-xl border border-[var(--border)] p-6 text-center text-sm text-[var(--ink-muted)]">Không có mục đã lưu nào khớp từ khóa.</div>`;
+      } else {
+        bmListEl.innerHTML = filteredBmIds
+          .map((id) => {
+            const item = entryById.get(id);
+            if (!item) return '';
+            const href = joinUrl(conf.baseUrl, item.url);
+            const isDone = Boolean(progress[id]);
+            return `
+              <article class="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 flex flex-col justify-between gap-3">
+                <div>
+                  <div class="flex items-center justify-between gap-2 text-xs font-mono-num text-[var(--ink-muted)]">
+                    <span>${escapeHtml(item.sub)}</span>
+                    ${isDone ? '<span class="text-[var(--grade-a)] font-semibold">Đã làm</span>' : ''}
+                  </div>
+                  <a href="${escapeHtml(href)}" class="mt-1.5 block text-base font-semibold text-[var(--ink)] no-underline hover:text-[var(--accent)] leading-snug">
+                    ${escapeHtml(item.title)}
+                  </a>
+                  ${item.plain ? `<p class="mt-1.5 text-xs text-[var(--ink-secondary)] line-clamp-2 leading-relaxed">${escapeHtml(item.plain)}</p>` : ''}
+                </div>
+                <div class="flex flex-wrap items-center gap-2 pt-2 border-t border-[var(--border)]">
+                  <button type="button" data-bm-done="${escapeHtml(id)}" class="min-h-[36px] rounded-lg border border-[var(--border-strong)] bg-[var(--bg)] px-2.5 py-1 text-xs font-medium text-[var(--ink)] hover:border-[var(--accent)] cursor-pointer">
+                    ${isDone ? 'Bỏ đánh dấu đã làm' : 'Đánh dấu đã làm'}
+                  </button>
+                  <button type="button" data-bm-remove="${escapeHtml(id)}" class="min-h-[36px] rounded-lg px-2.5 py-1 text-xs text-[var(--ink-muted)] hover:text-[var(--amber)] cursor-pointer">
+                    Bỏ lưu
+                  </button>
+                </div>
+              </article>
+            `;
+          })
+          .join('');
+      }
+
+      // Render Completed
+      const doneListEl = document.getElementById('done-list')!;
+      if (doneIds.length === 0) {
+        doneListEl.innerHTML = `<div class="md:col-span-2 rounded-xl border border-dashed border-[var(--border-strong)] p-8 text-center text-sm text-[var(--ink-secondary)]">Bạn chưa đánh dấu mục nào là đã làm. Hãy thử làm bài <a href="${escapeHtml(joinUrl(conf.baseUrl, '/tu-kiem-tra'))}" class="underline text-[var(--accent)]">Tự kiểm tra 3 phút</a> hoặc đọc một chương bất kỳ.</div>`;
+      } else {
+        doneListEl.innerHTML = doneIds
+          .map((id) => {
+            const item = entryById.get(id);
+            if (!item) return '';
+            const href = joinUrl(conf.baseUrl, item.url);
+            return `
+              <article class="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 flex items-start justify-between gap-3">
+                <div class="min-w-0">
+                  <span class="font-mono-num text-[11px] text-[var(--grade-a)]">${escapeHtml(item.sub)}</span>
+                  <a href="${escapeHtml(href)}" class="mt-1 block text-sm font-semibold text-[var(--ink)] no-underline hover:text-[var(--accent)] leading-snug">
+                    ${escapeHtml(item.title)}
+                  </a>
+                </div>
+                <button type="button" data-done-remove="${escapeHtml(id)}" class="shrink-0 min-h-[36px] rounded-lg border border-[var(--border)] px-2.5 py-1 text-xs text-[var(--ink-muted)] hover:text-[var(--ink)] cursor-pointer">
+                  Gỡ
+                </button>
+              </article>
+            `;
+          })
+          .join('');
+      }
+
+      // Update 6 Pillar progress bars
+      for (const p of savedMeta.pillarChapterIds || []) {
+        let count = 0;
+        for (const eid of p.entryIds) {
+          if (progress[eid]) count += 1;
+        }
+        const cntEl = document.querySelector(`[data-pillar-count="${p.id}"]`);
+        const barEl = document.querySelector<HTMLElement>(`[data-pillar-bar="${p.id}"]`);
+        if (cntEl) cntEl.textContent = `${count} / ${p.total}`;
+        if (barEl) barEl.style.width = `${p.total > 0 ? Math.round((count / p.total) * 100) : 0}%`;
+      }
+
+      // Render Essay checklists in progress
+      const esEl = document.getElementById('essay-checklists-summary')!;
+      esEl.innerHTML = (savedMeta.essayTotals || [])
+        .map((es: { slug: string; title: string }) => {
+          const checkedCount = Object.keys(essayChecks[es.slug] || {}).length;
+          return `
+            <a href="${escapeHtml(joinUrl(conf.baseUrl, `/chuyen-de/${es.slug}`))}" class="flex items-center justify-between gap-3 rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 no-underline hover:border-[var(--accent)]">
+              <span class="text-sm font-medium text-[var(--ink)]">${escapeHtml(es.title)}</span>
+              <span class="shrink-0 font-mono-num text-xs ${checkedCount > 0 ? 'text-[var(--accent)] font-semibold' : 'text-[var(--ink-muted)]'}">
+                ${checkedCount > 0 ? `${checkedCount} bước xong` : 'Mở bài →'}
+              </span>
+            </a>
+          `;
+        })
+        .join('');
+
+      // Bind inline actions
+      bmListEl.querySelectorAll<HTMLButtonElement>('[data-bm-done]').forEach((btn) => {
+        btn.onclick = () => {
+          const id = btn.dataset.bmDone!;
+          toggleEntryProgress(id);
+          render();
+        };
+      });
+      bmListEl.querySelectorAll<HTMLButtonElement>('[data-bm-remove]').forEach((btn) => {
+        btn.onclick = () => {
+          const id = btn.dataset.bmRemove!;
+          toggleBookmark(id, false);
+          showToast('Đã gỡ khỏi mục lưu sau');
+          render();
+        };
+      });
+      doneListEl.querySelectorAll<HTMLButtonElement>('[data-done-remove]').forEach((btn) => {
+        btn.onclick = () => {
+          const id = btn.dataset.doneRemove!;
+          toggleEntryProgress(id, false);
+          showToast('Đã bỏ đánh dấu hoàn thành');
+          render();
+        };
+      });
+    }
+
+    // Tab switching
+    const panels: Record<string, HTMLElement | null> = {
+      bookmarks: document.getElementById('panel-bookmarks'),
+      progress: document.getElementById('panel-progress'),
+      pillars: document.getElementById('panel-pillars'),
+    };
+    document.querySelectorAll<HTMLButtonElement>('[data-saved-tab]').forEach((btn) => {
+      btn.onclick = () => {
+        currentTab = btn.dataset.savedTab || 'bookmarks';
+        Object.entries(panels).forEach(([k, el]) => {
+          if (el) el.hidden = k !== currentTab;
+        });
+        document.querySelectorAll<HTMLButtonElement>('[data-saved-tab]').forEach((b) => {
+          const act = b === btn;
+          b.className = act
+            ? 'saved-tab-btn whitespace-nowrap min-h-[42px] rounded-lg px-4 py-2 text-sm font-medium bg-[var(--accent)] text-[var(--accent-ink)] cursor-pointer'
+            : 'saved-tab-btn whitespace-nowrap min-h-[42px] rounded-lg border border-[var(--border-strong)] bg-[var(--surface)] px-4 py-2 text-sm font-medium text-[var(--ink-secondary)] cursor-pointer';
+        });
+      };
+    });
+
+    bmFilterInput?.addEventListener('input', render);
+
+    // Export Markdown
+    document.getElementById('saved-copy-md')?.addEventListener('click', async () => {
+      const bmIds = Object.keys(getStoredBookmarks());
+      const doneIds = Object.keys(getStoredProgress());
+      const lines = ['# Sổ tay Sống Đáng Giá', ''];
+      lines.push(`## Đã lưu đọc sau (${bmIds.length})`);
+      for (const id of bmIds) {
+        const it = entryById.get(id);
+        if (it) lines.push(`- [ ] ${it.title} (${it.sub})`);
+      }
+      lines.push('', `## Đã áp dụng (${doneIds.length})`);
+      for (const id of doneIds) {
+        const it = entryById.get(id);
+        if (it) lines.push(`- [x] ${it.title} (${it.sub})`);
+      }
+      try {
+        await navigator.clipboard.writeText(lines.join('\n'));
+        showToast('Đã sao chép danh sách Markdown!');
+      } catch {
+        showToast('Không thể sao chép vào clipboard');
+      }
+    });
+
+    // Export JSON
+    document.getElementById('saved-export-json')?.addEventListener('click', () => {
+      const blob = new Blob([exportAllUserData()], { type: 'application/json' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = `song-dang-gia-backup-${new Date().toISOString().slice(0, 10)}.json`;
+      a.click();
+      showToast('Đã tải tệp sao lưu JSON!');
+    });
+
+    // Import JSON
+    document.getElementById('saved-import-file')?.addEventListener('change', async (e) => {
+      const input = e.target as HTMLInputElement;
+      const file = input.files?.[0];
+      if (!file) return;
+      const text = await file.text();
+      if (importAllUserData(text)) {
+        showToast('Đã khôi phục dữ liệu Sổ tay thành công!');
+        render();
+      } else {
+        showToast('Tệp JSON không đúng định dạng sao lưu.');
+      }
+      input.value = '';
+    });
+
+    render();
+  }
+
+  document.addEventListener('astro:page-load', initSavedPage);
+</script>

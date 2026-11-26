@@ -1,5 +1,14 @@
 ---
 import { withBase } from '@/lib/paths';
+
+const hotKeywords = [
+  'bị sa thải',
+  'thuê nhà',
+  'huyết áp',
+  'sạc xe điện',
+  'phép năm',
+  'thuế TNCN',
+];
 ---
 
 <div
@@ -8,10 +17,10 @@ import { withBase } from '@/lib/paths';
   aria-modal="true"
   aria-labelledby="search-modal-label"
   hidden
-  class="fixed inset-0 z-50 flex items-start justify-center bg-black/50 p-4 pt-12 sm:pt-20 backdrop-blur-[2px]"
+  class="fixed inset-0 z-50 flex items-start justify-center bg-black/55 p-3 pt-6 sm:p-4 sm:pt-16 backdrop-blur-[2px]"
 >
-  <div class="w-full max-w-2xl overflow-hidden rounded-xl border border-[var(--border-strong)] bg-[var(--surface)] shadow-2xl">
-    <div class="flex items-center gap-3 border-b border-[var(--border)] px-4 py-3">
+  <div class="w-full max-w-2xl overflow-hidden rounded-2xl border border-[var(--border-strong)] bg-[var(--surface)] shadow-2xl">
+    <div class="flex items-center gap-2.5 border-b border-[var(--border)] px-4 py-3">
       <svg class="h-5 w-5 shrink-0 text-[var(--ink-muted)]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <circle cx="11" cy="11" r="7" />
         <path d="m20 20-3.5-3.5" />
@@ -21,25 +30,47 @@ import { withBase } from '@/lib/paths';
         id="search-input"
         type="search"
         autocomplete="off"
-        placeholder="Tìm mọi lời khuyên (gõ không dấu vẫn ra, vd: thue nha, huyet ap, sa thai)..."
-        class="w-full bg-transparent text-base text-[var(--ink)] placeholder:text-[var(--ink-muted)] focus:outline-none"
+        placeholder="Tìm mọi lời khuyên (gõ không dấu vẫn ra: thue nha, sa thai)..."
+        class="w-full bg-transparent text-base text-[var(--ink)] placeholder:text-[var(--ink-muted)] focus:outline-none min-h-[36px]"
       />
       <button
         type="button"
         id="search-close-btn"
         aria-label="Đóng tìm kiếm"
-        class="rounded border border-[var(--border)] px-2 py-1 font-mono-num text-xs text-[var(--ink-muted)] hover:text-[var(--ink)] cursor-pointer"
+        class="min-h-[36px] shrink-0 rounded-md border border-[var(--border)] px-2.5 py-1 font-mono-num text-xs text-[var(--ink-muted)] hover:text-[var(--ink)] cursor-pointer"
       >
-        ESC
+        Đóng
       </button>
     </div>
 
-    <div class="flex flex-wrap items-center gap-1.5 border-b border-[var(--border)] bg-[var(--bg)] px-4 py-2 text-xs">
-      <button type="button" data-search-type="all" class="search-filter-btn rounded-md px-2.5 py-1 font-medium cursor-pointer bg-[var(--accent)] text-[var(--accent-ink)]">Tất cả</button>
-      <button type="button" data-search-type="i" class="search-filter-btn rounded-md px-2.5 py-1 font-medium cursor-pointer text-[var(--ink-secondary)] hover:bg-[var(--surface-muted)]">Lời khuyên</button>
-      <button type="button" data-search-type="c" class="search-filter-btn rounded-md px-2.5 py-1 font-medium cursor-pointer text-[var(--ink-secondary)] hover:bg-[var(--surface-muted)]">Chương</button>
-      <button type="button" data-search-type="e" class="search-filter-btn rounded-md px-2.5 py-1 font-medium cursor-pointer text-[var(--ink-secondary)] hover:bg-[var(--surface-muted)]">Chuyên đề dài</button>
-      <span id="search-status" class="ml-auto font-mono-num text-[11px] text-[var(--ink-muted)]"></span>
+    <!-- Single-row horizontally scrollable type + facet toggles -->
+    <div class="flex flex-nowrap items-center gap-1.5 overflow-x-auto no-scrollbar border-b border-[var(--border)] bg-[var(--bg)] px-4 py-2 text-xs">
+      <button type="button" data-search-type="all" class="search-filter-btn whitespace-nowrap min-h-[34px] rounded-md px-2.5 py-1 font-medium cursor-pointer bg-[var(--accent)] text-[var(--accent-ink)]">Tất cả</button>
+      <button type="button" data-search-type="i" class="search-filter-btn whitespace-nowrap min-h-[34px] rounded-md px-2.5 py-1 font-medium cursor-pointer text-[var(--ink-secondary)] hover:bg-[var(--surface-muted)]">Lời khuyên</button>
+      <button type="button" data-search-type="c" class="search-filter-btn whitespace-nowrap min-h-[34px] rounded-md px-2.5 py-1 font-medium cursor-pointer text-[var(--ink-secondary)] hover:bg-[var(--surface-muted)]">Chương</button>
+      <button type="button" data-search-type="e" class="search-filter-btn whitespace-nowrap min-h-[34px] rounded-md px-2.5 py-1 font-medium cursor-pointer text-[var(--ink-secondary)] hover:bg-[var(--surface-muted)]">Chuyên đề</button>
+
+      <span class="h-4 w-px bg-[var(--border-strong)] mx-1 shrink-0" aria-hidden="true"></span>
+
+      <button type="button" data-search-facet="gradeA" aria-pressed="false" class="search-facet-btn whitespace-nowrap min-h-[34px] rounded-md border border-[var(--border-strong)] bg-[var(--surface)] px-2.5 py-1 font-medium text-[var(--ink-secondary)] cursor-pointer">Hạng A</button>
+      <button type="button" data-search-facet="free" aria-pressed="false" class="search-facet-btn whitespace-nowrap min-h-[34px] rounded-md border border-[var(--border-strong)] bg-[var(--surface)] px-2.5 py-1 font-medium text-[var(--ink-secondary)] cursor-pointer">0 đồng</button>
+      <button type="button" data-search-facet="vnLaw" aria-pressed="false" class="search-facet-btn whitespace-nowrap min-h-[34px] rounded-md border border-[var(--border-strong)] bg-[var(--surface)] px-2.5 py-1 font-medium text-[var(--ink-secondary)] cursor-pointer">Pháp luật VN</button>
+    </div>
+
+    <div class="flex items-center justify-between border-b border-[var(--border)] px-4 py-1.5 bg-[var(--surface)] text-[11px]">
+      <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar">
+        <span class="text-[var(--ink-muted)] shrink-0">Nhanh:</span>
+        {hotKeywords.map((kw) => (
+          <button
+            type="button"
+            data-search-chip={kw}
+            class="whitespace-nowrap rounded bg-[var(--surface-muted)] px-2 py-0.5 text-[var(--ink-secondary)] hover:text-[var(--accent)] cursor-pointer"
+          >
+            {kw}
+          </button>
+        ))}
+      </div>
+      <span id="search-status" class="ml-2 shrink-0 font-mono-num text-[var(--ink-muted)]"></span>
     </div>
 
     <div id="search-results" class="max-h-[60vh] overflow-y-auto divide-y divide-[var(--border)]">
@@ -76,6 +107,7 @@ import { withBase } from '@/lib/paths';
 
     let indexData = window.__HTLB_SEARCH_INDEX__ || null;
     let activeType = 'all';
+    const facets = { gradeA: false, free: false, vnLaw: false };
     let selectedIndex = -1;
 
     async function ensureIndex() {
@@ -85,15 +117,33 @@ import { withBase } from '@/lib/paths';
         const res = await fetch(searchIndexUrl);
         indexData = await res.json();
         window.__HTLB_SEARCH_INDEX__ = indexData;
-        statusEl.textContent = `${indexData.length} mục sẵn sàng`;
+        statusEl.textContent = `${indexData.length} mục`;
       } catch {
-        statusEl.textContent = 'Không tải được dữ liệu tìm kiếm';
+        statusEl.textContent = 'Lỗi tải dữ liệu';
         indexData = [];
       }
       return indexData;
     }
 
-    function openModal() {
+    function syncFacetButtons() {
+      document.querySelectorAll('.search-facet-btn').forEach((btn) => {
+        const key = btn.dataset.searchFacet;
+        const on = Boolean(key && facets[key]);
+        btn.setAttribute('aria-pressed', String(on));
+        btn.className = on
+          ? 'search-facet-btn whitespace-nowrap min-h-[34px] rounded-md border border-[var(--accent)] bg-[var(--accent-soft)] px-2.5 py-1 font-semibold text-[var(--accent)] cursor-pointer'
+          : 'search-facet-btn whitespace-nowrap min-h-[34px] rounded-md border border-[var(--border-strong)] bg-[var(--surface)] px-2.5 py-1 font-medium text-[var(--ink-secondary)] cursor-pointer';
+      });
+    }
+
+    function openModal(opts) {
+      if (opts && typeof opts.query === 'string') {
+        input.value = opts.query;
+      }
+      if (opts && typeof opts.vnLawOnly === 'boolean') {
+        facets.vnLaw = opts.vnLawOnly;
+        syncFacetButtons();
+      }
       modal.hidden = false;
       document.body.style.overflow = 'hidden';
       ensureIndex().then(() => renderResults());
@@ -109,33 +159,58 @@ import { withBase } from '@/lib/paths';
       return String(s).replace(/[&<>"]/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]));
     }
 
+    function scoreItem(item, qRawLower, qNorm, tokens) {
+      const tl = item.tl || (item.title ? item.title.toLowerCase() : '');
+      const tn = item.tn || normalizeViClient(item.title || '');
+      let score = 0;
+
+      if (tl.includes(qRawLower)) score += 1000;
+      if (tn.includes(qNorm)) score += 520;
+      if (tokens.length > 0 && tokens.every((tok) => tn.includes(tok))) score += 320;
+      if (item.n && item.n.includes(qNorm)) score += 140;
+      if (item.plain && item.plain.toLowerCase().includes(qRawLower)) score += 120;
+
+      // Mild contextual bonuses
+      if (item.t === 'c' || item.t === 'e') score += 35;
+      if (item.g === 'A') score += 20;
+      if (item.l === 1) score += 10;
+
+      return score;
+    }
+
     function renderResults() {
       if (!indexData) return;
       const qRaw = input.value.trim();
+      const qRawLower = qRaw.toLowerCase();
       const q = normalizeViClient(qRaw);
       const tokens = q ? q.split(' ').filter(Boolean) : [];
+      const hasFacet = facets.gradeA || facets.free || facets.vnLaw;
 
-      let list = indexData.filter((item) => activeType === 'all' || item.t === activeType);
+      let list = indexData.filter((item) => {
+        if (activeType !== 'all' && item.t !== activeType) return false;
+        if (facets.gradeA && item.g !== 'A') return false;
+        if (facets.free && item.m !== '0') return false;
+        if (facets.vnLaw && item.l !== 1) return false;
+        return true;
+      });
 
       if (tokens.length > 0) {
-        list = list.filter((item) => tokens.every((tok) => item.n.includes(tok)));
-        // Boost title hits
-        list.sort((a, b) => {
-          const aTitle = normalizeViClient(a.title).includes(q) ? 0 : 1;
-          const bTitle = normalizeViClient(b.title).includes(q) ? 0 : 1;
-          if (aTitle !== bTitle) return aTitle - bTitle;
-          const order = { c: 0, e: 1, i: 2 };
-          return (order[a.t] ?? 9) - (order[b.t] ?? 9);
-        });
+        list = list
+          .filter((item) => tokens.every((tok) => item.n.includes(tok)))
+          .map((item) => ({ item, score: scoreItem(item, qRawLower, q, tokens) }))
+          .sort((a, b) => b.score - a.score)
+          .map((x) => x.item);
+      } else if (hasFacet) {
+        list = list.filter((item) => item.t === 'i');
       } else {
         list = list.slice(0, 14);
       }
 
-      const shown = list.slice(0, 30);
-      statusEl.textContent = tokens.length ? `${list.length} kết quả` : 'Gợi ý nhanh';
+      const shown = list.slice(0, 35);
+      statusEl.textContent = tokens.length || hasFacet ? `${list.length} kết quả` : 'Gợi ý nhanh';
 
       if (shown.length === 0) {
-        resultsEl.innerHTML = `<div class="px-4 py-8 text-center text-sm text-[var(--ink-muted)]">Không tìm thấy mục nào khớp với “${escapeHtml(qRaw)}”. Thử từ khóa ngắn hơn (vd: <em>bảo hiểm</em>, <em>ngủ</em>, <em>thuê nhà</em>).</div>`;
+        resultsEl.innerHTML = `<div class="px-4 py-8 text-center text-sm text-[var(--ink-muted)]">Không tìm thấy mục nào khớp. Thử bỏ bớt bộ lọc hoặc gõ từ khóa ngắn hơn (vd: <em>bảo hiểm</em>, <em>thuê nhà</em>).</div>`;
         selectedIndex = -1;
         return;
       }
@@ -144,10 +219,11 @@ import { withBase } from '@/lib/paths';
         .map((item, idx) => {
           const badge = item.t === 'c' ? 'Chương' : item.t === 'e' ? 'Chuyên đề' : 'Mục';
           const href = joinBase(item.url);
+          const vnTag = item.l === 1 ? '<span class="ml-1.5 rounded bg-[var(--accent-soft)] px-1.5 py-0.5 text-[10px] font-medium text-[var(--accent)]">Luật VN</span>' : '';
           return `
             <a href="${escapeHtml(href)}" data-search-row data-idx="${idx}" class="block px-4 py-3 no-underline transition-colors hover:bg-[var(--surface-muted)] focus:bg-[var(--surface-muted)]">
               <div class="flex items-baseline justify-between gap-3">
-                <span class="font-medium text-sm text-[var(--ink)]">${escapeHtml(item.title)}</span>
+                <span class="font-medium text-sm text-[var(--ink)]">${escapeHtml(item.title)}${vnTag}</span>
                 <span class="shrink-0 font-mono-num text-[11px] text-[var(--ink-muted)]">${escapeHtml(badge)} · ${escapeHtml(item.sub)}</span>
               </div>
               ${item.plain ? `<p class="mt-1 text-xs text-[var(--ink-secondary)] line-clamp-2">${escapeHtml(item.plain)}</p>` : ''}
@@ -163,7 +239,18 @@ import { withBase } from '@/lib/paths';
     }
 
     document.querySelectorAll('[data-open-search]').forEach((btn) => {
-      btn.onclick = openModal;
+      btn.onclick = () => {
+        const preQuery = btn.getAttribute('data-search-query') || undefined;
+        openModal(preQuery !== undefined ? { query: preQuery } : undefined);
+      };
+    });
+
+    document.querySelectorAll('[data-search-chip]').forEach((chip) => {
+      chip.onclick = () => {
+        input.value = chip.getAttribute('data-search-chip') || '';
+        renderResults();
+        input.focus();
+      };
     });
 
     closeBtn.onclick = closeModal;
@@ -178,10 +265,20 @@ import { withBase } from '@/lib/paths';
         activeType = btn.dataset.searchType || 'all';
         document.querySelectorAll('.search-filter-btn').forEach((b) => {
           const isAct = b === btn;
-          b.className = `search-filter-btn rounded-md px-2.5 py-1 font-medium cursor-pointer ${
+          b.className = `search-filter-btn whitespace-nowrap min-h-[34px] rounded-md px-2.5 py-1 font-medium cursor-pointer ${
             isAct ? 'bg-[var(--accent)] text-[var(--accent-ink)]' : 'text-[var(--ink-secondary)] hover:bg-[var(--surface-muted)]'
           }`;
         });
+        renderResults();
+      };
+    });
+
+    document.querySelectorAll('.search-facet-btn').forEach((btn) => {
+      btn.onclick = () => {
+        const key = btn.dataset.searchFacet;
+        if (!key) return;
+        facets[key] = !facets[key];
+        syncFacetButtons();
         renderResults();
       };
     });
@@ -216,6 +313,16 @@ import { withBase } from '@/lib/paths';
       }
     };
 
+    window.__HTLB_OPEN_SEARCH__ = openModal;
+
+    if (!window.__HTLB_SEARCH_CUSTOM_EVT__) {
+      window.__HTLB_SEARCH_CUSTOM_EVT__ = true;
+      window.addEventListener('htlb:open-search', (e) => {
+        const fn = window.__HTLB_OPEN_SEARCH__;
+        if (fn) fn(e.detail || {});
+      });
+    }
+
     if (!window.__HTLB_SEARCH_KEYDOWN__) {
       window.__HTLB_SEARCH_KEYDOWN__ = true;
       document.addEventListener('keydown', (e) => {
@@ -223,7 +330,7 @@ import { withBase } from '@/lib/paths';
           e.preventDefault();
           const m = document.getElementById('search-modal');
           if (m?.hidden) {
-            document.querySelector('[data-open-search]')?.click();
+            window.__HTLB_OPEN_SEARCH__?.();
           } else if (m) {
             m.hidden = true;
             document.body.style.overflow = '';

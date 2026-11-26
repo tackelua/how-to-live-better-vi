@@ -1,10 +1,10 @@
 import { defineConfig } from 'astro/config';
 import tailwindcss from '@tailwindcss/vite';
 
-const basePath = process.env.BASE_PATH ?? '/how-to-live-better-vi';
+const basePath = process.env.BASE_PATH ?? '/';
 
 export default defineConfig({
-  site: 'https://tackelua.github.io',
+  site: 'https://live.githsoft.com',
   base: basePath,
   output: 'static',
   trailingSlash: 'ignore',

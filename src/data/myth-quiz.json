@@ -1,0 +1,112 @@
+[
+  {
+    "id": "q1-phep-nam-300",
+    "topic": "Luật Lao động VN",
+    "statement": "Ngày phép năm chưa nghỉ hết trong năm bắt buộc phải được công ty trả tiền gấp 300%, và khi nghỉ việc vẫn được quy đổi 300%.",
+    "isTrue": false,
+    "verdict": "Hiểu lầm phổ biến",
+    "explanation": "Bộ luật Lao động 2019 (Điều 113) không có mức 300% nào cho phép năm chưa nghỉ. Chỉ khi bạn thôi việc hoặc bị mất việc làm mà chưa nghỉ hết số ngày phép thì mới được công ty thanh toán bằng tiền theo mức 100% (tính theo ngày lương); 300% chỉ áp dụng nếu bạn đi làm thêm đúng vào ngày nghỉ lễ, Tết.",
+    "chapterNum": 19,
+    "chapterSlug": "19-dang-lam-nghi-viec-va-tai-nan-lao-dong",
+    "entryId": "entry-phep-nam-12-14-16-ngay-them-01-ngay-moi-05-nam"
+  },
+  {
+    "id": "q2-phat-vi-pham-hdld",
+    "topic": "Luật Lao động VN",
+    "statement": "Nếu hợp đồng lao động có điều khoản 'vi phạm nội quy / làm trễ deadline sẽ bị phạt trừ 1 tháng lương', công ty có quyền trừ lương thẳng.",
+    "isTrue": false,
+    "verdict": "Điều khoản này vô hiệu",
+    "explanation": "Khoản 2 Điều 127 Bộ luật Lao động 2019 nghiêm cấm hành vi phạt tiền, cắt lương thay cho việc xử lý kỷ luật lao động. Ngoài bồi thường nghỉ trái luật, công ty chỉ được trừ tối đa 30% lương tháng nếu bạn làm hỏng dụng cụ/tài sản (trần 3 tháng lương), bồi thường đào tạo hoặc vi phạm bảo mật kinh doanh.",
+    "chapterNum": 19,
+    "chapterSlug": "19-dang-lam-nghi-viec-va-tai-nan-lao-dong",
+    "entryId": "entry-dieu-khoan-phat-vi-pham-trong-hop-dong-lao-dong-ba-khoan"
+  },
+  {
+    "id": "q3-thue-nha-ban-nha",
+    "topic": "Nhà ở & Thuê nhà",
+    "statement": "Khi đang thuê nhà còn hạn hợp đồng mà chủ nhà bán nhà cho người khác, người thuê buộc phải dọn đi ngay theo yêu cầu của chủ mới.",
+    "isTrue": false,
+    "verdict": "Hợp đồng thuê đi theo nhà",
+    "explanation": "Theo Luật Nhà ở 2023 (Điều 172 & 173), việc mua bán nhà không làm chấm dứt hợp đồng thuê đang còn hiệu lực. Bạn có quyền tiếp tục ở đến hết thời hạn đã ký; chủ nhà cũng không được cắt điện, cắt nước hay thay khóa để ép bạn rời đi.",
+    "chapterNum": 15,
+    "chapterSlug": "15-thue-va-mua-nha",
+    "entryId": "entry-nha-bi-ban-khi-dang-thue-hop-dong-thue-di-theo-nha"
+  },
+  {
+    "id": "q4-day-an-toan-ghe-sau",
+    "topic": "An toàn giao thông",
+    "statement": "Ngồi ghế sau ô tô cũng bắt buộc phải thắt dây an toàn theo luật Việt Nam; không thắt sẽ làm tăng mạnh nguy cơ tử vong khi va chạm.",
+    "isTrue": true,
+    "verdict": "Chính xác",
+    "explanation": "Luật Trật tự, an toàn giao thông đường bộ 2024 (Điều 10 khoản 2) bắt buộc cả người lái lẫn người ngồi hàng ghế sau (tại vị trí có dây đai) phải thắt dây an toàn. Dữ liệu NHTSA cho thấy thắt dây ở hàng ghế sau giúp giảm khoảng 50%–60% nguy cơ tử vong.",
+    "chapterNum": 1,
+    "chapterSlug": "01-dung-chet-som",
+    "entryId": "entry-that-day-an-toan-ca-ghe-truoc-lan-ghe-sau"
+  },
+  {
+    "id": "q5-nam-doc-meo",
+    "topic": "An toàn thực phẩm",
+    "statement": "Nấm độc thường có màu sặc sỡ; nếu nấu chung với tỏi hoặc đũa bạc mà không đổi màu, hoặc thấy côn trùng ăn được thì nấm đó an toàn.",
+    "isTrue": false,
+    "verdict": "Mẹo dân gian nguy hiểm",
+    "explanation": "Không có mẹo thử tỏi, bạc hay màu sắc nào phân biệt được nấm độc (nhiều loại nấm độc nhất thế giới có màu trắng trơn giống hệt nấm ăn). Độc tố amatoxin không bị phân hủy khi đun sôi. Nguyên tắc sống còn là tuyệt đối không hái và không ăn nấm mọc hoang.",
+    "chapterNum": 1,
+    "chapterSlug": "01-dung-chet-som",
+    "entryId": "entry-dung-hai-dung-mua-dung-an-nam-moc-hoang-moi-meo-nhan"
+  },
+  {
+    "id": "q6-sac-xe-dien",
+    "topic": "Phòng cháy chữa cháy",
+    "statement": "Sạc xe máy điện / xe đạp điện ngay tại chân cầu thang tầng trệt hoặc trong hành lang nhà trọ kín vào ban đêm là nguyên nhân gây ngạt khói chặn lối thoát hàng đầu.",
+    "isTrue": true,
+    "verdict": "Hoàn toàn đúng",
+    "explanation": "Pin lithium khi chập cháy bùng lửa rất nhanh và sinh khói cực độc, bít kín đúng lối thoát nạn duy nhất là cầu thang/hành lang. Luật PCCC 2024 và Thông tư 31/2026/TT-BXD yêu cầu khu vực sạc xe điện phải tách khỏi lối thoát nạn, tuyệt đối không sạc xe qua đêm trong phòng ở hay hành lang.",
+    "chapterNum": 1,
+    "chapterSlug": "01-dung-chet-som",
+    "entryId": "entry-dung-sac-xe-dien-trong-nha-dung-dat-xe-vao-thang-may"
+  },
+  {
+    "id": "q7-bao-hiem-hoan-lai",
+    "topic": "Tài chính cá nhân",
+    "statement": "Trong hợp đồng bảo hiểm nhân thọ có yếu tố đầu tư, khoản tiền 'chia lãi' hay 'giá trị hoàn lại dự kiến' trên bảng minh họa được công ty bảo hiểm cam kết trả đủ.",
+    "isTrue": false,
+    "verdict": "Phần lãi minh họa không được đảm bảo",
+    "explanation": "Thông tư 67/2023/TT-BTC buộc tách rõ quyền lợi có đảm bảo và quyền lợi không đảm bảo. Phần tiền chia lãi / giá trị tài khoản minh họa phụ thuộc kết quả đầu tư thực tế sau khi đã trừ đủ loại phí ban đầu và phí rủi ro — đừng lẫn lộn bảo hiểm rủi ro với kênh tiết kiệm lãi cao.",
+    "chapterNum": 5,
+    "chapterSlug": "05-dung-lang-phi-tien",
+    "entryId": "entry-mua-bao-hiem-thuan-bao-ve-tien-hoan-lai-va-chia-lai"
+  },
+  {
+    "id": "q8-thue-tncn-2026",
+    "topic": "Thuế & Thu nhập 2026",
+    "statement": "Từ kỳ tính thuế 2026, người có thu nhập 15,5 triệu đồng/tháng và không có người phụ thuộc vẫn phải nộp thuế TNCN khoảng 450.000đ mỗi tháng.",
+    "isTrue": false,
+    "verdict": "Nộp 0 đồng thuế TNCN",
+    "explanation": "Theo Luật Thuế TNCN 109/2025/QH15 (áp dụng kỳ tính thuế 2026), mức giảm trừ gia cảnh bản thân tăng lên 15,5 triệu đồng/tháng (và 6,2 triệu/tháng mỗi người phụ thuộc) cùng biểu 5 bậc mới. Do đó lương 15,5 triệu/tháng (chưa trừ BHXH) sẽ nộp thuế 0 đồng.",
+    "chapterNum": 5,
+    "chapterSlug": "05-dung-lang-phi-tien",
+    "entryId": "entry-moi-nam-lam-mot-lan-quyet-toan-thue-thu-nhap-ca-nhan"
+  },
+  {
+    "id": "q9-sot-tre-so-sinh",
+    "topic": "Chăm sóc trẻ nhỏ",
+    "statement": "Trẻ sơ sinh dưới 3 tháng tuổi bị sốt từ 38°C trở lên nhưng vẫn bú và tỉnh táo thì có thể cho uống hạ sốt theo dõi ở nhà 1–2 ngày trước khi đi khám.",
+    "isTrue": false,
+    "verdict": "Phải đi khám cấp cứu ngay",
+    "explanation": "Với trẻ dưới 3 tháng tuổi, thân nhiệt từ 38°C trở lên là dấu hiệu đỏ cần đưa đi khám bệnh viện ngay lập tức, kể cả khi trẻ vẫn bú và trông tỉnh táo. Hệ miễn dịch sơ sinh chưa hoàn thiện, nhiễm khuẩn nặng diễn tiến rất nhanh và thuốc hạ sốt có thể che lấp triệu chứng.",
+    "chapterNum": 20,
+    "chapterSlug": "20-cham-tre-so-sinh",
+    "entryId": "entry-sot-o-tre-duoi-3-thang-38-c-la-di-kham-ngay"
+  },
+  {
+    "id": "q10-bhxh-mot-lan",
+    "topic": "Bảo hiểm xã hội",
+    "statement": "Khi nghỉ việc để chuyển sang công ty mới hoặc chuyển tỉnh khác sinh sống, bạn phải rút BHXH một lần ngay nếu không sẽ bị mất hết thời gian đã đóng.",
+    "isTrue": false,
+    "verdict": "Thời gian đóng được bảo lưu cộng dồn",
+    "explanation": "Điều 71 Luật BHXH 41/2024/QH15 quy định thời gian đã đóng BHXH của bạn được giữ nguyên và tự động cộng dồn khi đi làm trở lại, hoàn toàn không bị mất. Rút một lần chỉ nhận 1,5 tháng (trước 2014) hoặc 2 tháng lương/năm và mất quyền hưởng hưu trí dài hạn.",
+    "chapterNum": 19,
+    "chapterSlug": "19-dang-lam-nghi-viec-va-tai-nan-lao-dong",
+    "entryId": "entry-doi-tinh-doi-viec-giu-thoi-gian-dong-dung-rut-bao-hiem"
+  }
+]

@@ -1,0 +1,259 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import quizItems from '@/data/myth-quiz.json';
+import { withBase } from '@/lib/paths';
+
+const baseUrl = withBase('/');
+---
+
+<BaseLayout
+  title="Quiz 10 câu: Tưởng vậy mà không phải · Sống Đáng Giá"
+  description="Kiểm chứng 10 hiểu lầm tốn tiền và rủi ro phổ biến tại Việt Nam về Luật Lao động, Thuế TNCN 2026, thuê nhà, bảo hiểm và an toàn sức khỏe."
+>
+  <div class="mx-auto max-w-4xl px-4 py-8 sm:px-6 sm:py-12">
+    <header class="border-b border-[var(--border)] pb-7">
+      <span class="font-mono-num text-xs font-medium text-[var(--accent)]">QUIZ THỰC CHỨNG VIỆT NAM · {quizItems.length} CÂU</span>
+      <h1 class="mt-2 font-display text-3xl sm:text-5xl font-semibold tracking-tight text-[var(--ink)] leading-tight text-balance">
+        Tưởng vậy mà không phải
+      </h1>
+      <p class="mt-3 text-base text-[var(--ink-secondary)] leading-relaxed max-w-2xl">
+        Nhiều quy tắc truyền miệng về phép năm, bảo hiểm, thuê nhà hay sơ cứu nghe rất quen tai — nhưng làm theo lại mất tiền oan hoặc nguy hiểm. Thử đoán xem bạn đúng bao nhiêu trên {quizItems.length} câu.
+      </p>
+    </header>
+
+    <!-- Progress Strip -->
+    <div class="mt-6 flex items-center justify-between gap-3">
+      <span id="qz-step-label" class="font-mono-num text-xs font-semibold text-[var(--ink)]">Câu 1 / {quizItems.length}</span>
+      <span id="qz-score-label" class="font-mono-num text-xs text-[var(--accent)] font-semibold">Đúng: 0</span>
+    </div>
+    <div class="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-[var(--surface-muted)]">
+      <div id="qz-progress-bar" class="h-full w-0 bg-[var(--accent)] transition-[width] duration-200"></div>
+    </div>
+
+    <!-- Active Question Card -->
+    <section id="qz-stage" class="mt-6 rounded-2xl border border-[var(--border-strong)] bg-[var(--surface)] p-5 sm:p-8 shadow-[var(--shadow-card)]">
+      <span id="qz-topic" class="inline-block rounded-md bg-[var(--accent-soft)] px-2.5 py-1 font-mono-num text-xs font-medium text-[var(--accent)]"></span>
+
+      <h2 id="qz-statement" class="mt-4 font-display text-2xl sm:text-[1.85rem] font-semibold text-[var(--ink)] leading-snug text-balance"></h2>
+
+      <div id="qz-choices" class="mt-6 grid gap-3 sm:grid-cols-2">
+        <button
+          type="button"
+          data-qz-answer="true"
+          class="min-h-[52px] rounded-xl border border-[var(--border-strong)] bg-[var(--bg)] px-5 py-3 text-sm font-semibold text-[var(--ink)] hover:border-[var(--accent)] hover:bg-[var(--accent-soft)] transition-colors cursor-pointer"
+        >
+          Đúng — Sự thật là vậy
+        </button>
+        <button
+          type="button"
+          data-qz-answer="false"
+          class="min-h-[52px] rounded-xl border border-[var(--border-strong)] bg-[var(--bg)] px-5 py-3 text-sm font-semibold text-[var(--ink)] hover:border-[var(--amber)] hover:bg-[var(--amber-soft)] transition-colors cursor-pointer"
+        >
+          Sai — Đây là hiểu lầm
+        </button>
+      </div>
+
+      <!-- Feedback Box -->
+      <div id="qz-feedback" hidden class="mt-6 rounded-xl border p-4 sm:p-5 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <span id="qz-result-badge" class="font-mono-num text-xs font-semibold"></span>
+          <span id="qz-verdict-tag" class="text-xs font-medium text-[var(--ink-muted)]"></span>
+        </div>
+        <p id="qz-explanation" class="text-sm text-[var(--ink)] leading-relaxed"></p>
+        <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-[var(--border)]">
+          <a id="qz-source-link" href={withBase('/')} class="text-xs font-semibold text-[var(--accent)] underline">
+            Xem dẫn chứng gốc trong cẩm nang →
+          </a>
+          <button
+            type="button"
+            id="qz-next-btn"
+            class="min-h-[44px] rounded-xl bg-[var(--accent)] px-5 py-2 text-xs font-semibold text-[var(--accent-ink)] hover:bg-[var(--accent-hover)] cursor-pointer"
+          >
+            Câu tiếp theo →
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final Score Summary -->
+    <section id="qz-summary" hidden class="mt-6 rounded-2xl border border-[var(--border-strong)] bg-[var(--surface)] p-6 sm:p-8 shadow-[var(--shadow-card)] space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-[var(--border)] pb-6">
+        <div>
+          <span class="font-mono-num text-xs font-medium text-[var(--accent)]">KẾT QUẢ KIỂM CHỨNG</span>
+          <h2 id="qz-final-headline" class="mt-1 font-display text-3xl sm:text-4xl font-semibold text-[var(--ink)]"></h2>
+          <p id="qz-final-sub" class="mt-2 text-sm text-[var(--ink-secondary)] leading-relaxed max-w-xl"></p>
+        </div>
+        <div class="shrink-0 flex flex-wrap gap-2">
+          <button
+            type="button"
+            id="qz-share-card"
+            class="min-h-[44px] rounded-xl bg-[var(--accent)] px-4 py-2 text-xs font-semibold text-[var(--accent-ink)] hover:bg-[var(--accent-hover)] cursor-pointer"
+          >
+            Tạo ảnh kết quả chia sẻ
+          </button>
+          <button
+            type="button"
+            id="qz-retry-btn"
+            class="min-h-[44px] rounded-xl border border-[var(--border-strong)] bg-[var(--bg)] px-4 py-2 text-xs font-medium text-[var(--ink)] hover:border-[var(--accent)] cursor-pointer"
+          >
+            Làm lại từ đầu
+          </button>
+        </div>
+      </div>
+
+      <div id="qz-review-list" class="space-y-3"></div>
+    </section>
+  </div>
+</BaseLayout>
+
+<script define:vars={{ quizData: quizItems, baseUrl }}>
+  window.__HTLB_QUIZ_DATA__ = { quizData, baseUrl };
+</script>
+
+<script>
+  function joinUrl(base: string, p: string) {
+    const clean = base.endsWith('/') ? base.slice(0, -1) : base;
+    return `${clean}${p}`;
+  }
+
+  function initQuiz() {
+    const conf = (window as any).__HTLB_QUIZ_DATA__;
+    const stageEl = document.getElementById('qz-stage');
+    const summaryEl = document.getElementById('qz-summary');
+    if (!conf || !stageEl || !summaryEl) return;
+
+    const items = conf.quizData as any[];
+    let idx = 0;
+    let score = 0;
+    const history: { item: any; userAns: boolean; ok: boolean }[] = [];
+
+    const stepLabel = document.getElementById('qz-step-label')!;
+    const scoreLabel = document.getElementById('qz-score-label')!;
+    const progressBar = document.getElementById('qz-progress-bar') as HTMLElement;
+    const topicEl = document.getElementById('qz-topic')!;
+    const stmtEl = document.getElementById('qz-statement')!;
+    const choicesEl = document.getElementById('qz-choices')!;
+    const feedbackEl = document.getElementById('qz-feedback')!;
+    const resultBadge = document.getElementById('qz-result-badge')!;
+    const verdictTag = document.getElementById('qz-verdict-tag')!;
+    const expEl = document.getElementById('qz-explanation')!;
+    const srcLink = document.getElementById('qz-source-link') as HTMLAnchorElement;
+    const nextBtn = document.getElementById('qz-next-btn')!;
+
+    function renderQuestion() {
+      const q = items[idx];
+      stageEl!.hidden = false;
+      summaryEl!.hidden = true;
+      feedbackEl.hidden = true;
+      choicesEl.hidden = false;
+
+      stepLabel.textContent = `Câu ${idx + 1} / ${items.length}`;
+      scoreLabel.textContent = `Đúng: ${score}`;
+      progressBar.style.width = `${Math.round((idx / items.length) * 100)}%`;
+
+      topicEl.textContent = q.topic;
+      stmtEl.textContent = q.statement;
+    }
+
+    function showAnswer(userAns: boolean) {
+      const q = items[idx];
+      const ok = userAns === q.isTrue;
+      if (ok) score += 1;
+      history.push({ item: q, userAns, ok });
+
+      choicesEl.hidden = true;
+      feedbackEl.hidden = false;
+      feedbackEl.className = ok
+        ? 'mt-6 rounded-xl border border-[var(--grade-a)] bg-[var(--grade-a-bg)] p-4 sm:p-5 space-y-3'
+        : 'mt-6 rounded-xl border border-[var(--amber-border)] bg-[var(--amber-soft)] p-4 sm:p-5 space-y-3';
+
+      resultBadge.className = ok
+        ? 'font-mono-num text-xs font-semibold text-[var(--grade-a)]'
+        : 'font-mono-num text-xs font-semibold text-[var(--amber)]';
+      resultBadge.textContent = ok ? '✓ CHÍNH XÁC' : '✕ CHƯA ĐÚNG';
+      verdictTag.textContent = `${q.isTrue ? 'Sự thật' : 'Hiểu lầm'} · ${q.verdict}`;
+      expEl.textContent = q.explanation;
+      srcLink.href = joinUrl(conf.baseUrl, `/chuong/${q.chapterSlug}#${q.entryId}`);
+      srcLink.textContent = `Đọc dẫn chứng gốc (Chương ${q.chapterNum}) →`;
+      nextBtn.textContent = idx === items.length - 1 ? 'Xem kết quả tổng hợp →' : 'Câu tiếp theo →';
+
+      scoreLabel.textContent = `Đúng: ${score}`;
+      progressBar.style.width = `${Math.round(((idx + 1) / items.length) * 100)}%`;
+    }
+
+    function renderSummary() {
+      stageEl!.hidden = true;
+      summaryEl!.hidden = false;
+
+      document.getElementById('qz-final-headline')!.textContent = `Bạn trả lời đúng ${score} / ${items.length} câu`;
+      const tier =
+        score >= 8
+          ? 'Rất tỉnh táo! Bạn nắm chắc phần lớn ranh giới pháp luật Việt Nam và bằng chứng sức khỏe quan trọng.'
+          : score >= 5
+            ? 'Khá ổn — nhưng vẫn còn vài hiểu lầm truyền miệng dễ khiến bạn mất tiền oan hoặc gặp rủi ro.'
+            : 'Rất đáng để kiểm chứng! Hầu hết chúng ta đều tin vào những mẹo truyền miệng thiếu căn cứ này.';
+      document.getElementById('qz-final-sub')!.textContent = tier;
+
+      const reviewEl = document.getElementById('qz-review-list')!;
+      reviewEl.innerHTML = history
+        .map(({ item, ok }, i) => {
+          const href = joinUrl(conf.baseUrl, `/chuong/${item.chapterSlug}#${item.entryId}`);
+          return `
+            <div class="rounded-xl border border-[var(--border)] bg-[var(--bg)] p-4">
+              <div class="flex items-start justify-between gap-3">
+                <p class="text-sm font-semibold text-[var(--ink)]">${i + 1}. ${item.statement}</p>
+                <span class="shrink-0 font-mono-num text-xs font-semibold ${ok ? 'text-[var(--grade-a)]' : 'text-[var(--amber)]'}">
+                  ${ok ? 'Đúng' : 'Nhầm'}
+                </span>
+              </div>
+              <p class="mt-2 text-xs text-[var(--ink-secondary)] leading-relaxed">${item.explanation}</p>
+              <a href="${href}" class="mt-2 inline-block text-xs font-medium text-[var(--accent)] underline">
+                Mở Chương ${item.chapterNum} →
+              </a>
+            </div>
+          `;
+        })
+        .join('');
+    }
+
+    document.querySelectorAll<HTMLButtonElement>('[data-qz-answer]').forEach((btn) => {
+      btn.onclick = () => {
+        showAnswer(btn.dataset.qzAnswer === 'true');
+      };
+    });
+
+    nextBtn.onclick = () => {
+      if (idx < items.length - 1) {
+        idx += 1;
+        renderQuestion();
+      } else {
+        renderSummary();
+      }
+    };
+
+    document.getElementById('qz-retry-btn')?.addEventListener('click', () => {
+      idx = 0;
+      score = 0;
+      history.length = 0;
+      renderQuestion();
+    });
+
+    document.getElementById('qz-share-card')?.addEventListener('click', () => {
+      window.dispatchEvent(
+        new CustomEvent('htlb:open-share-card', {
+          detail: {
+            title: `Tôi đạt ${score}/${items.length} điểm Quiz "Tưởng vậy mà không phải"`,
+            subtitle: 'QUIZ THỰC CHỨNG VIỆT NAM · Sống Đáng Giá',
+            body: 'Kiểm chứng 10 hiểu lầm tốn tiền và rủi ro phổ biến tại Việt Nam về phép năm, phạt trừ lương, thuê nhà, bảo hiểm và an toàn sức khỏe.',
+            badgeText: `ĐÚNG ${score}/${items.length} CÂU`,
+            footerMeta: 'live.githsoft.com/hieu-lam',
+          },
+        })
+      );
+    });
+
+    renderQuestion();
+  }
+
+  document.addEventListener('astro:page-load', initQuiz);
+</script>

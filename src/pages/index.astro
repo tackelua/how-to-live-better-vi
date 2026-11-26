@@ -28,7 +28,7 @@ const situationConfig = [
   },
   {
     id: 'law',
-    label: 'Pháp luật VN',
+    label: 'Luật VN',
     chapterNums: [9, 11, 19],
   },
   {
@@ -109,12 +109,33 @@ const chapterIdPairs = chapters.map((c) => [c.slug, c.entries.map((e) => e.id)])
 >
   <!-- HERO: Asymmetric 12-column editorial opening -->
   <section class="border-b border-[var(--border)] bg-[var(--bg)]">
-    <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16 lg:py-20">
-      <div class="grid gap-10 lg:grid-cols-12 lg:items-start">
-        <div class="lg:col-span-7 space-y-6">
+    <div class="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-14 lg:py-16">
+      <!-- Returning Reader Resume Banner -->
+      <div
+        id="home-resume-banner"
+        hidden
+        class="mb-6 flex items-center justify-between gap-3 rounded-xl border border-[var(--accent-border)] bg-[var(--accent-soft)] px-4 py-2.5 text-xs"
+      >
+        <a id="home-resume-link" href={withBase('/')} class="flex items-center gap-2 font-medium text-[var(--ink)] no-underline hover:text-[var(--accent)] min-w-0">
+          <span class="shrink-0 rounded bg-[var(--accent)] px-1.5 py-0.5 font-mono-num text-[10px] font-semibold text-[var(--accent-ink)]">ĐỌC TIẾP</span>
+          <span id="home-resume-text" class="truncate"></span>
+          <span aria-hidden="true" class="shrink-0 text-[var(--accent)]">→</span>
+        </a>
+        <button
+          type="button"
+          id="home-resume-dismiss"
+          aria-label="Ẩn gợi ý đọc tiếp"
+          class="shrink-0 rounded px-2 py-1 text-[var(--ink-muted)] hover:text-[var(--ink)] cursor-pointer"
+        >
+          ✕
+        </button>
+      </div>
+
+      <div class="grid gap-8 lg:gap-10 lg:grid-cols-12 lg:items-start">
+        <div class="lg:col-span-7 min-w-0 space-y-5">
           <h1
             data-hero-title
-            class="font-display text-4xl sm:text-5xl lg:text-[3.55rem] font-semibold tracking-tight text-[var(--ink)] leading-[1.09] text-balance"
+            class="font-display text-[2rem] sm:text-5xl lg:text-[3.45rem] font-semibold tracking-tight text-[var(--ink)] leading-[1.1] text-balance"
           >
             Sống lâu hơn, ít mất tiền oan, và biết làm gì khi gặp chuyện.
           </h1>
@@ -123,51 +144,76 @@ const chapterIdPairs = chapters.map((c) => [c.slug, c.entries.map((e) => e.id)])
             {meta.counts.entries} lời khuyên chắt lọc từ tài liệu khoa học và văn bản pháp luật Việt Nam. Mỗi mục đều đặt lên bàn cân ba thứ thực tế: bạn bỏ ra bao nhiêu <strong>tiền, thời gian, ý chí</strong> — và đổi lại được gì.
           </p>
 
+          <!-- Embedded Hero Search Bar + Hot Keyword Chips -->
+          <div data-hero-fade class="space-y-2.5 max-w-xl pt-1">
+            <button
+              type="button"
+              data-open-search
+              class="flex w-full min-h-[48px] items-center justify-between gap-3 rounded-xl border border-[var(--border-strong)] bg-[var(--surface)] px-4 py-2.5 text-left text-sm text-[var(--ink-muted)] shadow-[var(--shadow-card)] transition-colors hover:border-[var(--accent)] cursor-pointer"
+            >
+              <span class="flex items-center gap-2.5 min-w-0">
+                <svg class="h-4 w-4 shrink-0 text-[var(--accent)]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="7" />
+                  <path d="m20 20-3.5-3.5" />
+                </svg>
+                <span class="truncate">Tra nhanh: bị sa thải, thuê nhà, huyết áp, phạt giao thông...</span>
+              </span>
+              <kbd class="hidden sm:inline-block shrink-0 rounded border border-[var(--border)] bg-[var(--surface-muted)] px-1.5 py-0.5 font-mono-num text-[11px] text-[var(--ink-muted)]">
+                ⌘K
+              </kbd>
+            </button>
+
+            <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
+              <span class="text-[11px] text-[var(--ink-muted)] shrink-0 mr-0.5">Tra nhiều:</span>
+              {['bị sa thải', 'thuê nhà', 'huyết áp', 'sạc xe điện', 'phép năm'].map((kw) => (
+                <button
+                  type="button"
+                  data-open-search
+                  data-search-query={kw}
+                  class="whitespace-nowrap min-h-[32px] rounded-md border border-[var(--border)] bg-[var(--surface)] px-2.5 py-1 text-xs text-[var(--ink-secondary)] hover:border-[var(--accent)] hover:text-[var(--accent)] cursor-pointer transition-colors"
+                >
+                  {kw}
+                </button>
+              ))}
+            </div>
+          </div>
+
           <div data-hero-fade class="flex flex-wrap items-center gap-3 pt-1">
             <a
-              href={withBase('/chuong/01-dung-chet-som')}
-              class="inline-flex items-center gap-2 rounded-lg bg-[var(--accent)] px-5 py-3 text-sm font-medium text-[var(--accent-ink)] no-underline hover:bg-[var(--accent-hover)] transition-colors"
-            >
-              Đọc từ Chương 1
-            </a>
-            <a
               href={withBase('/tu-kiem-tra')}
-              class="inline-flex items-center gap-2 rounded-lg border border-[var(--border-strong)] bg-[var(--surface)] px-5 py-3 text-sm font-medium text-[var(--ink)] no-underline hover:border-[var(--accent)] transition-colors"
+              class="inline-flex min-h-[46px] items-center gap-2 rounded-lg bg-[var(--accent)] px-5 py-3 text-sm font-medium text-[var(--accent-ink)] no-underline hover:bg-[var(--accent-hover)] transition-colors"
             >
               Tự kiểm tra 3 phút
             </a>
             <a
-              href="#muc-luc"
-              class="px-2 py-2 text-sm font-medium text-[var(--ink-secondary)] underline hover:text-[var(--accent)]"
+              href={withBase('/chuong/01-dung-chet-som')}
+              class="inline-flex min-h-[46px] items-center gap-2 rounded-lg border border-[var(--border-strong)] bg-[var(--surface)] px-5 py-3 text-sm font-medium text-[var(--ink)] no-underline hover:border-[var(--accent)] transition-colors"
             >
-              Xem 36 chương
+              Đọc từ Chương 1
             </a>
           </div>
 
-          <p data-hero-fade class="pt-2 font-mono-num text-xs text-[var(--ink-muted)] flex flex-wrap gap-x-4 gap-y-1">
-            <span>{meta.counts.chapters} chương Việt hóa</span>
-            <span>{meta.counts.essays} chuyên đề dài</span>
-            <span>{meta.counts.gradeA} mục bằng chứng hạng A</span>
-            <span>{meta.counts.freeEntries} việc chi phí 0 đồng</span>
+          <p data-hero-fade class="pt-1 font-mono-num text-xs text-[var(--ink-muted)] leading-relaxed">
+            {meta.counts.chapters} chương Việt hóa · {meta.counts.essays} chuyên đề dài · {meta.counts.gradeA} mục hạng A · {meta.counts.freeEntries} việc 0 đồng
           </p>
         </div>
 
         <!-- Right: Interactive Situation Specimen -->
-        <div data-hero-fade class="lg:col-span-5">
+        <div data-hero-fade class="lg:col-span-5 min-w-0">
           <div class="rounded-xl border border-[var(--border-strong)] bg-[var(--surface)] p-5 shadow-[var(--shadow-card)]">
             <div class="flex items-center justify-between gap-2 pb-3 border-b border-[var(--border)]">
               <p class="text-xs font-semibold text-[var(--ink)]">Hôm nay bạn đang cần việc gì?</p>
               <span class="font-mono-num text-[11px] text-[var(--ink-muted)]">3 gợi ý tiêu biểu</span>
             </div>
 
-            <div class="mt-3 flex flex-wrap gap-1.5" role="tablist" aria-label="Chọn tình huống quan tâm">
+            <div class="mt-3 flex flex-nowrap items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5" role="tablist" aria-label="Chọn tình huống quan tâm">
               {situations.map((s, idx) => (
                 <button
                   type="button"
                   role="tab"
                   aria-selected={idx === 0 ? 'true' : 'false'}
                   data-sit-tab={s.id}
-                  class={`sit-tab-btn rounded-md px-2.5 py-1.5 text-xs font-medium cursor-pointer transition-colors ${
+                  class={`sit-tab-btn whitespace-nowrap shrink-0 min-h-[36px] rounded-md px-2.5 py-1 text-xs font-medium cursor-pointer transition-colors ${
                     idx === 0
                       ? 'bg-[var(--accent)] text-[var(--accent-ink)]'
                       : 'bg-[var(--bg)] text-[var(--ink-secondary)] border border-[var(--border)] hover:border-[var(--accent)]'
@@ -255,6 +301,70 @@ const chapterIdPairs = chapters.map((c) => [c.slug, c.entries.map((e) => e.id)])
             </span>
           </a>
         ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- PRACTICAL VIETNAMESE INTERACTIVE TOOLS -->
+  <section class="border-b border-[var(--border)] bg-[var(--bg)]">
+    <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-14">
+      <div class="max-w-2xl mb-7">
+        <h2 class="font-display text-2xl sm:text-3xl font-semibold text-[var(--ink)] tracking-tight">
+          Công cụ áp dụng nhanh cho bối cảnh Việt Nam
+        </h2>
+        <p class="mt-1.5 text-sm text-[var(--ink-secondary)]">
+          Không chỉ đọc lý thuyết — tự sàng lọc việc cần làm, kiểm chứng hiểu lầm và tính thẳng quyền lợi tiền bạc.
+        </p>
+      </div>
+
+      <div class="grid gap-5 md:grid-cols-3">
+        <a
+          href={withBase('/tu-kiem-tra')}
+          class="group flex flex-col justify-between rounded-xl border border-[var(--border-strong)] bg-[var(--surface)] p-5 no-underline hover:border-[var(--accent)] transition-colors shadow-[var(--shadow-card)]"
+        >
+          <div>
+            <span class="font-mono-num text-[11px] font-medium text-[var(--accent)]">SÀNG LỌC CÁ NHÂN · 62 CÂU</span>
+            <h3 class="mt-2 font-display text-xl font-semibold text-[var(--ink)] group-hover:text-[var(--accent)] transition-colors">
+              Tự kiểm tra 3 phút
+            </h3>
+            <p class="mt-1.5 text-sm text-[var(--ink-secondary)] leading-relaxed">
+              Lọc theo độ tuổi, giới tính, nhà có trẻ nhỏ và xếp hạng việc chi phí thấp — lợi ích cao cần làm trước.
+            </p>
+          </div>
+          <span class="mt-4 text-xs font-semibold text-[var(--accent)]">Mở bộ tự kiểm tra →</span>
+        </a>
+
+        <a
+          href={withBase('/hieu-lam')}
+          class="group flex flex-col justify-between rounded-xl border border-[var(--border-strong)] bg-[var(--surface)] p-5 no-underline hover:border-[var(--accent)] transition-colors shadow-[var(--shadow-card)]"
+        >
+          <div>
+            <span class="font-mono-num text-[11px] font-medium text-[var(--accent)]">QUIZ 10 CÂU · DỄ CHIA SẺ</span>
+            <h3 class="mt-2 font-display text-xl font-semibold text-[var(--ink)] group-hover:text-[var(--accent)] transition-colors">
+              Tưởng vậy mà không phải
+            </h3>
+            <p class="mt-1.5 text-sm text-[var(--ink-secondary)] leading-relaxed">
+              Kiểm chứng 10 hiểu lầm tốn tiền và rủi ro phổ biến tại Việt Nam (nghỉ việc, phép năm, thử nấm, cồn, sạc xe...).
+            </p>
+          </div>
+          <span class="mt-4 text-xs font-semibold text-[var(--accent)]">Thử sức ngay →</span>
+        </a>
+
+        <a
+          href={withBase('/cong-cu')}
+          class="group flex flex-col justify-between rounded-xl border border-[var(--border-strong)] bg-[var(--surface)] p-5 no-underline hover:border-[var(--accent)] transition-colors shadow-[var(--shadow-card)]"
+        >
+          <div>
+            <span class="font-mono-num text-[11px] font-medium text-[var(--accent)]">LUẬT LAO ĐỘNG &amp; THUẾ 2026</span>
+            <h3 class="mt-2 font-display text-xl font-semibold text-[var(--ink)] group-hover:text-[var(--accent)] transition-colors">
+              Tính trợ cấp &amp; Thuế TNCN
+            </h3>
+            <p class="mt-1.5 text-sm text-[var(--ink-secondary)] leading-relaxed">
+              Ước tính trợ cấp thôi việc, bảo hiểm thất nghiệp (Luật Việc làm 2025) và lương Net mức giảm trừ 15,5 triệu.
+            </p>
+          </div>
+          <span class="mt-4 text-xs font-semibold text-[var(--accent)]">Tính thử ngay →</span>
+        </a>
       </div>
     </div>
   </section>
@@ -433,9 +543,17 @@ const chapterIdPairs = chapters.map((c) => [c.slug, c.entries.map((e) => e.id)])
 
 <script id="htlb-ch-ids" type="application/json" set:html={JSON.stringify(chapterIdPairs)} />
 
+<script define:vars={{ baseUrl: withBase('/') }}>
+  function joinHomeUrl(path) {
+    const clean = baseUrl.endsWith('/') ? baseUrl.slice(0, -1) : baseUrl;
+    return `${clean}${path}`;
+  }
+  window.__HTLB_HOME_JOIN__ = joinHomeUrl;
+</script>
+
 <script>
   import gsap from 'gsap';
-  import { getStoredProgress } from '@/lib/storage';
+  import { getStoredProgress, getLastRead, clearLastRead } from '@/lib/storage';
 
   function initHome() {
     // 1. Authored single GSAP hero entrance (progressive enhancement; stays visible if reduced-motion or no-JS)
@@ -460,7 +578,34 @@ const chapterIdPairs = chapters.map((c) => [c.slug, c.entries.map((e) => e.id)])
       }
     }
 
-    // 2. Interactive Hero Situation Tabs
+    // 2. Resume Last-Read Banner
+    const resumeBanner = document.getElementById('home-resume-banner');
+    const resumeLink = document.getElementById('home-resume-link') as HTMLAnchorElement | null;
+    const resumeText = document.getElementById('home-resume-text');
+    const resumeDismiss = document.getElementById('home-resume-dismiss');
+    const lastRead = getLastRead();
+    const joinFn = (window as any).__HTLB_HOME_JOIN__ || ((p: string) => p);
+    if (resumeBanner && resumeLink && resumeText && lastRead) {
+      if (lastRead.type === 'chapter') {
+        const hash = lastRead.entryId ? `#${lastRead.entryId}` : '';
+        resumeLink.href = joinFn(`/chuong/${lastRead.slug}${hash}`);
+        resumeText.textContent = lastRead.entryTitle
+          ? `Chương ${lastRead.chapterNum}: ${lastRead.entryTitle}`
+          : `Chương ${lastRead.chapterNum}: ${lastRead.title}`;
+      } else {
+        resumeLink.href = joinFn(`/chuyen-de/${lastRead.slug}`);
+        resumeText.textContent = `Chuyên đề: ${lastRead.title}`;
+      }
+      resumeBanner.hidden = false;
+      if (resumeDismiss) {
+        resumeDismiss.onclick = () => {
+          clearLastRead();
+          resumeBanner.hidden = true;
+        };
+      }
+    }
+
+    // 3. Interactive Hero Situation Tabs
     const tabs = document.querySelectorAll<HTMLButtonElement>('[data-sit-tab]');
     const panels = document.querySelectorAll<HTMLElement>('[data-sit-panel]');
     tabs.forEach((tab) => {
@@ -469,7 +614,7 @@ const chapterIdPairs = chapters.map((c) => [c.slug, c.entries.map((e) => e.id)])
         tabs.forEach((t) => {
           const active = t === tab;
           t.setAttribute('aria-selected', String(active));
-          t.className = `sit-tab-btn rounded-md px-2.5 py-1.5 text-xs font-medium cursor-pointer transition-colors ${
+          t.className = `sit-tab-btn whitespace-nowrap shrink-0 min-h-[36px] rounded-md px-2.5 py-1 text-xs font-medium cursor-pointer transition-colors ${
             active
               ? 'bg-[var(--accent)] text-[var(--accent-ink)]'
               : 'bg-[var(--bg)] text-[var(--ink-secondary)] border border-[var(--border)] hover:border-[var(--accent)]'
@@ -481,7 +626,7 @@ const chapterIdPairs = chapters.map((c) => [c.slug, c.entries.map((e) => e.id)])
       };
     });
 
-    // 3. Hydrate per-chapter reading progress pills from localStorage
+    // 4. Hydrate per-chapter reading progress pills from localStorage
     const progress = getStoredProgress();
     if (Object.keys(progress).length > 0) {
       const rawMapEl = document.getElementById('htlb-ch-ids');

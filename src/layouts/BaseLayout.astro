@@ -3,6 +3,7 @@ import { ClientRouter } from 'astro:transitions';
 import TopNav from '@/components/TopNav.astro';
 import Footer from '@/components/Footer.astro';
 import SearchModal from '@/components/SearchModal.astro';
+import ShareCardModal from '@/components/ShareCardModal.astro';
 import '@/styles/global.css';
 
 interface Props {
@@ -16,16 +17,27 @@ const {
   description = 'Cẩm nang Sống Đáng Giá (HowToLiveBetter tiếng Việt) — 785 lời khuyên có dẫn chứng khoa học, đối chiếu pháp luật Việt Nam và 10 chuyên đề thực tiễn.',
   showProgressBar = false,
 } = Astro.props;
+
+const canonicalUrl = Astro.site ? new URL(Astro.url.pathname, Astro.site).toString() : undefined;
 ---
 
 <!doctype html>
 <html lang="vi" data-theme="light" data-font-size="md">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="theme-color" content="#F6F4EF" />
+    {canonicalUrl && <link rel="canonical" href={canonicalUrl} />}
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Sống Đáng Giá" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    {canonicalUrl && <meta property="og:url" content={canonicalUrl} />}
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
     <link rel="icon" type="image/svg+xml" href={`data:image/svg+xml,${encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#1B4D3E"/><path d="M20 20h10c3 0 5 2 5 5v21c-2-1.5-4.5-2-7-2h-8V20Zm24 0H34c-3 0-5 2-5 5v21c2-1.5 4.5-2 7-2h8V20Z" fill="none" stroke="#FDFCF9" stroke-width="3" stroke-linejoin="round"/></svg>')}`} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -85,9 +97,26 @@ const {
 
     <Footer />
     <SearchModal />
+    <ShareCardModal />
+
+    <!-- Accessible Toast Notification -->
+    <div
+      id="htlb-toast"
+      role="status"
+      aria-live="polite"
+      hidden
+      class="fixed left-1/2 -translate-x-1/2 bottom-20 lg:bottom-6 z-50 rounded-full border border-[var(--border-strong)] bg-[var(--ink)] px-4 py-2 text-xs font-medium text-[var(--bg)] shadow-lg pointer-events-none whitespace-nowrap"
+    ></div>
 
     <script>
-      import { THEME_KEY, type ThemeMode } from '@/lib/storage';
+      import {
+        THEME_KEY,
+        FONT_KEY,
+        getStoredBookmarks,
+        getStoredProgress,
+        type ThemeMode,
+        type FontSizeMode,
+      } from '@/lib/storage';
 
       function setupGlobalControls() {
         const order: ThemeMode[] = ['light', 'sepia', 'dark'];
@@ -115,8 +144,30 @@ const {
           updateThemeButtons(next);
         }
 
+        function syncFontButtons() {
+          const cur = (document.documentElement.getAttribute('data-font-size') as FontSizeMode) || 'md';
+          document.querySelectorAll<HTMLButtonElement>('[data-font-btn]').forEach((btn) => {
+            const act = btn.dataset.fontBtn === cur;
+            btn.setAttribute('aria-pressed', String(act));
+            btn.dataset.active = String(act);
+          });
+        }
+
+        function syncSavedCounts() {
+          const bookmarksCount = Object.keys(getStoredBookmarks()).length;
+          const progressCount = Object.keys(getStoredProgress()).length;
+          const total = bookmarksCount + progressCount;
+          document.querySelectorAll<HTMLElement>('[data-saved-count]').forEach((el) => {
+            const count = el.dataset.savedCountMode === 'bookmarks' ? bookmarksCount : total;
+            el.textContent = String(count);
+            el.hidden = count === 0;
+          });
+        }
+
         const current = (document.documentElement.getAttribute('data-theme') as ThemeMode) || 'light';
         updateThemeButtons(current);
+        syncFontButtons();
+        syncSavedCounts();
 
         document.querySelectorAll<HTMLButtonElement>('[data-cycle-theme]').forEach((btn) => {
           btn.onclick = () => {
@@ -132,6 +183,36 @@ const {
             if (target) setTheme(target);
           };
         });
+
+        document.querySelectorAll<HTMLButtonElement>('[data-font-btn]').forEach((btn) => {
+          btn.onclick = () => {
+            const size = btn.dataset.fontBtn as FontSizeMode;
+            if (!size) return;
+            document.documentElement.setAttribute('data-font-size', size);
+            try {
+              localStorage.setItem(FONT_KEY, size);
+            } catch {}
+            syncFontButtons();
+          };
+        });
+
+        if (!window.__HTLB_GLOBAL_EVENTS__) {
+          window.__HTLB_GLOBAL_EVENTS__ = true;
+          window.addEventListener('htlb:storage-updated', syncSavedCounts);
+        }
+
+        // Intercept internal #tim-phap-luat-vn links to open SearchModal pre-filtered for VN Law
+        document.querySelectorAll<HTMLAnchorElement>('a[href*="#tim-phap-luat-vn"]').forEach((a) => {
+          a.addEventListener('click', (e) => {
+            e.preventDefault();
+            window.dispatchEvent(new CustomEvent('htlb:open-search', { detail: { query: '', vnLawOnly: true } }));
+          });
+        });
+        if (window.location.hash === '#tim-phap-luat-vn') {
+          setTimeout(() => {
+            window.dispatchEvent(new CustomEvent('htlb:open-search', { detail: { query: '', vnLawOnly: true } }));
+          }, 80);
+        }
 
         const progressBar = document.getElementById('reading-progress-bar');
         if (progressBar) {

@@ -10,14 +10,16 @@ const baseUrl = withBase('/');
   title="Tự kiểm tra 3 phút · Sống Đáng Giá"
   description="Trả lời nhanh vài chục câu hỏi theo độ tuổi và thói quen để biết việc nào bạn đã làm tốt và những việc nào nên ưu tiên làm trước."
 >
-  <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
-    <header class="max-w-3xl border-b border-[var(--border)] pb-8">
-      <h1 class="font-display text-3xl sm:text-5xl font-semibold tracking-tight text-[var(--ink)] leading-tight text-balance">
-        Tự kiểm tra cuộc sống
-      </h1>
-      <p class="mt-3 text-base sm:text-lg text-[var(--ink-secondary)] leading-relaxed">
-        Không cần làm hết mọi thứ. Đánh dấu nhanh những việc bạn đang làm để lọc ra <strong>những hành động ít tốn kém mà lợi ích lớn nhất</strong> cần ưu tiên trước. Dữ liệu chỉ lưu trên trình duyệt của bạn.
-      </p>
+  <div class="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-12 pb-24 lg:pb-14">
+    <header class="border-b border-[var(--border)] pb-8">
+      <div class="max-w-3xl">
+        <h1 class="font-display text-3xl sm:text-5xl font-semibold tracking-tight text-[var(--ink)] leading-tight text-balance">
+          Tự kiểm tra cuộc sống
+        </h1>
+        <p class="mt-3 text-base sm:text-lg text-[var(--ink-secondary)] leading-relaxed">
+          Không cần làm hết mọi thứ. Đánh dấu nhanh những việc bạn đang làm để lọc ra <strong>những hành động ít tốn kém mà lợi ích lớn nhất</strong> cần ưu tiên trước. Dữ liệu chỉ lưu trên trình duyệt của bạn.
+        </p>
+      </div>
     </header>
 
     <div class="mt-8 grid gap-10 lg:grid-cols-12 items-start">
@@ -98,7 +100,7 @@ const baseUrl = withBase('/');
       </div>
 
       <!-- Right: Live Priorities Panel -->
-      <aside class="lg:col-span-5 lg:sticky lg:top-20 space-y-5">
+      <aside id="sc-priorities-card" class="scroll-mt-20 lg:col-span-5 lg:sticky lg:top-20 space-y-5">
         <div class="rounded-xl border border-[var(--border-strong)] bg-[var(--surface)] p-5 sm:p-6 shadow-[var(--shadow-card)]">
           <div class="flex items-baseline justify-between gap-2">
             <h2 class="font-display text-2xl font-semibold text-[var(--ink)]">Ưu tiên nên làm trước</h2>
@@ -125,14 +127,14 @@ const baseUrl = withBase('/');
           </div>
 
           <div class="mt-5 border-t border-[var(--border)] pt-4">
-            <div class="flex items-center justify-between gap-2 mb-3">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
               <p class="text-xs font-medium text-[var(--ink-secondary)]">
-                Xếp theo chi phí thấp &amp; bằng chứng cao nhất
+                Xếp theo chi phí thấp &amp; bằng chứng cao
               </p>
               <button
                 type="button"
                 id="sc-copy-plan"
-                class="whitespace-nowrap shrink-0 rounded-md border border-[var(--border-strong)] bg-[var(--bg)] px-2.5 py-1 text-xs font-medium text-[var(--ink)] hover:border-[var(--accent)] cursor-pointer disabled:opacity-40"
+                class="whitespace-nowrap shrink-0 min-h-[36px] rounded-md border border-[var(--border-strong)] bg-[var(--bg)] px-3 py-1.5 text-xs font-medium text-[var(--ink)] hover:border-[var(--accent)] cursor-pointer disabled:opacity-40"
               >
                 Sao chép danh sách
               </button>
@@ -145,6 +147,22 @@ const baseUrl = withBase('/');
           </div>
         </div>
       </aside>
+    </div>
+  </div>
+
+  <!-- Sticky Mobile Self-Check Summary Bar -->
+  <div class="lg:hidden fixed bottom-3 inset-x-3 z-30 pointer-events-none flex justify-center">
+    <div class="pointer-events-auto flex w-full max-w-sm items-center justify-between gap-3 rounded-2xl border border-[var(--border-strong)] bg-[color-mix(in_srgb,var(--surface)_95%,transparent)] px-4 py-2 shadow-xl backdrop-blur-md">
+      <div class="text-xs leading-tight">
+        <div id="sc-mob-progress" class="font-mono-num font-semibold text-[var(--ink)]">0 / 0 câu</div>
+        <div id="sc-mob-todo" class="text-[11px] text-[var(--amber)] font-medium">Cần làm: 0 việc</div>
+      </div>
+      <a
+        href="#sc-priorities-card"
+        class="inline-flex min-h-[40px] items-center rounded-xl bg-[var(--accent)] px-3.5 py-2 text-xs font-semibold text-[var(--accent-ink)] no-underline shrink-0"
+      >
+        Xem ưu tiên ↓
+      </a>
     </div>
   </div>
 </BaseLayout>
@@ -256,15 +274,15 @@ const baseUrl = withBase('/');
             const btnCls = (choice) => {
               const isAct = val === choice;
               if (!isAct) {
-                return 'rounded-md border border-[var(--border-strong)] bg-[var(--bg)] px-2.5 py-1.5 text-xs font-medium text-[var(--ink-secondary)] hover:border-[var(--accent)] cursor-pointer transition-colors';
+                return 'min-h-[42px] sm:min-h-[34px] flex-1 sm:flex-none rounded-md border border-[var(--border-strong)] bg-[var(--bg)] px-3 py-1.5 text-xs font-medium text-[var(--ink-secondary)] hover:border-[var(--accent)] cursor-pointer transition-colors';
               }
               if (choice === 'y') {
-                return 'rounded-md border border-[var(--grade-a)] bg-[var(--grade-a-bg)] px-2.5 py-1.5 text-xs font-semibold text-[var(--grade-a)] cursor-pointer';
+                return 'min-h-[42px] sm:min-h-[34px] flex-1 sm:flex-none rounded-md border border-[var(--grade-a)] bg-[var(--grade-a-bg)] px-3 py-1.5 text-xs font-semibold text-[var(--grade-a)] cursor-pointer';
               }
               if (choice === 'n') {
-                return 'rounded-md border border-[var(--amber)] bg-[var(--amber-soft)] px-2.5 py-1.5 text-xs font-semibold text-[var(--amber)] cursor-pointer';
+                return 'min-h-[42px] sm:min-h-[34px] flex-1 sm:flex-none rounded-md border border-[var(--amber)] bg-[var(--amber-soft)] px-3 py-1.5 text-xs font-semibold text-[var(--amber)] cursor-pointer';
               }
-              return 'rounded-md border border-[var(--border-strong)] bg-[var(--surface-muted)] px-2.5 py-1.5 text-xs font-semibold text-[var(--ink)] cursor-pointer';
+              return 'min-h-[42px] sm:min-h-[34px] flex-1 sm:flex-none rounded-md border border-[var(--border-strong)] bg-[var(--surface-muted)] px-3 py-1.5 text-xs font-semibold text-[var(--ink)] cursor-pointer';
             };
 
             const entryHref = q.chapterSlug ? joinUrl(`/chuong/${q.chapterSlug}#${q.entryId}`) : '#';
@@ -334,6 +352,10 @@ const baseUrl = withBase('/');
       document.getElementById('sc-count-yes').textContent = String(yesCount);
       document.getElementById('sc-count-no').textContent = String(noCount);
       document.getElementById('sc-count-skip').textContent = String(skipCount);
+      const mobProg = document.getElementById('sc-mob-progress');
+      const mobTodo = document.getElementById('sc-mob-todo');
+      if (mobProg) mobProg.textContent = `Đã trả lời ${answered}/${totalActive} (${pct}%)`;
+      if (mobTodo) mobTodo.textContent = `Cần làm: ${noCount} việc ưu tiên`;
 
       // Sort priority list: lowest money + lowest time + lowest will + highest grade
       todoItems.sort((a, b) => {

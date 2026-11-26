@@ -6,27 +6,37 @@ import meta from '@/data/meta.json';
 <footer class="mt-20 border-t border-[var(--border)] bg-[var(--surface)]">
   <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
     <div class="grid gap-8 md:grid-cols-12">
-      <div class="md:col-span-6 space-y-3">
+      <div class="md:col-span-5 space-y-3">
         <div class="flex items-center gap-2">
           <span class="font-display text-xl font-semibold text-[var(--ink)]">Sống Đáng Giá</span>
-          <span class="font-mono-num text-xs text-[var(--ink-muted)] border border-[var(--border)] rounded px-1.5 py-0.5">v1.0.0</span>
+          <span class="font-mono-num text-xs text-[var(--ink-muted)] border border-[var(--border)] rounded px-1.5 py-0.5">v1.1.0</span>
         </div>
         <p class="text-sm text-[var(--ink-secondary)] max-w-md leading-relaxed">
           Phiên bản web đọc hiện đại cho cẩm nang <em>«高性价比人生指南» (HowToLiveBetter)</em>. Nội dung hoàn toàn miễn phí, không quảng cáo, không theo dõi người dùng.
+        </p>
+        <p class="text-xs text-[var(--ink-secondary)] leading-relaxed">
+          Hỗ trợ kỹ thuật &amp; hạ tầng bởi{' '}
+          <a href="https://githsoft.com" target="_blank" rel="noopener noreferrer" class="font-medium underline hover:text-[var(--accent)]">
+            GithSoft.com
+          </a>
+          {' '}· Dữ liệu cá nhân lưu hoàn toàn cục bộ trên thiết bị của bạn.
         </p>
         <p class="text-xs text-[var(--ink-muted)] leading-relaxed max-w-lg">
           Lưu ý: Tài liệu chỉ mang tính tham khảo dựa trên nghiên cứu khoa học và văn bản pháp luật tại thời điểm kiểm chứng, không thay thế tư vấn của bác sĩ hay luật sư.
         </p>
       </div>
 
-      <div class="md:col-span-3 space-y-2 text-sm">
-        <p class="font-medium text-[var(--ink)]">Khám phá</p>
-        <ul class="space-y-1.5 text-[var(--ink-secondary)]">
-          <li><a href={withBase('/#muc-luc')} class="hover:text-[var(--accent)] no-underline">36 Chương thực hành</a></li>
-          <li><a href={withBase('/#chuyen-de')} class="hover:text-[var(--accent)] no-underline">10 Bài chuyên đề dài</a></li>
-          <li><a href={withBase('/tu-kiem-tra')} class="hover:text-[var(--accent)] no-underline">Tự kiểm tra 3 phút</a></li>
-          <li><a href={withBase('/ve-du-an')} class="hover:text-[var(--accent)] no-underline">Nguồn &amp; Giấy phép CC BY 4.0</a></li>
-        </ul>
+      <div class="md:col-span-4 space-y-2 text-sm">
+        <p class="font-medium text-[var(--ink)]">Khám phá &amp; Công cụ</p>
+        <div class="grid grid-cols-2 gap-x-4 gap-y-1.5 text-[var(--ink-secondary)]">
+          <a href={withBase('/#muc-luc')} class="hover:text-[var(--accent)] no-underline py-0.5">36 Chương thực hành</a>
+          <a href={withBase('/#chuyen-de')} class="hover:text-[var(--accent)] no-underline py-0.5">10 Chuyên đề dài</a>
+          <a href={withBase('/tu-kiem-tra')} class="hover:text-[var(--accent)] no-underline py-0.5">Tự kiểm tra 3 phút</a>
+          <a href={withBase('/hieu-lam')} class="hover:text-[var(--accent)] no-underline py-0.5">Quiz Hiểu lầm VN</a>
+          <a href={withBase('/cong-cu')} class="hover:text-[var(--accent)] no-underline py-0.5">Công cụ Luật VN</a>
+          <a href={withBase('/da-luu')} class="hover:text-[var(--accent)] no-underline py-0.5">Sổ tay của tôi</a>
+          <a href={withBase('/ve-du-an')} class="hover:text-[var(--accent)] no-underline py-0.5">Về dự án &amp; CC BY 4.0</a>
+        </div>
       </div>
 
       <div class="md:col-span-3 space-y-2 text-sm">

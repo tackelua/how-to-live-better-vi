@@ -1,0 +1,560 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { withBase } from '@/lib/paths';
+---
+
+<BaseLayout
+  title="Công cụ tính Luật Lao động & Thuế TNCN 2026 · Sống Đáng Giá"
+  description="Ước tính nhanh Trợ cấp thôi việc / mất việc làm, Bảo hiểm thất nghiệp (BLLĐ 2019 + Luật Việc làm 2025) và Lương Net + Thuế TNCN 2026 (giảm trừ 15,5 triệu / 6,2 triệu)."
+>
+  <div class="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-12">
+    <header class="border-b border-[var(--border)] pb-8">
+      <div class="max-w-3xl">
+        <span class="font-mono-num text-xs font-medium text-[var(--accent)]">CÔNG CỤ ÁP DỤNG TẠI VIỆT NAM · 2025–2026</span>
+        <h1 class="mt-2 font-display text-3xl sm:text-5xl font-semibold tracking-tight text-[var(--ink)] leading-tight text-balance">
+          Tính quyền lợi khi nghỉ việc &amp; Thuế TNCN 2026
+        </h1>
+        <p class="mt-3 text-base text-[var(--ink-secondary)] leading-relaxed">
+          Chuyển các con số khô khan trong Bộ luật Lao động 2019, Luật Việc làm 2025 và Luật Thuế TNCN 109/2025/QH15 thành mức ước tính cụ thể ngay trên trình duyệt.
+        </p>
+      </div>
+
+      <!-- Tool Tabs -->
+      <div class="mt-6 flex flex-nowrap items-center gap-2 overflow-x-auto no-scrollbar" role="tablist">
+        <button
+          type="button"
+          id="tab-btn-tro-cap"
+          data-tool-tab="tro-cap"
+          role="tab"
+          aria-selected="true"
+          class="whitespace-nowrap min-h-[44px] rounded-xl px-4 py-2 text-sm font-medium bg-[var(--accent)] text-[var(--accent-ink)] cursor-pointer"
+        >
+          1. Trợ cấp thôi việc &amp; BHTN
+        </button>
+        <button
+          type="button"
+          id="tab-btn-thue"
+          data-tool-tab="thue"
+          role="tab"
+          aria-selected="false"
+          class="whitespace-nowrap min-h-[44px] rounded-xl border border-[var(--border-strong)] bg-[var(--surface)] px-4 py-2 text-sm font-medium text-[var(--ink-secondary)] cursor-pointer"
+        >
+          2. Thuế TNCN &amp; Lương Net 2026
+        </button>
+      </div>
+    </header>
+
+    <!-- TAB 1: SEVERANCE & BHTN CALCULATOR -->
+    <section id="panel-tro-cap" class="mt-8 grid gap-8 lg:grid-cols-12 items-start">
+      <div class="lg:col-span-6 rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-5 sm:p-6 space-y-5">
+        <h2 class="font-display text-xl font-semibold text-[var(--ink)]">Thông tin hợp đồng &amp; BHTN</h2>
+
+        <div class="space-y-4">
+          <div>
+            <label for="tc-salary" class="block text-xs font-medium text-[var(--ink-secondary)] mb-1.5">
+              Lương bình quân 6 tháng gần nhất theo hợp đồng (VNĐ)
+            </label>
+            <input
+              id="tc-salary"
+              type="text"
+              inputmode="numeric"
+              value="20.000.000"
+              class="w-full min-h-[44px] rounded-lg border border-[var(--border-strong)] bg-[var(--bg)] px-3.5 py-2 font-mono-num text-base text-[var(--ink)]"
+            />
+          </div>
+
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div>
+              <label for="tc-years-total" class="block text-xs font-medium text-[var(--ink-secondary)] mb-1.5">
+                Tổng thời gian làm ở công ty (năm)
+              </label>
+              <input
+                id="tc-years-total"
+                type="number"
+                step="0.5"
+                min="0"
+                max="50"
+                value="3.5"
+                class="w-full min-h-[44px] rounded-lg border border-[var(--border-strong)] bg-[var(--bg)] px-3.5 py-2 font-mono-num text-base text-[var(--ink)]"
+              />
+            </div>
+
+            <div>
+              <label for="tc-years-bhtn" class="block text-xs font-medium text-[var(--ink-secondary)] mb-1.5">
+                Số năm đã đóng BHTN tại công ty này
+              </label>
+              <input
+                id="tc-years-bhtn"
+                type="number"
+                step="0.5"
+                min="0"
+                max="50"
+                value="3"
+                class="w-full min-h-[44px] rounded-lg border border-[var(--border-strong)] bg-[var(--bg)] px-3.5 py-2 font-mono-num text-base text-[var(--ink)]"
+              />
+              <p class="mt-1 text-[11px] text-[var(--ink-muted)]">Thử việc không đóng BHTN thường là ~2 tháng đầu.</p>
+            </div>
+          </div>
+
+          <div>
+            <span class="block text-xs font-medium text-[var(--ink-secondary)] mb-1.5">Lý do chấm dứt hợp đồng</span>
+            <div class="grid gap-2 sm:grid-cols-2">
+              <button
+                type="button"
+                data-tc-reason="thoi-viec"
+                aria-pressed="true"
+                class="min-h-[44px] rounded-lg border border-[var(--accent)] bg-[var(--accent-soft)] px-3 py-2 text-left text-xs font-semibold text-[var(--accent)] cursor-pointer"
+              >
+                Thỏa thuận / Hết hạn / Nghỉ đúng luật (0,5 tháng/năm)
+              </button>
+              <button
+                type="button"
+                data-tc-reason="mat-viec"
+                aria-pressed="false"
+                class="min-h-[44px] rounded-lg border border-[var(--border-strong)] bg-[var(--bg)] px-3 py-2 text-left text-xs font-medium text-[var(--ink-secondary)] cursor-pointer"
+              >
+                Công ty cắt giảm cơ cấu, công nghệ, kinh tế (1 tháng/năm, sàn 2 tháng)
+              </button>
+            </div>
+          </div>
+
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div>
+              <label for="tc-leave-days" class="block text-xs font-medium text-[var(--ink-secondary)] mb-1.5">
+                Số ngày phép năm chưa nghỉ
+              </label>
+              <input
+                id="tc-leave-days"
+                type="number"
+                min="0"
+                max="40"
+                value="5"
+                class="w-full min-h-[44px] rounded-lg border border-[var(--border-strong)] bg-[var(--bg)] px-3.5 py-2 font-mono-num text-base text-[var(--ink)]"
+              />
+            </div>
+
+            <div>
+              <label for="tc-bhtn-months" class="block text-xs font-medium text-[var(--ink-secondary)] mb-1.5">
+                Tổng tháng đã đóng BHTN chưa hưởng
+              </label>
+              <input
+                id="tc-bhtn-months"
+                type="number"
+                min="0"
+                max="300"
+                value="36"
+                class="w-full min-h-[44px] rounded-lg border border-[var(--border-strong)] bg-[var(--bg)] px-3.5 py-2 font-mono-num text-base text-[var(--ink)]"
+              />
+            </div>
+          </div>
+
+          <div>
+            <label for="tc-region" class="block text-xs font-medium text-[var(--ink-secondary)] mb-1.5">
+              Vùng lương tối thiểu (để áp trần BHTN tối đa 5× lương tối thiểu vùng)
+            </label>
+            <select
+              id="tc-region"
+              class="w-full min-h-[44px] rounded-lg border border-[var(--border-strong)] bg-[var(--bg)] px-3.5 py-2 text-sm text-[var(--ink)]"
+            >
+              <option value="4960000">Vùng I (Hà Nội, TP.HCM nội thành... · 4,96 triệu → trần 24,8tr)</option>
+              <option value="4410000">Vùng II (Đà Nẵng, Cần Thơ, Hải Phòng... · 4,41 triệu → trần 22,05tr)</option>
+              <option value="3860000">Vùng III (Thành phố thuộc tỉnh... · 3,86 triệu → trần 19,3tr)</option>
+              <option value="3450000">Vùng IV (Khu vực còn lại · 3,45 triệu → trần 17,25tr)</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Output Card -->
+      <div class="lg:col-span-6 space-y-4">
+        <div class="rounded-2xl border border-[var(--border-strong)] bg-[var(--surface)] p-5 sm:p-6 shadow-[var(--shadow-card)] space-y-5">
+          <div>
+            <span class="font-mono-num text-xs text-[var(--ink-muted)]">ƯỚC TÍNH QUYỀN LỢI KHI CHẤM DỨT HỢP ĐỒNG</span>
+            <div id="tc-res-company-total" class="mt-1 font-mono-num text-3xl sm:text-4xl font-semibold text-[var(--accent)]">
+              0 đ
+            </div>
+            <p class="text-xs text-[var(--ink-muted)] mt-1">Khoản công ty thanh toán trực tiếp trong 14 ngày làm việc (chưa tính lương tháng cuối).</p>
+          </div>
+
+          <dl class="divide-y divide-[var(--border)] border-t border-[var(--border)] text-sm">
+            <div class="flex items-center justify-between gap-2 py-3">
+              <dt class="text-[var(--ink-secondary)]">Số năm tính trợ cấp (làm tròn theo NĐ 145)</dt>
+              <dd id="tc-out-years" class="font-mono-num font-semibold text-[var(--ink)]">0 năm</dd>
+            </div>
+            <div class="flex items-center justify-between gap-2 py-3">
+              <dt class="text-[var(--ink-secondary)]">Trợ cấp thôi việc / mất việc (Điều 46–47)</dt>
+              <dd id="tc-out-severance" class="font-mono-num font-semibold text-[var(--ink)]">0 đ</dd>
+            </div>
+            <div class="flex items-center justify-between gap-2 py-3">
+              <dt class="text-[var(--ink-secondary)]">Thanh toán ngày phép chưa nghỉ (100%)</dt>
+              <dd id="tc-out-leave" class="font-mono-num font-semibold text-[var(--ink)]">0 đ</dd>
+            </div>
+            <div class="flex items-center justify-between gap-2 py-3">
+              <dt class="text-[var(--ink-secondary)]">Bảo hiểm thất nghiệp (Quỹ BHTN chi trả)</dt>
+              <dd id="tc-out-bhtn" class="font-mono-num font-semibold text-[var(--grade-a)] text-right">0 tháng</dd>
+            </div>
+          </dl>
+
+          <div class="vn-callout !my-0 text-xs">
+            <div class="vn-callout-label">Nhắc việc sống còn</div>
+            <p id="tc-out-note" class="text-[var(--ink)]">
+              Nộp hồ sơ hưởng trợ cấp thất nghiệp trong đúng <strong>03 tháng</strong> kể từ ngày chấm dứt hợp đồng. Lưu ý: nếu bạn đơn phương nghỉ tự ý hoặc sai luật, bạn mất cả trợ cấp thôi việc lẫn BHTN.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap gap-3 pt-1 text-xs">
+            <a href={withBase('/chuyen-de/bi-sa-thai-lam-gi-truoc')} class="text-[var(--accent)] underline font-medium">
+              Đọc Checklist khi bị sa thải →
+            </a>
+            <a href={withBase('/chuong/19-dang-lam-nghi-viec-va-tai-nan-lao-dong')} class="text-[var(--ink-secondary)] underline">
+              Xem dẫn chứng Chương 19 →
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: TAX 2026 CALCULATOR -->
+    <section id="panel-thue" hidden class="mt-8 grid gap-8 lg:grid-cols-12 items-start">
+      <div class="lg:col-span-6 rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-5 sm:p-6 space-y-5">
+        <h2 class="font-display text-xl font-semibold text-[var(--ink)]">Thu nhập &amp; giảm trừ gia cảnh 2026</h2>
+
+        <div class="space-y-4">
+          <div>
+            <label for="tx-gross" class="block text-xs font-medium text-[var(--ink-secondary)] mb-1.5">
+              Thu nhập Gross hàng tháng (VNĐ)
+            </label>
+            <input
+              id="tx-gross"
+              type="text"
+              inputmode="numeric"
+              value="30.000.000"
+              class="w-full min-h-[44px] rounded-lg border border-[var(--border-strong)] bg-[var(--bg)] px-3.5 py-2 font-mono-num text-base text-[var(--ink)]"
+            />
+            <div class="mt-2 flex flex-wrap gap-1.5">
+              {['15.500.000', '20.000.000', '30.000.000', '40.000.000', '60.000.000'].map((preset) => (
+                <button
+                  type="button"
+                  data-tx-preset={preset}
+                  class="rounded-md border border-[var(--border)] bg-[var(--bg)] px-2.5 py-1 font-mono-num text-[11px] text-[var(--ink-secondary)] hover:border-[var(--accent)] cursor-pointer"
+                >
+                  {preset}
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div>
+              <label for="tx-dependents" class="block text-xs font-medium text-[var(--ink-secondary)] mb-1.5">
+                Số người phụ thuộc (6,2 triệu/người)
+              </label>
+              <input
+                id="tx-dependents"
+                type="number"
+                min="0"
+                max="15"
+                value="0"
+                class="w-full min-h-[44px] rounded-lg border border-[var(--border-strong)] bg-[var(--bg)] px-3.5 py-2 font-mono-num text-base text-[var(--ink)]"
+              />
+            </div>
+
+            <div>
+              <label for="tx-bh-base" class="block text-xs font-medium text-[var(--ink-secondary)] mb-1.5">
+                Mức lương đóng BH (trống = theo Gross)
+              </label>
+              <input
+                id="tx-bh-base"
+                type="text"
+                inputmode="numeric"
+                placeholder="Bằng lương Gross"
+                class="w-full min-h-[44px] rounded-lg border border-[var(--border-strong)] bg-[var(--bg)] px-3.5 py-2 font-mono-num text-base text-[var(--ink)]"
+              />
+            </div>
+          </div>
+
+          <div>
+            <label for="tx-region" class="block text-xs font-medium text-[var(--ink-secondary)] mb-1.5">
+              Vùng lương tối thiểu (trần BHTN 1% = 20× LTT vùng; BHXH/YT trần 46,8tr)
+            </label>
+            <select
+              id="tx-region"
+              class="w-full min-h-[44px] rounded-lg border border-[var(--border-strong)] bg-[var(--bg)] px-3.5 py-2 text-sm text-[var(--ink)]"
+            >
+              <option value="4960000">Vùng I (4,96 triệu → trần BHTN 99,2tr)</option>
+              <option value="4410000">Vùng II (4,41 triệu → trần BHTN 88,2tr)</option>
+              <option value="3860000">Vùng III (3,86 triệu → trần BHTN 77,2tr)</option>
+              <option value="3450000">Vùng IV (3,45 triệu → trần BHTN 69,0tr)</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tax Output Card -->
+      <div class="lg:col-span-6 space-y-4">
+        <div class="rounded-2xl border border-[var(--border-strong)] bg-[var(--surface)] p-5 sm:p-6 shadow-[var(--shadow-card)] space-y-5">
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div>
+              <span class="font-mono-num text-xs text-[var(--ink-muted)]">LƯƠNG NET THỰC NHẬN (2026)</span>
+              <div id="tx-out-net" class="mt-1 font-mono-num text-3xl font-semibold text-[var(--accent)]">0 đ</div>
+            </div>
+            <div>
+              <span class="font-mono-num text-xs text-[var(--ink-muted)]">THUẾ TNCN PHẢI NỘP (5 BẬC)</span>
+              <div id="tx-out-tax26" class="mt-1 font-mono-num text-3xl font-semibold text-[var(--ink)]">0 đ</div>
+            </div>
+          </div>
+
+          <div id="tx-savings-box" class="rounded-xl border border-[var(--grade-a)] bg-[var(--grade-a-bg)] p-4">
+            <p class="text-xs font-semibold text-[var(--grade-a)]">Chênh lệch so với luật cũ (11tr / 4,4tr · 7 bậc):</p>
+            <p id="tx-out-diff" class="mt-1 font-mono-num text-sm font-semibold text-[var(--ink)]"></p>
+          </div>
+
+          <dl class="divide-y divide-[var(--border)] border-t border-[var(--border)] text-sm">
+            <div class="flex items-center justify-between gap-2 py-2.5">
+              <dt class="text-[var(--ink-secondary)]">BHXH (8%) + BHYT (1,5%) + BHTN (1%)</dt>
+              <dd id="tx-out-bh" class="font-mono-num font-medium text-[var(--ink)]">0 đ</dd>
+            </div>
+            <div class="flex items-center justify-between gap-2 py-2.5">
+              <dt class="text-[var(--ink-secondary)]">Giảm trừ gia cảnh 2026 (15,5tr + 6,2tr × N)</dt>
+              <dd id="tx-out-deduct" class="font-mono-num font-medium text-[var(--ink)]">15.500.000 đ</dd>
+            </div>
+            <div class="flex items-center justify-between gap-2 py-2.5">
+              <dt class="text-[var(--ink-secondary)]">Thu nhập tính thuế 2026</dt>
+              <dd id="tx-out-taxable" class="font-mono-num font-medium text-[var(--ink)]">0 đ</dd>
+            </div>
+            <div class="flex items-center justify-between gap-2 py-2.5">
+              <dt class="text-[var(--ink-secondary)]">Thuế theo mức cũ (tham chiếu)</dt>
+              <dd id="tx-out-tax25" class="font-mono-num text-[var(--ink-muted)]">0 đ</dd>
+            </div>
+          </dl>
+
+          <p class="text-xs text-[var(--ink-muted)] leading-relaxed">
+            Biểu 5 bậc theo Điều 9 Luật Thuế TNCN 109/2025/QH15: đến 10tr (5%), trên 10–30tr (10%), trên 30–60tr (20%), trên 60–100tr (30%), trên 100tr (35%). Nhớ đăng ký đủ người phụ thuộc khi quyết toán!
+          </p>
+        </div>
+      </div>
+    </section>
+  </div>
+</BaseLayout>
+
+<script>
+  function parseVnd(val: string): number {
+    const digits = String(val || '').replace(/[^\d]/g, '');
+    return digits ? Number(digits) : 0;
+  }
+
+  function formatVnd(n: number): string {
+    return `${Math.round(n).toLocaleString('vi-VN')} đ`;
+  }
+
+  function attachMoneyMask(el: HTMLInputElement, onChange: () => void) {
+    el.addEventListener('input', () => {
+      const n = parseVnd(el.value);
+      el.value = el.value.trim() === '' ? '' : n.toLocaleString('vi-VN');
+      onChange();
+    });
+  }
+
+  // 2026 5-bracket monthly tax
+  function calcTax2026(taxable: number): number {
+    if (taxable <= 0) return 0;
+    const brackets: [number, number][] = [
+      [10_000_000, 0.05],
+      [20_000_000, 0.1],
+      [30_000_000, 0.2],
+      [40_000_000, 0.3],
+      [Infinity, 0.35],
+    ];
+    let rem = taxable;
+    let tax = 0;
+    for (const [cap, rate] of brackets) {
+      const slice = Math.min(rem, cap);
+      tax += slice * rate;
+      rem -= slice;
+      if (rem <= 0) break;
+    }
+    return tax;
+  }
+
+  // Legacy 7-bracket monthly tax for comparison
+  function calcTaxLegacy(taxable: number): number {
+    if (taxable <= 0) return 0;
+    const brackets: [number, number][] = [
+      [5_000_000, 0.05],
+      [5_000_000, 0.1],
+      [8_000_000, 0.15],
+      [14_000_000, 0.2],
+      [20_000_000, 0.25],
+      [28_000_000, 0.3],
+      [Infinity, 0.35],
+    ];
+    let rem = taxable;
+    let tax = 0;
+    for (const [cap, rate] of brackets) {
+      const slice = Math.min(rem, cap);
+      tax += slice * rate;
+      rem -= slice;
+      if (rem <= 0) break;
+    }
+    return tax;
+  }
+
+  function initCalculators() {
+    const panelTc = document.getElementById('panel-tro-cap');
+    const panelTx = document.getElementById('panel-thue');
+    if (!panelTc || !panelTx) return;
+
+    function switchTab(target: string) {
+      panelTc!.hidden = target !== 'tro-cap';
+      panelTx!.hidden = target !== 'thue';
+      document.querySelectorAll<HTMLButtonElement>('[data-tool-tab]').forEach((btn) => {
+        const act = btn.dataset.toolTab === target;
+        btn.setAttribute('aria-selected', String(act));
+        btn.className = act
+          ? 'whitespace-nowrap min-h-[44px] rounded-xl px-4 py-2 text-sm font-medium bg-[var(--accent)] text-[var(--accent-ink)] cursor-pointer'
+          : 'whitespace-nowrap min-h-[44px] rounded-xl border border-[var(--border-strong)] bg-[var(--surface)] px-4 py-2 text-sm font-medium text-[var(--ink-secondary)] cursor-pointer';
+      });
+    }
+
+    document.querySelectorAll<HTMLButtonElement>('[data-tool-tab]').forEach((btn) => {
+      btn.onclick = () => switchTab(btn.dataset.toolTab || 'tro-cap');
+    });
+    if (window.location.hash === '#thue') switchTab('thue');
+
+    // TAB 1 STATE & CALC
+    let tcReason = 'thoi-viec';
+    const tcSalary = document.getElementById('tc-salary') as HTMLInputElement;
+    const tcTotalY = document.getElementById('tc-years-total') as HTMLInputElement;
+    const tcBhtnY = document.getElementById('tc-years-bhtn') as HTMLInputElement;
+    const tcLeave = document.getElementById('tc-leave-days') as HTMLInputElement;
+    const tcBhtnMonths = document.getElementById('tc-bhtn-months') as HTMLInputElement;
+    const tcRegion = document.getElementById('tc-region') as HTMLSelectElement;
+
+    function computeTroCap() {
+      const salary = parseVnd(tcSalary.value);
+      const totalY = Math.max(0, Number(tcTotalY.value) || 0);
+      const bhtnY = Math.max(0, Number(tcBhtnY.value) || 0);
+      const leaveDays = Math.max(0, Number(tcLeave.value) || 0);
+      const bhtnMonths = Math.max(0, Math.floor(Number(tcBhtnMonths.value) || 0));
+      const minWage = Number(tcRegion.value) || 4_960_000;
+
+      // Rounding per NĐ 145/2020 Art.8: <=6m (<=0.5y remainder) -> +0.5, >6m -> +1
+      const rawEligible = Math.max(0, totalY - bhtnY);
+      let roundedY = 0;
+      if (totalY >= 1 && rawEligible > 0) {
+        const whole = Math.floor(rawEligible);
+        const frac = rawEligible - whole;
+        if (frac === 0) roundedY = whole;
+        else if (frac <= 0.5) roundedY = whole + 0.5;
+        else roundedY = whole + 1;
+      }
+
+      let severance = 0;
+      if (totalY >= 1) {
+        if (tcReason === 'mat-viec') {
+          severance = Math.max(2 * salary, roundedY * salary);
+        } else {
+          severance = roundedY * 0.5 * salary;
+        }
+      }
+
+      // Unused annual leave paid per day (1/22 of monthly salary standard approx, or /26)
+      const leavePay = (salary / 22) * leaveDays;
+
+      // BHTN months: 12-36m -> 3m; every +12m -> +1m, max 12m
+      let bhtnBenefitMonths = 0;
+      if (bhtnMonths >= 12) {
+        bhtnBenefitMonths = Math.min(12, 3 + Math.floor((bhtnMonths - 36) / 12));
+        if (bhtnMonths < 36) bhtnBenefitMonths = 3;
+      }
+      const bhtnCap = 5 * minWage;
+      const bhtnMonthly = Math.min(bhtnCap, salary * 0.6);
+
+      document.getElementById('tc-res-company-total')!.textContent = formatVnd(severance + leavePay);
+      document.getElementById('tc-out-years')!.textContent = `${roundedY} năm`;
+      document.getElementById('tc-out-severance')!.textContent = formatVnd(severance);
+      document.getElementById('tc-out-leave')!.textContent = formatVnd(leavePay);
+      document.getElementById('tc-out-bhtn')!.textContent =
+        bhtnBenefitMonths > 0
+          ? `${bhtnBenefitMonths} tháng × ${formatVnd(bhtnMonthly)}/tháng`
+          : 'Chưa đủ 12 tháng đóng BHTN';
+    }
+
+    document.querySelectorAll<HTMLButtonElement>('[data-tc-reason]').forEach((btn) => {
+      btn.onclick = () => {
+        tcReason = btn.dataset.tcReason || 'thoi-viec';
+        document.querySelectorAll<HTMLButtonElement>('[data-tc-reason]').forEach((b) => {
+          const act = b === btn;
+          b.setAttribute('aria-pressed', String(act));
+          b.className = act
+            ? 'min-h-[44px] rounded-lg border border-[var(--accent)] bg-[var(--accent-soft)] px-3 py-2 text-left text-xs font-semibold text-[var(--accent)] cursor-pointer'
+            : 'min-h-[44px] rounded-lg border border-[var(--border-strong)] bg-[var(--bg)] px-3 py-2 text-left text-xs font-medium text-[var(--ink-secondary)] cursor-pointer';
+        });
+        computeTroCap();
+      };
+    });
+
+    attachMoneyMask(tcSalary, computeTroCap);
+    [tcTotalY, tcBhtnY, tcLeave, tcBhtnMonths, tcRegion].forEach((el) => {
+      el.addEventListener('input', computeTroCap);
+      el.addEventListener('change', computeTroCap);
+    });
+
+    // TAB 2 STATE & CALC
+    const txGross = document.getElementById('tx-gross') as HTMLInputElement;
+    const txDep = document.getElementById('tx-dependents') as HTMLInputElement;
+    const txBhBase = document.getElementById('tx-bh-base') as HTMLInputElement;
+    const txRegion = document.getElementById('tx-region') as HTMLSelectElement;
+
+    function computeTax() {
+      const gross = parseVnd(txGross.value);
+      const dep = Math.max(0, Math.floor(Number(txDep.value) || 0));
+      const customBh = txBhBase.value.trim() ? parseVnd(txBhBase.value) : gross;
+      const minWage = Number(txRegion.value) || 4_960_000;
+
+      // BHXH (8%) + BHYT (1.5%) capped at 20 * 2.34tr = 46.8tr; BHTN (1%) capped at 20 * minWage
+      const baseBhxh = Math.min(customBh, 46_800_000);
+      const baseBhtn = Math.min(customBh, 20 * minWage);
+      const insurance = baseBhxh * 0.095 + baseBhtn * 0.01;
+
+      const deduct26 = 15_500_000 + dep * 6_200_000;
+      const taxable26 = Math.max(0, gross - insurance - deduct26);
+      const tax26 = calcTax2026(taxable26);
+      const net26 = Math.max(0, gross - insurance - tax26);
+
+      const deductOld = 11_000_000 + dep * 4_400_000;
+      const taxableOld = Math.max(0, gross - insurance - deductOld);
+      const taxOld = calcTaxLegacy(taxableOld);
+      const savedMonth = Math.max(0, taxOld - tax26);
+
+      document.getElementById('tx-out-net')!.textContent = formatVnd(net26);
+      document.getElementById('tx-out-tax26')!.textContent = formatVnd(tax26);
+      document.getElementById('tx-out-bh')!.textContent = formatVnd(insurance);
+      document.getElementById('tx-out-deduct')!.textContent = formatVnd(deduct26);
+      document.getElementById('tx-out-taxable')!.textContent = formatVnd(taxable26);
+      document.getElementById('tx-out-tax25')!.textContent = formatVnd(taxOld);
+      document.getElementById('tx-out-diff')!.textContent =
+        savedMonth > 0
+          ? `Bạn tiết kiệm thêm ${formatVnd(savedMonth)}/tháng (${formatVnd(savedMonth * 12)}/năm)`
+          : 'Mức thu nhập này hiện nộp thuế 0 đ ở cả hai biểu.';
+    }
+
+    attachMoneyMask(txGross, computeTax);
+    attachMoneyMask(txBhBase, computeTax);
+    [txDep, txRegion].forEach((el) => {
+      el.addEventListener('input', computeTax);
+      el.addEventListener('change', computeTax);
+    });
+    document.querySelectorAll<HTMLButtonElement>('[data-tx-preset]').forEach((btn) => {
+      btn.onclick = () => {
+        txGross.value = btn.dataset.txPreset || '';
+        computeTax();
+      };
+    });
+
+    computeTroCap();
+    computeTax();
+  }
+
+  document.addEventListener('astro:page-load', initCalculators);
+</script>

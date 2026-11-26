@@ -1,20 +1,28 @@
 ---
+import chapters from '@/data/chapters.json';
+import pillars from '@/data/pillars.json';
 import { withBase } from '@/lib/paths';
 
 const pathname = Astro.url.pathname;
-const navItems = [
-  { label: 'Mục lục', href: withBase('/#muc-luc'), match: '/' },
-  { label: 'Chuyên đề', href: withBase('/#chuyen-de'), match: '/chuyen-de' },
-  { label: 'Tự kiểm tra', href: withBase('/tu-kiem-tra'), match: '/tu-kiem-tra' },
-  { label: 'Về dự án', href: withBase('/ve-du-an'), match: '/ve-du-an' },
-];
+const chapterByNum = new Map(
+  chapters.map((c) => [c.num, { num: c.num, slug: c.slug, title: c.title }])
+);
+const pillarGroups = pillars.map((p) => ({
+  id: p.id,
+  shortName: p.shortName,
+  name: p.name,
+  chapters: p.chapters
+    .map((num) => chapterByNum.get(num))
+    .filter((c): c is { num: number; slug: string; title: string } => Boolean(c)),
+}));
 ---
 
-<header class="sticky top-0 z-40 border-b border-[var(--border)] bg-[color-mix(in_srgb,var(--bg)_90%,transparent)] backdrop-blur-md">
-  <div class="mx-auto flex h-14 max-w-6xl items-center justify-between gap-3 px-4 sm:px-6">
+<header class="sticky top-0 z-40 border-b border-[var(--border)] bg-[color-mix(in_srgb,var(--bg)_92%,transparent)] backdrop-blur-md">
+  <div class="mx-auto flex h-14 max-w-6xl items-center justify-between gap-2 px-4 sm:px-6">
+    <!-- Brand -->
     <a
       href={withBase('/')}
-      class="group flex items-center gap-2.5 text-[var(--ink)] no-underline shrink-0"
+      class="group flex items-center gap-2.5 text-[var(--ink)] no-underline shrink-0 min-h-[44px]"
     >
       <span class="flex h-7 w-7 items-center justify-center rounded-md bg-[var(--accent)] text-[var(--accent-ink)] transition-transform duration-150 group-hover:scale-[1.03]">
         <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -27,43 +35,105 @@ const navItems = [
       </span>
     </a>
 
-    <nav aria-label="Điều hướng chính" class="hidden md:flex items-center gap-6 text-sm text-[var(--ink-secondary)]">
-      {navItems.map((item) => {
-        const isActive = item.match !== '/' && pathname.includes(item.match);
-        return (
-          <a
-            href={item.href}
-            class={`no-underline transition-colors hover:text-[var(--ink)] ${isActive ? 'text-[var(--ink)] font-medium' : ''}`}
-          >
-            {item.label}
-          </a>
-        );
-      })}
+    <!-- Desktop Navigation -->
+    <nav aria-label="Điều hướng chính" class="hidden lg:flex items-center gap-5 text-sm text-[var(--ink-secondary)]">
+      <div class="relative">
+        <button
+          type="button"
+          id="mega-menu-trigger"
+          aria-expanded="false"
+          aria-controls="mega-menu-panel"
+          class="inline-flex items-center gap-1 py-2 text-sm text-[var(--ink-secondary)] hover:text-[var(--ink)] transition-colors cursor-pointer"
+        >
+          <span>Mục lục 36 chương</span>
+          <svg class="h-3.5 w-3.5 transition-transform duration-150" data-mega-chevron viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m6 9 6 6 6-6" />
+          </svg>
+        </button>
+      </div>
+
+      <a
+        href={withBase('/#chuyen-de')}
+        class={`no-underline py-2 transition-colors hover:text-[var(--ink)] ${pathname.includes('/chuyen-de') ? 'text-[var(--ink)] font-semibold' : ''}`}
+      >
+        Chuyên đề
+      </a>
+
+      <a
+        href={withBase('/tu-kiem-tra')}
+        class={`no-underline py-2 transition-colors hover:text-[var(--ink)] ${pathname.includes('/tu-kiem-tra') ? 'text-[var(--ink)] font-semibold' : ''}`}
+      >
+        Tự kiểm tra
+      </a>
+
+      <a
+        href={withBase('/hieu-lam')}
+        class={`no-underline py-2 transition-colors hover:text-[var(--ink)] ${pathname.includes('/hieu-lam') ? 'text-[var(--ink)] font-semibold' : ''}`}
+      >
+        Quiz Hiểu lầm
+      </a>
+
+      <a
+        href={withBase('/cong-cu')}
+        class={`no-underline py-2 transition-colors hover:text-[var(--ink)] ${pathname.includes('/cong-cu') ? 'text-[var(--ink)] font-semibold' : ''}`}
+      >
+        Công cụ Luật VN
+      </a>
+
+      <a
+        href={withBase('/da-luu')}
+        class={`inline-flex items-center gap-1.5 no-underline py-2 transition-colors hover:text-[var(--ink)] ${pathname.includes('/da-luu') ? 'text-[var(--ink)] font-semibold' : ''}`}
+      >
+        <span>Sổ tay</span>
+        <span
+          data-saved-count
+          hidden
+          class="font-mono-num rounded-full bg-[var(--accent-soft)] px-1.5 py-0.5 text-[10px] font-semibold text-[var(--accent)] leading-none"
+        ></span>
+      </a>
     </nav>
 
-    <div class="flex items-center gap-2">
+    <!-- Right Controls -->
+    <div class="flex items-center gap-1.5 sm:gap-2">
       <button
         type="button"
         data-open-search
         aria-label="Tìm kiếm lời khuyên và chương"
-        class="flex items-center gap-2 rounded-lg border border-[var(--border-strong)] bg-[var(--surface)] px-2.5 py-1.5 text-sm text-[var(--ink-secondary)] transition-colors hover:border-[var(--accent)] hover:text-[var(--ink)] cursor-pointer"
+        class="inline-flex min-h-[44px] min-w-[44px] lg:min-h-0 lg:min-w-0 items-center justify-center gap-2 rounded-lg border border-[var(--border-strong)] bg-[var(--surface)] px-2.5 py-1.5 text-sm text-[var(--ink-secondary)] transition-colors hover:border-[var(--accent)] hover:text-[var(--ink)] cursor-pointer"
       >
         <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <circle cx="11" cy="11" r="7" />
           <path d="m20 20-3.5-3.5" />
         </svg>
-        <span class="hidden sm:inline">Tìm nhanh</span>
-        <kbd class="hidden sm:inline-block rounded border border-[var(--border)] bg-[var(--surface-muted)] px-1.5 py-0.5 font-mono-num text-[11px] text-[var(--ink-muted)]">
+        <span class="hidden sm:inline text-xs font-medium">Tìm nhanh</span>
+        <kbd class="hidden lg:inline-block rounded border border-[var(--border)] bg-[var(--surface-muted)] px-1.5 py-0.5 font-mono-num text-[11px] text-[var(--ink-muted)]">
           ⌘K
         </kbd>
       </button>
 
+      <!-- Mobile Saved Shortcut -->
+      <a
+        href={withBase('/da-luu')}
+        aria-label="Sổ tay đã lưu và tiến độ"
+        class="relative lg:hidden inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-lg border border-[var(--border)] bg-[var(--surface)] text-[var(--ink-secondary)] no-underline hover:text-[var(--ink)]"
+      >
+        <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z" />
+        </svg>
+        <span
+          data-saved-count
+          hidden
+          class="absolute -top-1 -right-1 font-mono-num rounded-full bg-[var(--accent)] px-1.5 py-0.5 text-[10px] font-semibold text-[var(--accent-ink)] leading-none"
+        ></span>
+      </a>
+
+      <!-- Desktop Theme Cycle -->
       <button
         type="button"
         data-cycle-theme
         aria-label="Đổi chế độ ánh sáng đọc sách"
         title="Đổi chế độ đọc (Giấy sáng / Giấy ấm / Đêm sâu)"
-        class="flex items-center gap-1.5 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-2.5 py-1.5 text-xs font-medium text-[var(--ink-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--ink)] cursor-pointer"
+        class="hidden lg:inline-flex items-center gap-1.5 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-2.5 py-1.5 text-xs font-medium text-[var(--ink-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--ink)] cursor-pointer"
       >
         <svg class="h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <circle cx="12" cy="12" r="4" />
@@ -71,19 +141,219 @@ const navItems = [
         </svg>
         <span data-theme-label>Giấy sáng</span>
       </button>
+
+      <!-- Mobile Hamburger Menu -->
+      <button
+        type="button"
+        id="mobile-nav-toggle"
+        aria-expanded="false"
+        aria-controls="mobile-nav-drawer"
+        aria-label="Mở trình đơn điều hướng"
+        class="lg:hidden inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-lg border border-[var(--border-strong)] bg-[var(--surface)] text-[var(--ink)] cursor-pointer"
+      >
+        <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
     </div>
   </div>
-  <nav aria-label="Điều hướng di động" class="flex md:hidden items-center justify-between gap-2 border-t border-[var(--border)] px-4 py-1.5 text-xs text-[var(--ink-secondary)] overflow-x-auto">
-    {navItems.map((item) => {
-      const isActive = item.match !== '/' && pathname.includes(item.match);
-      return (
-        <a
-          href={item.href}
-          class={`whitespace-nowrap no-underline py-1 transition-colors hover:text-[var(--ink)] ${isActive ? 'text-[var(--accent)] font-semibold' : ''}`}
-        >
-          {item.label}
-        </a>
-      );
-    })}
-  </nav>
+
+  <!-- Desktop 6-Pillar / 36-Chapter Mega-Menu -->
+  <div
+    id="mega-menu-panel"
+    hidden
+    class="hidden lg:block border-t border-[var(--border)] bg-[var(--surface)] shadow-xl"
+  >
+    <div class="mx-auto max-w-6xl px-6 py-6">
+      <div class="flex items-center justify-between gap-4 pb-4 mb-4 border-b border-[var(--border)]">
+        <p class="text-xs font-semibold text-[var(--ink)]">
+          Truy cập nhanh 36 chương theo 6 trụ cột
+        </p>
+        <div class="flex items-center gap-3 text-xs">
+          <a href={withBase('/#muc-luc')} data-mega-close class="text-[var(--accent)] underline">Xem trang tổng quan</a>
+          <button type="button" id="mega-menu-close" class="text-[var(--ink-muted)] hover:text-[var(--ink)] cursor-pointer">Đóng (ESC)</button>
+        </div>
+      </div>
+      <div class="grid grid-cols-3 gap-6">
+        {pillarGroups.map((pg) => (
+          <div class="space-y-1.5">
+            <a
+              href={withBase(`/#${pg.id}`)}
+              data-mega-close
+              class="block text-xs font-semibold text-[var(--accent)] no-underline hover:underline"
+            >
+              {pg.name}
+            </a>
+            <ul class="space-y-1 text-xs">
+              {pg.chapters.map((ch) => (
+                <li>
+                  <a
+                    href={withBase(`/chuong/${ch.slug}`)}
+                    data-mega-close
+                    class="flex items-baseline gap-1.5 rounded px-1.5 py-0.5 text-[var(--ink-secondary)] no-underline hover:bg-[var(--surface-muted)] hover:text-[var(--ink)] transition-colors"
+                  >
+                    <span class="font-mono-num text-[10px] text-[var(--ink-muted)] shrink-0">{String(ch.num).padStart(2, '0')}</span>
+                    <span class="truncate">{ch.title}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+    </div>
+  </div>
 </header>
+
+<!-- Mobile Navigation Drawer Sheet -->
+<div
+  id="mobile-nav-drawer"
+  hidden
+  role="dialog"
+  aria-modal="true"
+  aria-label="Trình đơn điều hướng di động"
+  class="fixed inset-0 z-50 lg:hidden bg-black/50 backdrop-blur-[2px]"
+>
+  <div class="ml-auto flex h-full w-full max-w-sm flex-col bg-[var(--surface)] border-l border-[var(--border-strong)] shadow-2xl overflow-y-auto">
+    <div class="flex h-14 items-center justify-between border-b border-[var(--border)] px-4 shrink-0">
+      <span class="font-display text-lg font-semibold text-[var(--ink)]">Sống Đáng Giá</span>
+      <button
+        type="button"
+        id="mobile-nav-close"
+        aria-label="Đóng trình đơn"
+        class="inline-flex h-11 w-11 items-center justify-center rounded-lg border border-[var(--border)] text-[var(--ink)] cursor-pointer"
+      >
+        <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <nav aria-label="Liên kết di động" class="p-4 space-y-1">
+      <a href={withBase('/#muc-luc')} data-mobile-nav-link class="flex min-h-[48px] items-center justify-between rounded-xl px-3.5 text-sm font-medium text-[var(--ink)] no-underline hover:bg-[var(--surface-muted)]">
+        <span>Mục lục 36 chương</span>
+        <span class="font-mono-num text-xs text-[var(--ink-muted)]">785 mục</span>
+      </a>
+      <a href={withBase('/#chuyen-de')} data-mobile-nav-link class="flex min-h-[48px] items-center justify-between rounded-xl px-3.5 text-sm font-medium text-[var(--ink)] no-underline hover:bg-[var(--surface-muted)]">
+        <span>10 Chuyên đề khủng hoảng</span>
+        <span class="font-mono-num text-xs text-[var(--ink-muted)]">Checklist</span>
+      </a>
+      <a href={withBase('/tu-kiem-tra')} data-mobile-nav-link class="flex min-h-[48px] items-center justify-between rounded-xl px-3.5 text-sm font-medium text-[var(--ink)] no-underline hover:bg-[var(--surface-muted)]">
+        <span>Tự kiểm tra 3 phút</span>
+        <span class="font-mono-num text-xs text-[var(--accent)]">62 câu</span>
+      </a>
+      <a href={withBase('/hieu-lam')} data-mobile-nav-link class="flex min-h-[48px] items-center justify-between rounded-xl px-3.5 text-sm font-medium text-[var(--ink)] no-underline hover:bg-[var(--surface-muted)]">
+        <span>Quiz: Tưởng vậy mà không phải</span>
+        <span class="font-mono-num text-xs text-[var(--ink-muted)]">10 câu</span>
+      </a>
+      <a href={withBase('/cong-cu')} data-mobile-nav-link class="flex min-h-[48px] items-center justify-between rounded-xl px-3.5 text-sm font-medium text-[var(--ink)] no-underline hover:bg-[var(--surface-muted)]">
+        <span>Công cụ Luật VN 2025–2026</span>
+        <span class="font-mono-num text-xs text-[var(--ink-muted)]">2 máy tính</span>
+      </a>
+      <a href={withBase('/da-luu')} data-mobile-nav-link class="flex min-h-[48px] items-center justify-between rounded-xl px-3.5 text-sm font-medium text-[var(--ink)] no-underline hover:bg-[var(--surface-muted)]">
+        <span>Sổ tay của tôi (Đã lưu &amp; Tiến độ)</span>
+        <span data-saved-count hidden class="font-mono-num rounded-full bg-[var(--accent)] px-2 py-0.5 text-[11px] font-semibold text-[var(--accent-ink)]"></span>
+      </a>
+      <a href={withBase('/ve-du-an')} data-mobile-nav-link class="flex min-h-[48px] items-center justify-between rounded-xl px-3.5 text-sm font-medium text-[var(--ink)] no-underline hover:bg-[var(--surface-muted)]">
+        <span>Về dự án &amp; Giấy phép CC BY 4.0</span>
+      </a>
+    </nav>
+
+    <div class="mt-auto border-t border-[var(--border)] bg-[var(--bg)] p-4 space-y-4">
+      <div>
+        <p class="text-xs font-medium text-[var(--ink-secondary)] mb-2">Ánh sáng trang đọc</p>
+        <div class="grid grid-cols-3 gap-2" role="group" aria-label="Chọn màu giấy">
+          <button type="button" data-set-theme="light" class="min-h-[44px] rounded-lg border border-[var(--border-strong)] bg-[#F6F4EF] px-2 text-xs font-medium text-[#161817] aria-[pressed=true]:ring-2 aria-[pressed=true]:ring-[var(--accent)] cursor-pointer">
+            Giấy sáng
+          </button>
+          <button type="button" data-set-theme="sepia" class="min-h-[44px] rounded-lg border border-[var(--border-strong)] bg-[#EDE4D3] px-2 text-xs font-medium text-[#241E16] aria-[pressed=true]:ring-2 aria-[pressed=true]:ring-[var(--accent)] cursor-pointer">
+            Giấy ấm
+          </button>
+          <button type="button" data-set-theme="dark" class="min-h-[44px] rounded-lg border border-[var(--border-strong)] bg-[#111312] px-2 text-xs font-medium text-[#ECEAE3] aria-[pressed=true]:ring-2 aria-[pressed=true]:ring-[var(--accent)] cursor-pointer">
+            Đêm sâu
+          </button>
+        </div>
+      </div>
+
+      <div>
+        <p class="text-xs font-medium text-[var(--ink-secondary)] mb-2">Cỡ chữ đọc sách</p>
+        <div class="grid grid-cols-3 gap-2" role="group" aria-label="Cỡ chữ">
+          <button type="button" data-font-btn="sm" class="min-h-[44px] rounded-lg border border-[var(--border-strong)] bg-[var(--surface)] text-xs font-medium text-[var(--ink-secondary)] data-[active=true]:border-[var(--accent)] data-[active=true]:bg-[var(--accent)] data-[active=true]:text-[var(--accent-ink)] cursor-pointer">
+            Nhỏ (A-)
+          </button>
+          <button type="button" data-font-btn="md" class="min-h-[44px] rounded-lg border border-[var(--border-strong)] bg-[var(--surface)] text-xs font-medium text-[var(--ink-secondary)] data-[active=true]:border-[var(--accent)] data-[active=true]:bg-[var(--accent)] data-[active=true]:text-[var(--accent-ink)] cursor-pointer">
+            Vừa (A)
+          </button>
+          <button type="button" data-font-btn="lg" class="min-h-[44px] rounded-lg border border-[var(--border-strong)] bg-[var(--surface)] text-xs font-medium text-[var(--ink-secondary)] data-[active=true]:border-[var(--accent)] data-[active=true]:bg-[var(--accent)] data-[active=true]:text-[var(--accent-ink)] cursor-pointer">
+            Lớn (A+)
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  function initTopNav() {
+    // Desktop Mega Menu
+    const megaTrigger = document.getElementById('mega-menu-trigger');
+    const megaPanel = document.getElementById('mega-menu-panel');
+    const megaClose = document.getElementById('mega-menu-close');
+
+    function closeMega() {
+      if (!megaPanel || !megaTrigger) return;
+      megaPanel.hidden = true;
+      megaTrigger.setAttribute('aria-expanded', 'false');
+    }
+
+    if (megaTrigger && megaPanel) {
+      megaTrigger.onclick = (e) => {
+        e.stopPropagation();
+        const willOpen = megaPanel.hidden;
+        megaPanel.hidden = !willOpen;
+        megaTrigger.setAttribute('aria-expanded', String(willOpen));
+      };
+      megaClose?.addEventListener('click', closeMega);
+      megaPanel.querySelectorAll('[data-mega-close]').forEach((el) => {
+        el.addEventListener('click', closeMega);
+      });
+      document.addEventListener('click', (e) => {
+        if (!megaPanel.hidden && !megaPanel.contains(e.target as Node) && e.target !== megaTrigger) {
+          closeMega();
+        }
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeMega();
+      });
+    }
+
+    // Mobile Nav Drawer
+    const mobToggle = document.getElementById('mobile-nav-toggle');
+    const mobDrawer = document.getElementById('mobile-nav-drawer');
+    const mobClose = document.getElementById('mobile-nav-close');
+
+    function closeMobDrawer() {
+      if (!mobDrawer || !mobToggle) return;
+      mobDrawer.hidden = true;
+      mobToggle.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    }
+
+    if (mobToggle && mobDrawer && mobClose) {
+      mobToggle.onclick = () => {
+        mobDrawer.hidden = false;
+        mobToggle.setAttribute('aria-expanded', 'true');
+        document.body.style.overflow = 'hidden';
+      };
+      mobClose.onclick = closeMobDrawer;
+      mobDrawer.onclick = (e) => {
+        if (e.target === mobDrawer) closeMobDrawer();
+      };
+      mobDrawer.querySelectorAll('[data-mobile-nav-link]').forEach((a) => {
+        a.addEventListener('click', closeMobDrawer);
+      });
+    }
+  }
+
+  document.addEventListener('astro:page-load', initTopNav);
+</script>

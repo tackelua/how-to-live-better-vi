@@ -26,6 +26,10 @@ const sourceUrl =
   essay.sourceRepo === 'quangpao/HowToLiveBetter'
     ? `https://github.com/quangpao/HowToLiveBetter/blob/main/${essay.sourceFile}`
     : `https://github.com/luonglb/song-dang-tien/blob/main/${essay.sourceFile}`;
+
+const vnCalloutCount = (essay.html.match(/class="vn-callout"/g) || []).length;
+const hasOrderedSteps = /<ol[\s>]/.test(essay.html);
+const showLayoffToolBanner = essay.slug === 'bi-sa-thai-lam-gi-truoc';
 ---
 
 <BaseLayout
@@ -33,8 +37,8 @@ const sourceUrl =
   description={meta.deck || essay.title}
   showProgressBar={true}
 >
-  <div class="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-12">
-    <nav aria-label="Breadcrumb" class="mb-6 flex flex-wrap items-center gap-2 text-xs text-[var(--ink-muted)]">
+  <div class="mx-auto max-w-6xl px-4 py-6 sm:px-6 sm:py-10 pb-24 lg:pb-12">
+    <nav aria-label="Breadcrumb" class="mb-5 flex flex-wrap items-center gap-2 text-xs text-[var(--ink-muted)]">
       <a href={withBase('/')} class="hover:text-[var(--ink)] no-underline">Trang chủ</a>
       <span aria-hidden="true">/</span>
       <a href={withBase('/#chuyen-de')} class="hover:text-[var(--ink)] no-underline">Chuyên đề dài</a>
@@ -47,13 +51,13 @@ const sourceUrl =
       <aside class="hidden lg:block lg:col-span-3 lg:sticky lg:top-20 space-y-4">
         <div class="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4">
           <p class="text-xs font-semibold text-[var(--ink)] mb-3">Trong bài viết này</p>
-          <ul class="space-y-2 text-xs text-[var(--ink-secondary)] max-h-[62vh] overflow-y-auto pr-1">
+          <ul class="toc-fade-mask space-y-1 text-xs text-[var(--ink-secondary)] max-h-[62vh] overflow-y-auto pr-1 pb-4">
             {essay.headings.map((h) => (
               <li class={h.level === 3 ? 'pl-3' : ''}>
                 <a
                   href={`#${h.id}`}
                   data-toc-link={h.id}
-                  class="block py-0.5 leading-snug no-underline hover:text-[var(--accent)] transition-colors"
+                  class="block rounded px-2 py-1 leading-snug no-underline border-l-2 border-transparent hover:bg-[var(--surface-muted)] hover:text-[var(--ink)] transition-colors"
                 >
                   {h.text}
                 </a>
@@ -64,7 +68,7 @@ const sourceUrl =
       </aside>
 
       <!-- Reading Column -->
-      <article class="lg:col-span-9 max-w-[66ch]">
+      <article class="lg:col-span-9 max-w-[66ch] min-w-0">
         <header class="border-b border-[var(--border)] pb-7">
           <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
             <div class="flex flex-wrap items-center gap-2 text-xs">
@@ -76,10 +80,10 @@ const sourceUrl =
               </span>
             </div>
 
-            <div class="flex items-center gap-1 rounded-lg border border-[var(--border)] bg-[var(--surface)] p-0.5 text-xs" role="group" aria-label="Cỡ chữ đọc">
-              <button type="button" data-font-btn="sm" class="rounded px-2 py-1 text-[var(--ink-secondary)] hover:text-[var(--ink)] cursor-pointer">A-</button>
-              <button type="button" data-font-btn="md" class="rounded px-2 py-1 text-[var(--ink-secondary)] hover:text-[var(--ink)] cursor-pointer">A</button>
-              <button type="button" data-font-btn="lg" class="rounded px-2 py-1 text-[var(--ink-secondary)] hover:text-[var(--ink)] cursor-pointer">A+</button>
+            <div class="hidden lg:flex items-center gap-1 rounded-lg border border-[var(--border)] bg-[var(--surface)] p-0.5 text-xs" role="group" aria-label="Cỡ chữ đọc">
+              <button type="button" data-font-btn="sm" class="rounded px-2 py-1 text-[var(--ink-secondary)] data-[active=true]:bg-[var(--accent)] data-[active=true]:text-[var(--accent-ink)] data-[active=true]:font-semibold cursor-pointer">A-</button>
+              <button type="button" data-font-btn="md" class="rounded px-2 py-1 text-[var(--ink-secondary)] data-[active=true]:bg-[var(--accent)] data-[active=true]:text-[var(--accent-ink)] data-[active=true]:font-semibold cursor-pointer">A</button>
+              <button type="button" data-font-btn="lg" class="rounded px-2 py-1 text-[var(--ink-secondary)] data-[active=true]:bg-[var(--accent)] data-[active=true]:text-[var(--accent-ink)] data-[active=true]:font-semibold cursor-pointer">A+</button>
             </div>
           </div>
 
@@ -88,7 +92,7 @@ const sourceUrl =
           </h1>
 
           {meta.deck && (
-            <p class="mt-4 text-lg text-[var(--ink-secondary)] leading-relaxed">
+            <p class="mt-4 text-base sm:text-lg text-[var(--ink-secondary)] leading-relaxed">
               {meta.deck}
             </p>
           )}
@@ -98,24 +102,68 @@ const sourceUrl =
           </p>
         </header>
 
-        {essay.headings.length > 0 && (
-          <details class="lg:hidden mt-6 rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4">
-            <summary class="cursor-pointer text-sm font-medium text-[var(--ink)]">
-              Mục lục bài viết ({essay.headings.length} phần)
-            </summary>
-            <ul class="mt-3 space-y-2 text-xs text-[var(--ink-secondary)] border-t border-[var(--border)] pt-3">
-              {essay.headings.map((h) => (
-                <li class={h.level === 3 ? 'pl-3' : ''}>
-                  <a href={`#${h.id}`} class="block py-0.5 no-underline hover:text-[var(--accent)]">
-                    {h.text}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </details>
+        <!-- VN Law Callout First Jump Banner -->
+        {vnCalloutCount > 0 && essay.slug !== 'phap-luat-viet-nam' && (
+          <div class="mt-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3 rounded-xl border border-[var(--amber-border)] bg-[var(--amber-soft)] px-4 py-3 text-xs">
+            <p class="text-[var(--ink)] leading-relaxed m-0">
+              Bài gốc theo bối cảnh Trung Quốc — đã bổ sung <strong>{vnCalloutCount} khung Đối chiếu Pháp luật Việt Nam</strong> ngay bên dưới từng mục.
+            </p>
+            <button
+              type="button"
+              id="jump-first-vn-law"
+              class="shrink-0 self-start sm:self-auto min-h-[36px] rounded-lg border border-[var(--amber-border)] bg-[var(--surface)] px-3 py-1.5 font-semibold text-[var(--amber)] hover:border-[var(--amber)] cursor-pointer"
+            >
+              Xem mục Luật VN đầu tiên ↓
+            </button>
+          </div>
         )}
 
-        <div class="essay-prose mt-8" set:html={prepareHtml(essay.html)} />
+        <!-- Direct Tool Cross-Link for Layoff Essay -->
+        {showLayoffToolBanner && (
+          <a
+            href={withBase('/cong-cu#tro-cap')}
+            class="mt-4 flex items-center justify-between gap-3 rounded-xl border border-[var(--accent-border)] bg-[var(--accent-soft)] px-4 py-3 text-xs font-medium text-[var(--ink)] no-underline hover:border-[var(--accent)] transition-colors"
+          >
+            <span>Cần ước tính số tiền? Tính nhanh trợ cấp thôi việc, phép năm &amp; BHTN theo Luật VN 2025–2026</span>
+            <span class="shrink-0 font-semibold text-[var(--accent)]">Mở máy tính →</span>
+          </a>
+        )}
+
+        <!-- Interactive Checklist Progress Bar -->
+        {hasOrderedSteps && (
+          <div id="essay-checklist-bar" class="mt-6 rounded-xl border border-[var(--border-strong)] bg-[var(--surface)] p-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <p class="text-xs font-semibold text-[var(--ink)]">
+                  Chế độ Checklist thực hành: <span id="essay-check-counter" class="font-mono-num text-[var(--accent)]">0 / 0 bước</span>
+                </p>
+                <p class="text-[11px] text-[var(--ink-muted)] mt-0.5">Bấm vào từng bước có đánh số bên dưới để đánh dấu (lưu ngay trên máy).</p>
+              </div>
+              <div class="flex items-center gap-2">
+                <button
+                  type="button"
+                  id="essay-check-toggle-mode"
+                  aria-pressed="true"
+                  class="min-h-[34px] rounded-lg border border-[var(--accent)] bg-[var(--accent)] px-3 py-1 text-xs font-medium text-[var(--accent-ink)] cursor-pointer"
+                >
+                  Đang bật Checklist
+                </button>
+                <button
+                  type="button"
+                  id="essay-check-reset"
+                  class="min-h-[34px] rounded-lg border border-[var(--border)] bg-[var(--bg)] px-2.5 py-1 text-xs text-[var(--ink-muted)] hover:text-[var(--ink)] cursor-pointer"
+                >
+                  Đặt lại
+                </button>
+              </div>
+            </div>
+            <div class="mt-3 h-1.5 w-full overflow-hidden rounded-full bg-[var(--surface-muted)]">
+              <div id="essay-check-progress" class="h-full w-0 bg-[var(--accent)] transition-[width] duration-200"></div>
+            </div>
+          </div>
+        )}
+
+        <div id="essay-prose-body" class="essay-prose essay-checklist-mode mt-7" set:html={prepareHtml(essay.html)} />
 
         <nav aria-label="Chuyển bài chuyên đề" class="mt-14 grid gap-4 border-t border-[var(--border)] pt-8 sm:grid-cols-2">
           {prevEssay ? (
@@ -123,7 +171,7 @@ const sourceUrl =
               href={withBase(`/chuyen-de/${prevEssay.slug}`)}
               class="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 no-underline hover:border-[var(--accent)] transition-colors"
             >
-              <span class="text-xs text-[var(--ink-muted)]">Bài trước</span>
+              <span class="text-xs text-[var(--ink-muted)]">← Bài trước</span>
               <p class="mt-1 font-medium text-sm text-[var(--ink)]">{prevEssay.title}</p>
             </a>
           ) : (
@@ -135,7 +183,7 @@ const sourceUrl =
               href={withBase(`/chuyen-de/${nextEssay.slug}`)}
               class="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 text-right no-underline hover:border-[var(--accent)] transition-colors"
             >
-              <span class="text-xs text-[var(--ink-muted)]">Bài tiếp theo</span>
+              <span class="text-xs text-[var(--ink-muted)]">Bài tiếp theo →</span>
               <p class="mt-1 font-medium text-sm text-[var(--ink)]">{nextEssay.title}</p>
             </a>
           )}
@@ -143,34 +191,272 @@ const sourceUrl =
       </article>
     </div>
   </div>
+
+  <!-- Mobile Thumb-Zone Floating Reading Bar -->
+  <div class="lg:hidden fixed bottom-3 inset-x-3 z-40 flex flex-col items-center pointer-events-none">
+    <div
+      id="essay-aa-popover"
+      hidden
+      class="pointer-events-auto mb-2 w-full max-w-sm rounded-2xl border border-[var(--border-strong)] bg-[var(--surface)] p-4 shadow-2xl space-y-3"
+    >
+      <div class="flex items-center justify-between">
+        <span class="text-xs font-semibold text-[var(--ink)]">Hiển thị trang đọc</span>
+        <button type="button" id="essay-aa-close" class="text-xs text-[var(--ink-muted)] underline cursor-pointer">Đóng</button>
+      </div>
+      <div class="grid grid-cols-3 gap-2">
+        <button type="button" data-font-btn="sm" class="min-h-[40px] rounded-lg border border-[var(--border-strong)] bg-[var(--bg)] text-xs font-medium text-[var(--ink-secondary)] data-[active=true]:bg-[var(--accent)] data-[active=true]:text-[var(--accent-ink)] cursor-pointer">A- Nhỏ</button>
+        <button type="button" data-font-btn="md" class="min-h-[40px] rounded-lg border border-[var(--border-strong)] bg-[var(--bg)] text-xs font-medium text-[var(--ink-secondary)] data-[active=true]:bg-[var(--accent)] data-[active=true]:text-[var(--accent-ink)] cursor-pointer">A Vừa</button>
+        <button type="button" data-font-btn="lg" class="min-h-[40px] rounded-lg border border-[var(--border-strong)] bg-[var(--bg)] text-xs font-medium text-[var(--ink-secondary)] data-[active=true]:bg-[var(--accent)] data-[active=true]:text-[var(--accent-ink)] cursor-pointer">A+ Lớn</button>
+      </div>
+      <div class="grid grid-cols-3 gap-2">
+        <button type="button" data-set-theme="light" class="min-h-[40px] rounded-lg border border-[var(--border-strong)] bg-[#F6F4EF] text-xs font-medium text-[#161817] aria-[pressed=true]:ring-2 aria-[pressed=true]:ring-[var(--accent)] cursor-pointer">Sáng</button>
+        <button type="button" data-set-theme="sepia" class="min-h-[40px] rounded-lg border border-[var(--border-strong)] bg-[#EDE4D3] text-xs font-medium text-[#241E16] aria-[pressed=true]:ring-2 aria-[pressed=true]:ring-[var(--accent)] cursor-pointer">Giấy ấm</button>
+        <button type="button" data-set-theme="dark" class="min-h-[40px] rounded-lg border border-[var(--border-strong)] bg-[#111312] text-xs font-medium text-[#ECEAE3] aria-[pressed=true]:ring-2 aria-[pressed=true]:ring-[var(--accent)] cursor-pointer">Đêm sâu</button>
+      </div>
+    </div>
+
+    <div class="pointer-events-auto flex w-full max-w-sm items-center justify-between gap-1 rounded-2xl border border-[var(--border-strong)] bg-[color-mix(in_srgb,var(--surface)_94%,transparent)] p-1.5 shadow-xl backdrop-blur-md">
+      <button
+        type="button"
+        id="essay-sheet-open"
+        class="flex min-h-[44px] flex-1 items-center justify-center gap-2 rounded-xl px-3 text-xs font-semibold text-[var(--ink)] hover:bg-[var(--surface-muted)] cursor-pointer"
+      >
+        <svg class="h-4 w-4 text-[var(--accent)] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01" />
+        </svg>
+        <span>Mục lục ({essay.headings.length} phần)</span>
+      </button>
+      <div class="h-5 w-px bg-[var(--border)]" aria-hidden="true"></div>
+      <button
+        type="button"
+        id="essay-aa-toggle"
+        class="flex min-h-[44px] min-w-[54px] items-center justify-center rounded-xl px-3 font-display text-sm font-semibold text-[var(--ink)] hover:bg-[var(--surface-muted)] cursor-pointer"
+      >
+        Aa
+      </button>
+      <div class="h-5 w-px bg-[var(--border)]" aria-hidden="true"></div>
+      <button
+        type="button"
+        data-open-search
+        class="flex min-h-[44px] min-w-[54px] items-center justify-center rounded-xl px-3 text-xs font-medium text-[var(--ink-secondary)] hover:bg-[var(--surface-muted)] cursor-pointer"
+      >
+        Tìm
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Bottom Sheet TOC for Essay -->
+  <div
+    id="essay-toc-sheet"
+    hidden
+    role="dialog"
+    aria-modal="true"
+    aria-label="Mục lục chuyên đề"
+    class="fixed inset-0 z-50 lg:hidden flex items-end bg-black/55 backdrop-blur-[2px]"
+  >
+    <div class="w-full max-h-[80vh] flex flex-col rounded-t-2xl border-t border-[var(--border-strong)] bg-[var(--surface)] shadow-2xl">
+      <div class="flex items-center justify-between border-b border-[var(--border)] px-4 py-3 shrink-0">
+        <span class="text-xs font-semibold text-[var(--ink)]">Trong bài viết này</span>
+        <button type="button" id="essay-sheet-close" class="min-h-[40px] px-3 text-xs font-medium text-[var(--ink-muted)] hover:text-[var(--ink)] cursor-pointer">Đóng</button>
+      </div>
+      <div class="overflow-y-auto p-3 space-y-1 text-sm">
+        {essay.headings.map((h) => (
+          <a
+            href={`#${h.id}`}
+            data-essay-mob-link={h.id}
+            class={`block rounded-xl px-3 py-2.5 text-[var(--ink-secondary)] no-underline hover:bg-[var(--surface-muted)] ${h.level === 3 ? 'pl-7 text-xs' : 'font-medium'}`}
+          >
+            {h.text}
+          </a>
+        ))}
+      </div>
+    </div>
+  </div>
 </BaseLayout>
 
-<script>
-  import { FONT_KEY, type FontSizeMode } from '@/lib/storage';
+<script define:vars={{ essaySlug: essay.slug, essayTitle: essay.title }}>
+  window.__HTLB_CURRENT_ESSAY__ = { slug: essaySlug, title: essayTitle };
+</script>
 
-  function initEssayControls() {
-    function syncFontButtons() {
-      const cur = (document.documentElement.getAttribute('data-font-size') as FontSizeMode) || 'md';
-      document.querySelectorAll<HTMLButtonElement>('[data-font-btn]').forEach((btn) => {
-        const act = btn.dataset.fontBtn === cur;
-        btn.className = `rounded px-2 py-1 cursor-pointer transition-colors ${
-          act ? 'bg-[var(--accent)] text-[var(--accent-ink)] font-semibold' : 'text-[var(--ink-secondary)] hover:text-[var(--ink)]'
-        }`;
+<script>
+  import { getEssayChecks, toggleEssayCheck, resetEssayChecks, setLastRead, showToast } from '@/lib/storage';
+
+  function initEssayPage() {
+    const prose = document.getElementById('essay-prose-body');
+    if (!prose) return;
+
+    const essayMeta = (window as any).__HTLB_CURRENT_ESSAY__ || { slug: '', title: '' };
+    if (essayMeta.slug) {
+      setLastRead({
+        type: 'essay',
+        slug: essayMeta.slug,
+        title: essayMeta.title,
       });
     }
-    syncFontButtons();
-    document.querySelectorAll<HTMLButtonElement>('[data-font-btn]').forEach((btn) => {
-      btn.onclick = () => {
-        const size = btn.dataset.fontBtn as FontSizeMode;
-        if (!size) return;
-        document.documentElement.setAttribute('data-font-size', size);
-        try {
-          localStorage.setItem(FONT_KEY, size);
-        } catch {}
-        syncFontButtons();
+
+    // Jump to first VN law callout button
+    const jumpLawBtn = document.getElementById('jump-first-vn-law');
+    if (jumpLawBtn) {
+      jumpLawBtn.onclick = () => {
+        const firstCallout = prose.querySelector('.vn-callout');
+        if (firstCallout) {
+          firstCallout.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
       };
+    }
+
+    // Mobile Bottom Sheet & Aa popover
+    const aaPopover = document.getElementById('essay-aa-popover');
+    const aaToggle = document.getElementById('essay-aa-toggle');
+    const aaClose = document.getElementById('essay-aa-close');
+    if (aaPopover && aaToggle) {
+      aaToggle.onclick = () => {
+        aaPopover.hidden = !aaPopover.hidden;
+      };
+      aaClose?.addEventListener('click', () => {
+        aaPopover.hidden = true;
+      });
+    }
+
+    const sheet = document.getElementById('essay-toc-sheet');
+    const sheetOpen = document.getElementById('essay-sheet-open');
+    const sheetClose = document.getElementById('essay-sheet-close');
+    if (sheet && sheetOpen && sheetClose) {
+      sheetOpen.onclick = () => {
+        if (aaPopover) aaPopover.hidden = true;
+        sheet.hidden = false;
+        document.body.style.overflow = 'hidden';
+      };
+      const closeSheet = () => {
+        sheet.hidden = true;
+        document.body.style.overflow = '';
+      };
+      sheetClose.onclick = closeSheet;
+      sheet.onclick = (e) => {
+        if (e.target === sheet) closeSheet();
+      };
+      sheet.querySelectorAll('[data-essay-mob-link]').forEach((a) => {
+        a.addEventListener('click', closeSheet);
+      });
+    }
+
+    // Desktop TOC Scrollspy
+    const tocLinks = Array.from(document.querySelectorAll<HTMLAnchorElement>('[data-toc-link]'));
+    const headings = Array.from(prose.querySelectorAll<HTMLElement>('h2[id], h3[id]'));
+    if (headings.length > 0 && tocLinks.length > 0 && 'IntersectionObserver' in window) {
+      const observer = new IntersectionObserver(
+        (entries) => {
+          const visible = entries
+            .filter((e) => e.isIntersecting)
+            .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+          if (visible.length > 0) {
+            const id = visible[0].target.id;
+            tocLinks.forEach((link) => {
+              const isAct = link.dataset.tocLink === id;
+              if (isAct) {
+                link.classList.add('bg-[var(--accent-soft)]', 'text-[var(--accent)]', 'font-semibold', '!border-[var(--accent)]');
+                link.scrollIntoView({ block: 'nearest' });
+              } else {
+                link.classList.remove('bg-[var(--accent-soft)]', 'text-[var(--accent)]', 'font-semibold', '!border-[var(--accent)]');
+              }
+            });
+          }
+        },
+        { rootMargin: '-90px 0px -65% 0px', threshold: 0.05 }
+      );
+      headings.forEach((h) => observer.observe(h));
+    }
+
+    // Interactive Actionable Checklist on ordered lists (<ol> > li)
+    const olElements = Array.from(prose.querySelectorAll<HTMLOListElement>('ol'));
+    const stepItems: HTMLLIElement[] = [];
+    olElements.forEach((ol) => {
+      ol.classList.add('essay-checklist-ol');
+      Array.from(ol.children).forEach((child) => {
+        if (child.tagName === 'LI') {
+          stepItems.push(child as HTMLLIElement);
+        }
+      });
     });
+
+    const counterEl = document.getElementById('essay-check-counter');
+    const progressEl = document.getElementById('essay-check-progress');
+    const toggleModeBtn = document.getElementById('essay-check-toggle-mode');
+    const resetChecksBtn = document.getElementById('essay-check-reset');
+
+    if (stepItems.length > 0 && essayMeta.slug) {
+      stepItems.forEach((li, idx) => {
+        if (li.querySelector('.essay-check-toggle')) return;
+        li.classList.add('essay-check-item');
+        li.dataset.stepIdx = String(idx);
+
+        // Wrap existing nodes in a span for subtle strikethrough when checked
+        const wrapper = document.createElement('div');
+        wrapper.className = 'essay-check-text';
+        while (li.firstChild) {
+          wrapper.appendChild(li.firstChild);
+        }
+        li.appendChild(wrapper);
+
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'essay-check-toggle';
+        btn.setAttribute('aria-label', `Đánh dấu bước ${idx + 1}`);
+        btn.innerHTML = `<svg class="h-3.5 w-3.5 hidden" data-chk-icon viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span data-chk-num class="font-mono-num text-[11px] font-semibold text-[var(--ink-muted)]">${idx + 1}</span>`;
+        btn.onclick = () => {
+          toggleEssayCheck(essayMeta.slug, idx);
+          syncChecklistUI();
+        };
+        li.insertBefore(btn, wrapper);
+      });
+
+      function syncChecklistUI() {
+        const saved = (getEssayChecks(essayMeta.slug) as Record<string, boolean>) || {};
+        let done = 0;
+        stepItems.forEach((li, idx) => {
+          const isChecked = Boolean(saved[String(idx)]);
+          if (isChecked) done += 1;
+          li.setAttribute('data-checked', String(isChecked));
+          const btn = li.querySelector<HTMLButtonElement>('.essay-check-toggle');
+          const icon = li.querySelector<HTMLElement>('[data-chk-icon]');
+          const num = li.querySelector<HTMLElement>('[data-chk-num]');
+          if (btn) btn.setAttribute('aria-pressed', String(isChecked));
+          if (icon) icon.classList.toggle('hidden', !isChecked);
+          if (num) num.classList.toggle('hidden', isChecked);
+        });
+
+        if (counterEl) counterEl.textContent = `${done} / ${stepItems.length} bước`;
+        if (progressEl) {
+          const pct = Math.round((done / stepItems.length) * 100);
+          progressEl.style.width = `${pct}%`;
+        }
+      }
+
+      if (toggleModeBtn) {
+        toggleModeBtn.onclick = () => {
+          const enabled = prose.classList.toggle('essay-checklist-mode');
+          toggleModeBtn.setAttribute('aria-pressed', String(enabled));
+          toggleModeBtn.textContent = enabled ? 'Đang bật Checklist' : 'Bật chế độ Checklist';
+          toggleModeBtn.className = enabled
+            ? 'min-h-[34px] rounded-lg border border-[var(--accent)] bg-[var(--accent)] px-3 py-1 text-xs font-medium text-[var(--accent-ink)] cursor-pointer'
+            : 'min-h-[34px] rounded-lg border border-[var(--border-strong)] bg-[var(--bg)] px-3 py-1 text-xs font-medium text-[var(--ink-secondary)] cursor-pointer';
+          document.querySelectorAll<HTMLElement>('.essay-check-toggle').forEach((b) => {
+            b.hidden = !enabled;
+          });
+        };
+      }
+
+      if (resetChecksBtn) {
+        resetChecksBtn.onclick = () => {
+          resetEssayChecks(essayMeta.slug);
+          syncChecklistUI();
+          showToast('Đã đặt lại tiến độ checklist!');
+        };
+      }
+
+      syncChecklistUI();
+    }
   }
 
-  document.addEventListener('astro:page-load', initEssayControls);
+  document.addEventListener('astro:page-load', initEssayPage);
 </script>

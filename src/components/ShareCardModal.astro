@@ -1,0 +1,164 @@
+<div
+  id="share-card-modal"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="share-card-heading"
+  hidden
+  class="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4 backdrop-blur-[2px]"
+>
+  <div class="w-full max-w-lg overflow-hidden rounded-2xl border border-[var(--border-strong)] bg-[var(--surface)] shadow-2xl">
+    <div class="flex items-center justify-between border-b border-[var(--border)] px-4 py-3 sm:px-5">
+      <div>
+        <h2 id="share-card-heading" class="text-sm font-semibold text-[var(--ink)]">Thẻ chia sẻ mạng xã hội</h2>
+        <p class="text-[11px] text-[var(--ink-muted)]">Ảnh 1080×1350 chuẩn Facebook, Threads &amp; Zalo</p>
+      </div>
+      <button
+        type="button"
+        id="share-card-close"
+        aria-label="Đóng cửa sổ tạo thẻ"
+        class="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-[var(--border)] text-[var(--ink-muted)] hover:text-[var(--ink)] cursor-pointer"
+      >
+        <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="bg-[var(--bg)] p-4 flex flex-col items-center">
+      <div class="w-full max-w-[300px] sm:max-w-[330px] aspect-[4/5] rounded-xl overflow-hidden border border-[var(--border)] shadow-[var(--shadow-card)] bg-[var(--surface)]">
+        <canvas id="share-card-canvas" class="h-full w-full block"></canvas>
+      </div>
+
+      <div class="mt-4 flex items-center gap-2" role="group" aria-label="Chọn màu thẻ">
+        <button
+          type="button"
+          data-card-theme="light"
+          class="min-h-[38px] rounded-lg border border-[var(--accent)] bg-[var(--accent)] px-3.5 py-1.5 text-xs font-medium text-[var(--accent-ink)] cursor-pointer"
+        >
+          Giấy sáng
+        </button>
+        <button
+          type="button"
+          data-card-theme="forest"
+          class="min-h-[38px] rounded-lg border border-[var(--border-strong)] bg-[var(--surface)] px-3.5 py-1.5 text-xs font-medium text-[var(--ink-secondary)] cursor-pointer"
+        >
+          Rừng sâu
+        </button>
+      </div>
+    </div>
+
+    <div class="flex flex-wrap items-center justify-end gap-2.5 border-t border-[var(--border)] bg-[var(--surface)] px-4 py-3 sm:px-5">
+      <button
+        type="button"
+        id="share-card-native"
+        hidden
+        class="min-h-[44px] flex-1 sm:flex-none rounded-lg border border-[var(--border-strong)] bg-[var(--bg)] px-4 py-2 text-xs font-medium text-[var(--ink)] hover:border-[var(--accent)] cursor-pointer"
+      >
+        Chia sẻ trực tiếp
+      </button>
+      <button
+        type="button"
+        id="share-card-download"
+        class="min-h-[44px] flex-1 sm:flex-none rounded-lg bg-[var(--accent)] px-4 py-2 text-xs font-semibold text-[var(--accent-ink)] hover:bg-[var(--accent-hover)] cursor-pointer"
+      >
+        Tải ảnh PNG
+      </button>
+    </div>
+  </div>
+</div>
+
+<script>
+  import { renderShareCardCanvas, type ShareCardPayload } from '@/lib/share-card';
+  import { showToast } from '@/lib/storage';
+
+  function initShareCardModal() {
+    const modal = document.getElementById('share-card-modal');
+    const closeBtn = document.getElementById('share-card-close');
+    const canvas = document.getElementById('share-card-canvas') as HTMLCanvasElement | null;
+    const downloadBtn = document.getElementById('share-card-download') as HTMLButtonElement | null;
+    const nativeBtn = document.getElementById('share-card-native') as HTMLButtonElement | null;
+    if (!modal || !closeBtn || !canvas || !downloadBtn || !nativeBtn) return;
+
+    let currentPayload: ShareCardPayload | null = null;
+    let currentTheme: 'light' | 'forest' = 'light';
+
+    async function draw() {
+      if (!currentPayload || !canvas) return;
+      await renderShareCardCanvas(canvas, { ...currentPayload, theme: currentTheme });
+    }
+
+    function syncThemeBtns() {
+      document.querySelectorAll<HTMLButtonElement>('[data-card-theme]').forEach((btn) => {
+        const active = btn.dataset.cardTheme === currentTheme;
+        btn.className = active
+          ? 'min-h-[38px] rounded-lg border border-[var(--accent)] bg-[var(--accent)] px-3.5 py-1.5 text-xs font-medium text-[var(--accent-ink)] cursor-pointer'
+          : 'min-h-[38px] rounded-lg border border-[var(--border-strong)] bg-[var(--surface)] px-3.5 py-1.5 text-xs font-medium text-[var(--ink-secondary)] cursor-pointer';
+      });
+    }
+
+    function openModal(payload: ShareCardPayload) {
+      currentPayload = payload;
+      currentTheme = payload.theme || 'light';
+      syncThemeBtns();
+      modal!.hidden = false;
+      document.body.style.overflow = 'hidden';
+      nativeBtn!.hidden = typeof navigator.share !== 'function' || typeof navigator.canShare !== 'function';
+      draw();
+    }
+
+    function closeModal() {
+      modal!.hidden = true;
+      document.body.style.overflow = '';
+    }
+
+    closeBtn.onclick = closeModal;
+    modal.onclick = (e) => {
+      if (e.target === modal) closeModal();
+    };
+
+    document.querySelectorAll<HTMLButtonElement>('[data-card-theme]').forEach((btn) => {
+      btn.onclick = () => {
+        currentTheme = btn.dataset.cardTheme === 'forest' ? 'forest' : 'light';
+        syncThemeBtns();
+        draw();
+      };
+    });
+
+    downloadBtn.onclick = () => {
+      const link = document.createElement('a');
+      link.download = 'song-dang-gia-card.png';
+      link.href = canvas.toDataURL('image/png');
+      link.click();
+      showToast('Đã tải ảnh thẻ chia sẻ!');
+    };
+
+    nativeBtn.onclick = () => {
+      canvas.toBlob(async (blob) => {
+        if (!blob) return;
+        const file = new File([blob], 'song-dang-gia.png', { type: 'image/png' });
+        try {
+          if (navigator.canShare && navigator.canShare({ files: [file] })) {
+            await navigator.share({
+              files: [file],
+              title: currentPayload?.title || 'Sống Đáng Giá',
+              text: `${currentPayload?.title || ''} — Cẩm nang Sống Đáng Giá`,
+            });
+            return;
+          }
+        } catch {}
+        downloadBtn.click();
+      }, 'image/png');
+    };
+
+    if (!window.__HTLB_SHARE_LISTENER__) {
+      window.__HTLB_SHARE_LISTENER__ = true;
+      window.addEventListener('htlb:open-share-card', ((e: CustomEvent<ShareCardPayload>) => {
+        const openFn = window.__HTLB_OPEN_SHARE_CARD__;
+        if (openFn && e.detail) openFn(e.detail);
+      }) as EventListener);
+    }
+    window.__HTLB_OPEN_SHARE_CARD__ = openModal;
+  }
+
+  document.addEventListener('astro:page-load', initShareCardModal);
+</script>

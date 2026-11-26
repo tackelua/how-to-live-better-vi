@@ -4,7 +4,7 @@ import tailwindcss from '@tailwindcss/vite';
 const basePath = process.env.BASE_PATH ?? '/';
 
 export default defineConfig({
-  site: 'https://live.githsoft.com',
+  site: 'https://life.githsoft.com',
   base: basePath,
   output: 'static',
   trailingSlash: 'ignore',

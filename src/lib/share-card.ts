@@ -231,7 +231,7 @@ export async function renderShareCardCanvas(
 
   ctx.fillStyle = palette.inkMuted;
   ctx.font = '500 21px "JetBrains Mono", ui-monospace, monospace';
-  const rightMeta = payload.footerMeta || 'live.githsoft.com · CC BY 4.0';
+  const rightMeta = payload.footerMeta || 'life.githsoft.com · CC BY 4.0';
   const rightW = ctx.measureText(rightMeta).width;
   ctx.fillText(rightMeta, W - innerX - rightW, footerLineY + 46);
 }

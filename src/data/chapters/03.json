@@ -1,0 +1,946 @@
+{
+  "num": 3,
+  "slug": "03-dung-lang-phi-suc-luc",
+  "title": "Đừng lãng phí sức lực",
+  "sourceFile": "book/03-dung-lang-phi-suc-luc.md",
+  "introHtml": "<p>Chương này chủ yếu tính sức lực và thời gian, không quy ra tuổi thọ; vài mục vẫn dẫn số về tử vong hay bệnh, nhưng đó là số của nghiên cứu chứ không phải quy đổi. Bốn thứ được đo: mỗi ngày bạn còn bao nhiêu sức chú ý, phản ứng nhanh hay chậm, mắc lỗi nhiều hay ít, và bị ngắt ngang xong thì mất bao lâu mới quay lại được việc đang làm.</p>\n\n<p>Phần lớn con số ở đây là đo trực tiếp: thí nghiệm trong phòng, hoặc theo dõi một nhóm người nhiều ngày. Trong 27 mục, 14 mục xếp A vì có thử nghiệm ngẫu nhiên hoặc phân tích gộp các thử nghiệm; 11 mục xếp B vì đo được nhưng đo trên một bài tập ngắn, không phải trên cả cuộc đời; 2 mục xếp C vì không dựa trên thí nghiệm (<a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-den-gio-la-ngu-dung-thuc-vi-game-video-ngan-hay-noi\">mục 9</a> là khảo sát tự khai, <a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-coi-cong-an-bac-si-giao-dich-vien-la-nguoi-di-lam\">mục 19</a> dẫn quy định pháp luật). Riêng <a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-coi-nguoi-khac-doi-minh-phai-hoan-hao-la-trieu-chung-khong\">mục 22</a> dùng thước đo nguy cơ tự sát; thước đo khác hẳn phần còn lại của chương, nên đừng đem so với các mục khác.</p>\n\n<p>Ở Việt Nam, phần lớn sự ngắt quãng không đến từ email mà từ Zalo: nhóm công ty, nhóm phụ huynh, nhóm họ hàng. Nên cách chữa cũng phải khác — không phải tắt hết, mà là gom lại.</p>\n\n<p>Các mục trong chương chia theo nhóm như sau, trong ngoặc là số mục.</p>\n",
+  "groupsHtml": [
+    "<strong>Tập trung khi làm việc</strong>: tắt thông báo không cần thiết (<a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-tat-thong-bao-khong-can-thiet-de-dien-thoai-ra-ngoai-tam\">mục 1</a>), gom tin nhắn mỗi ngày vài lần (<a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-gom-email-va-tin-nhan-thanh-vai-lan-co-dinh-moi-ngay\">mục 5</a>), chặn cả những ngắt quãng vài giây (<a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-dang-lam-viec-can-suy-nghi-lien-tuc-thi-chan-ca-nhung\">mục 6</a>), một lúc chỉ làm một việc (<a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-mot-luc-chi-lam-mot-viec-dung-vua-hop-vua-tra-loi\">mục 7</a>), phòng làm việc mở thì dùng nút tai (<a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-lam-viec-o-phong-mo-thi-dung-nut-tai-hoac-tim-phong\">mục 12</a>), đừng tăng giờ làm mãi (<a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-dung-cu-tang-gio-lam-mai\">mục 13</a>).",
+    "<strong>Giấc ngủ và thức khuya</strong>: giờ thức cố định (<a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-giu-gio-thuc-co-dinh-cuoi-tuan-cung-vay\">mục 2</a>), ngủ đủ 7 đến 8 tiếng (<a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-ngu-du-7-den-8-tieng-dung-coi-6-tieng-la-du\">mục 3</a>), sau 2 giờ chiều không đụng caffeine (<a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-sau-2-gio-chieu-thi-dung-dung-caffeine\">mục 4</a>), một giờ trước khi ngủ không nhìn màn hình (<a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-mot-gio-truoc-khi-ngu-khong-nhin-man-hinh-phat-sang\">mục 8</a>), đến giờ là ngủ (<a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-den-gio-la-ngu-dung-thuc-vi-game-video-ngan-hay-noi\">mục 9</a>), đêm khuya không quyết định lớn (<a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-dem-khuya-khong-quyet-dinh-viec-lon-khong-gui-tin-nhan-quan\">mục 10</a>), chiều buồn ngủ thì chợp 10 phút (<a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-chieu-buon-ngu-thi-chop-10-phut-dung-ngu-nua-tieng\">mục 11</a>), mất ngủ kéo dài thì làm trị liệu hành vi trước (<a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-mat-ngu-keo-dai-thi-lam-tri-lieu-hanh-vi-cho-giac\">mục 26</a>), ngáy và ngừng thở thì đi khám (<a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-ngay-to-co-nguoi-thay-ban-ngung-tho-khi-ngu-ban-ngay\">mục 27</a>).",
+    "<strong>Trong đầu</strong>: nghĩ vòng vo thì đổi sang việc tay chân (<a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-thay-minh-cu-nghi-vong-vo-ve-mot-chuyen-kho-chiu-thi\">mục 14</a>), coi ý nghĩ bi quan là triệu chứng (<a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-coi-nhung-y-nhu-moi-chuyen-chac-chan-se-te-hon-la\">mục 15</a>), thấy mình ê mặt thì chia đôi con số ước lượng (<a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-thay-moi-nguoi-deu-thay-minh-bi-be-mat-thi-them-chia\">mục 21</a>), coi &quot;ai cũng đòi mình hoàn hảo&quot; là triệu chứng (<a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-coi-nguoi-khac-doi-minh-phai-hoan-hao-la-trieu-chung-khong\">mục 22</a>).",
+    "<strong>Tức giận và buồn</strong>: đang giận thì rời khỏi chỗ đó trước (<a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-dang-gian-thi-roi-cho-truoc-coi-nguoi-kia-nhu-thoi-tiet\">mục 17</a>), buồn thì làm mấy việc này trước (<a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-tam-trang-xuong-thap-thi-lam-5-viec-re-nhat-truoc-van\">mục 18</a>), đừng xả giận bằng cách đấm bao cát (<a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-dang-gian-thi-dung-dam-bao-cat-hay-chay-mot-vong-de\">mục 23</a>), viết ra giấy mấy ngày liền (<a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-trong-long-dang-nang-mot-chuyen-thi-viet-ra-vai-ngay-lien\">mục 24</a>).",
+    "<strong>Quan hệ và mạng xã hội</strong>: biết từ chối việc mình không muốn nhận (<a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-bot-nhung-quan-he-lam-minh-hao-tap-noi-khong-voi-yeu\">mục 16</a>), coi công an, bác sĩ là người đi làm theo quy định (<a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-coi-cong-an-bac-si-giao-dich-vien-la-nguoi-di-lam\">mục 19</a>), đặt giới hạn cho những app chuyên hiện đời sống người khác (<a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-dung-coi-nguoi-khac-dang-song-the-nao-la-mon-doc-hang\">mục 20</a>).",
+    "<strong>Đau trên người</strong>: đau bụng kinh thì uống thuốc giảm đau như ibuprofen (<a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-dau-bung-kinh-thi-uong-thuoc-giam-dau-dung-chiu-dung-dau\">mục 25</a>)."
+  ],
+  "entriesCount": 27,
+  "gradeCounts": {
+    "A": 14,
+    "B": 11,
+    "C": 2
+  },
+  "freeCount": 21,
+  "readingMinutes": 63,
+  "entries": [
+    {
+      "id": "entry-tat-thong-bao-khong-can-thiet-de-dien-thoai-ra-ngoai-tam",
+      "legacyId": "3-1",
+      "chapterNum": 3,
+      "chapterSlug": "03-dung-lang-phi-suc-luc",
+      "n": 1,
+      "title": "Tắt thông báo không cần thiết, để điện thoại ra ngoài tầm mắt",
+      "tags": {
+        "money": "0",
+        "time": "ít",
+        "will": "ít",
+        "benefit": "vừa",
+        "lens": "thời-gian"
+      },
+      "grade": "A",
+      "cost": "Không tốn tiền. Khoảng 5 đến 10 phút chỉnh cài đặt một lần, sau đó gần như không cần ý chí nữa, vì thông báo đã không còn kêu.",
+      "costHtml": "Không tốn tiền. Khoảng 5 đến 10 phút chỉnh cài đặt một lần, sau đó gần như không cần ý chí nữa, vì thông báo đã không còn kêu.",
+      "plain": "Điện thoại kêu một tiếng, dù bạn không mở, bạn vẫn làm sai nhiều hơn trong bài kiểm tra chú ý — cỡ như vừa lái xe vừa nghe điện thoại. Nhưng đừng tắt sạch: thử nghiệm 237 người thấy gộp thông báo 3 lần/ngày thì tỉnh táo và ít căng thẳng hơn, còn tắt hẳn thì lo lắng hơn.",
+      "plainHtml": "Điện thoại kêu một tiếng, dù bạn không mở, bạn vẫn làm sai nhiều hơn trong bài kiểm tra chú ý — cỡ như vừa lái xe vừa nghe điện thoại. Nhưng đừng tắt sạch: thử nghiệm 237 người thấy gộp thông báo 3 lần/ngày thì tỉnh táo và ít căng thẳng hơn, còn tắt hẳn thì lo lắng hơn.",
+      "benefit": "Thí nghiệm cho người tham gia làm bài bấm số liên tục (2 lượt, mỗi lượt 360 lần bấm); giữa lượt thứ hai, một nhóm nhận 4 cuộc gọi, một nhóm nhận 4 tin nhắn, nhóm còn lại không nhận gì. Ai nhìn hoặc chạm vào máy đều bị loại khỏi phân tích. Kết quả: số lần bấm nhầm tăng rõ ở cả hai nhóm có thông báo so với nhóm không nhận; nhóm nhận cuộc gọi còn bấm sớm hơn — dấu hiệu làm theo phản xạ thay vì nhìn kỹ từng số. Mức tăng này tương đương mức sa sút đã được ghi nhận khi vừa lái xe vừa nghe điện thoại. Thử nghiệm ngẫu nhiên ngoài đời với 237 người: nhóm được gộp thông báo 3 lần/ngày thấy tỉnh táo hơn, làm việc hiệu quả hơn, tâm trạng tốt hơn, kiểm soát điện thoại tốt hơn và căng thẳng thấp hơn nhóm nhận thông báo như thường; nhóm bị tắt thông báo hoàn toàn thì không được lợi ích tương tự mà còn lo lắng hơn và sợ bỏ lỡ nhiều hơn.",
+      "benefitHtml": "Thí nghiệm cho người tham gia làm bài bấm số liên tục (2 lượt, mỗi lượt 360 lần bấm); giữa lượt thứ hai, một nhóm nhận 4 cuộc gọi, một nhóm nhận 4 tin nhắn, nhóm còn lại không nhận gì. Ai nhìn hoặc chạm vào máy đều bị loại khỏi phân tích. Kết quả: số lần bấm nhầm tăng rõ ở cả hai nhóm có thông báo so với nhóm không nhận; nhóm nhận cuộc gọi còn bấm sớm hơn — dấu hiệu làm theo phản xạ thay vì nhìn kỹ từng số. Mức tăng này tương đương mức sa sút đã được ghi nhận khi vừa lái xe vừa nghe điện thoại. Thử nghiệm ngẫu nhiên ngoài đời với 237 người: nhóm được gộp thông báo 3 lần/ngày thấy tỉnh táo hơn, làm việc hiệu quả hơn, tâm trạng tốt hơn, kiểm soát điện thoại tốt hơn và căng thẳng thấp hơn nhóm nhận thông báo như thường; nhóm bị tắt thông báo hoàn toàn thì không được lợi ích tương tự mà còn lo lắng hơn và sợ bỏ lỡ nhiều hơn.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Stothart, Mitchum & Yehnert (2015). The attentional cost of receiving a cell phone notification. Journal of Experimental Psychology: Human Perception and Performance 41(4):893–897. <https://doi.org/10.1037/xhp0000100> (PMID 26121498); Fitz, Kushlev, Jagannathan, Lewis, Paliwal & Ariely (2019). Batching smartphone notifications can improve well-being. Computers in Human Behavior 101:84–94. <https://doi.org/10.1016/j.chb.2019.07.016>; Ward, Duke, Gneezy & Bos (2017). Brain Drain: The Mere Presence of One's Own Smartphone Reduces Available Cognitive Capacity. Journal of the Association for Consumer Research 2(2):140–154. <https://doi.org/10.1086/691462>; Hartmann, Martarelli, Reber & Rothen (2020). Does a smartphone on the desk drain our brain? No evidence of cognitive costs due to smartphone presence. Consciousness and Cognition 86:103033. <https://doi.org/10.1016/j.concog.2020.103033> (PMID 33137560).",
+        "html": "Stothart, Mitchum &amp; Yehnert (2015). The attentional cost of receiving a cell phone notification. Journal of Experimental Psychology: Human Perception and Performance 41(4):893–897. <a href=\"https://doi.org/10.1037/xhp0000100\">https://doi.org/10.1037/xhp0000100</a> (PMID 26121498); Fitz, Kushlev, Jagannathan, Lewis, Paliwal &amp; Ariely (2019). Batching smartphone notifications can improve well-being. Computers in Human Behavior 101:84–94. <a href=\"https://doi.org/10.1016/j.chb.2019.07.016\">https://doi.org/10.1016/j.chb.2019.07.016</a>; Ward, Duke, Gneezy &amp; Bos (2017). Brain Drain: The Mere Presence of One&#39;s Own Smartphone Reduces Available Cognitive Capacity. Journal of the Association for Consumer Research 2(2):140–154. <a href=\"https://doi.org/10.1086/691462\">https://doi.org/10.1086/691462</a>; Hartmann, Martarelli, Reber &amp; Rothen (2020). Does a smartphone on the desk drain our brain? No evidence of cognitive costs due to smartphone presence. Consciousness and Cognition 86:103033. <a href=\"https://doi.org/10.1016/j.concog.2020.103033\">https://doi.org/10.1016/j.concog.2020.103033</a> (PMID 33137560).",
+        "urls": [
+          "https://doi.org/10.1037/xhp0000100",
+          "https://doi.org/10.1016/j.chb.2019.07.016",
+          "https://doi.org/10.1086/691462",
+          "https://doi.org/10.1016/j.concog.2020.103033"
+        ]
+      },
+      "note": "Ở Việt Nam, chỗ ngắt ngang chính là **nhóm Zalo**, không phải email — nên đừng tắt hết thông báo, hãy tắt thông báo **nhóm** và chỉ để cuộc gọi đổ chuông, kèm thông báo của 3 đến 5 người thật sự cần gọi được bạn. Chế độ \"Không làm phiền\" mặc định của iPhone và Android **vẫn cho cuộc gọi từ người trong danh bạ** lọt qua, nên tưởng đã yên mà vẫn bị gọi; muốn chặn hết phải vào phần cho phép ngoại lệ. Úp điện thoại xuống bàn không giải quyết gì nếu còn bật rung — mặt bàn gỗ mặt bàn gỗ làm tiếng rung to lên, có khi còn khó chịu hơn chuông. Nghề phải trực như shipper, tài xế công nghệ, nhân viên y tế trực, IT on-call thì giữ thông báo của đúng app điều phối và tắt phần còn lại, đừng làm theo mục này một cách máy móc. Còn phần \"để điện thoại ra ngoài tầm mắt\": nghiên cứu năm 2017 báo có hại cho trí nhớ làm việc, nhưng một nghiên cứu lặp lại năm 2020 **không tìm thấy tác động chung** nào — nên đây là thói quen nên thử, không phải kết luận chắc chắn.",
+      "noteHtml": "<p>Ở Việt Nam, chỗ ngắt ngang chính là <strong>nhóm Zalo</strong>, không phải email — nên đừng tắt hết thông báo, hãy tắt thông báo <strong>nhóm</strong> và chỉ để cuộc gọi đổ chuông, kèm thông báo của 3 đến 5 người thật sự cần gọi được bạn. Chế độ &quot;Không làm phiền&quot; mặc định của iPhone và Android <strong>vẫn cho cuộc gọi từ người trong danh bạ</strong> lọt qua, nên tưởng đã yên mà vẫn bị gọi; muốn chặn hết phải vào phần cho phép ngoại lệ. Úp điện thoại xuống bàn không giải quyết gì nếu còn bật rung — mặt bàn gỗ mặt bàn gỗ làm tiếng rung to lên, có khi còn khó chịu hơn chuông. Nghề phải trực như shipper, tài xế công nghệ, nhân viên y tế trực, IT on-call thì giữ thông báo của đúng app điều phối và tắt phần còn lại, đừng làm theo mục này một cách máy móc. Còn phần &quot;để điện thoại ra ngoài tầm mắt&quot;: nghiên cứu năm 2017 báo có hại cho trí nhớ làm việc, nhưng một nghiên cứu lặp lại năm 2020 <strong>không tìm thấy tác động chung</strong> nào — nên đây là thói quen nên thử, không phải kết luận chắc chắn.</p>\n"
+    },
+    {
+      "id": "entry-giu-gio-thuc-co-dinh-cuoi-tuan-cung-vay",
+      "legacyId": "3-2",
+      "chapterNum": 3,
+      "chapterSlug": "03-dung-lang-phi-suc-luc",
+      "n": 2,
+      "title": "Giữ giờ thức cố định, cuối tuần cũng vậy",
+      "tags": {
+        "money": "0",
+        "time": "ít",
+        "will": "có",
+        "benefit": "lớn",
+        "lens": "thời-gian"
+      },
+      "grade": "B",
+      "cost": "Không tốn tiền. Đặt báo thức cả 7 ngày trong tuần và dậy đúng giờ đó vào cuối tuần. Khó nhất là 2 đến 3 cuối tuần đầu, sau đó cơ thể quen và tự tỉnh trước chuông.",
+      "costHtml": "Không tốn tiền. Đặt báo thức cả 7 ngày trong tuần và dậy đúng giờ đó vào cuối tuần. Khó nhất là 2 đến 3 cuối tuần đầu, sau đó cơ thể quen và tự tỉnh trước chuông.",
+      "plain": "Mỗi ngày dậy vào cùng một giờ, kể cả thứ Bảy và Chủ nhật. Theo dõi 60.977 người bằng máy đeo tay: nhóm ngủ thức đều nhất có nguy cơ tử vong thấp hơn 20% đến 48% so với nhóm thất thường nhất, và đều đặn còn quan trọng hơn ngủ đủ giờ.",
+      "plainHtml": "Mỗi ngày dậy vào cùng một giờ, kể cả thứ Bảy và Chủ nhật. Theo dõi 60.977 người bằng máy đeo tay: nhóm ngủ thức đều nhất có nguy cơ tử vong thấp hơn 20% đến 48% so với nhóm thất thường nhất, và đều đặn còn quan trọng hơn ngủ đủ giờ.",
+      "benefit": "Đoàn hệ 60.977 người ở Anh, hơn 10 triệu giờ dữ liệu đeo máy, theo dõi trung bình 6,30 năm: nhóm ngủ–thức đều đặn nhất có nguy cơ tử vong do mọi nguyên nhân thấp hơn **20% đến 48%**, tử vong do ung thư thấp hơn **16% đến 39%**, tử vong do bệnh tim mạch và chuyển hóa thấp hơn **22% đến 57%** so với nhóm thất thường nhất — đều đặn còn dự báo tử vong tốt hơn cả số giờ ngủ. Một nghiên cứu khác nhỏ hơn trên 61 sinh viên ghi nhật ký 30 ngày: nhóm ngủ thức thất thường có đồng hồ sinh học trễ hơn khoảng **2,5 giờ** (thời điểm bắt đầu tiết melatonin **00:08** so với **21:32**), và mức đều đặn tương quan với kết quả học tập ở mức **r = 0,37**. Khảo sát quy mô lớn ở châu Âu cũng thấy chênh lệch giữa giờ ngủ ngày thường và ngày nghỉ gắn với chỉ số khối cơ thể cao hơn, sau khi đã tính tới số giờ ngủ.",
+      "benefitHtml": "Đoàn hệ 60.977 người ở Anh, hơn 10 triệu giờ dữ liệu đeo máy, theo dõi trung bình 6,30 năm: nhóm ngủ–thức đều đặn nhất có nguy cơ tử vong do mọi nguyên nhân thấp hơn <strong>20% đến 48%</strong>, tử vong do ung thư thấp hơn <strong>16% đến 39%</strong>, tử vong do bệnh tim mạch và chuyển hóa thấp hơn <strong>22% đến 57%</strong> so với nhóm thất thường nhất — đều đặn còn dự báo tử vong tốt hơn cả số giờ ngủ. Một nghiên cứu khác nhỏ hơn trên 61 sinh viên ghi nhật ký 30 ngày: nhóm ngủ thức thất thường có đồng hồ sinh học trễ hơn khoảng <strong>2,5 giờ</strong> (thời điểm bắt đầu tiết melatonin <strong>00:08</strong> so với <strong>21:32</strong>), và mức đều đặn tương quan với kết quả học tập ở mức <strong>r = 0,37</strong>. Khảo sát quy mô lớn ở châu Âu cũng thấy chênh lệch giữa giờ ngủ ngày thường và ngày nghỉ gắn với chỉ số khối cơ thể cao hơn, sau khi đã tính tới số giờ ngủ.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Windred, Burns, Lane, Saxena, Rutter, Cain & Phillips (2024). Sleep regularity is a stronger predictor of mortality risk than sleep duration. Sleep 47(1):zsad253. <https://doi.org/10.1093/sleep/zsad253> (PMID 37738616); Phillips, Clerx, O'Brien, Sano, Barger, Picard, Lockley, Klerman & Czeisler (2017). Irregular sleep/wake patterns are associated with poorer academic performance and delayed circadian and sleep/wake timing. Scientific Reports 7:3216. <https://doi.org/10.1038/s41598-017-03171-4> (PMID 28607474); Roenneberg, Allebrandt, Merrow & Vetter (2012). Social jetlag and obesity. Current Biology 22(10):939–943. <https://doi.org/10.1016/j.cub.2012.03.038> (PMID 22578422).",
+        "html": "Windred, Burns, Lane, Saxena, Rutter, Cain &amp; Phillips (2024). Sleep regularity is a stronger predictor of mortality risk than sleep duration. Sleep 47(1):zsad253. <a href=\"https://doi.org/10.1093/sleep/zsad253\">https://doi.org/10.1093/sleep/zsad253</a> (PMID 37738616); Phillips, Clerx, O&#39;Brien, Sano, Barger, Picard, Lockley, Klerman &amp; Czeisler (2017). Irregular sleep/wake patterns are associated with poorer academic performance and delayed circadian and sleep/wake timing. Scientific Reports 7:3216. <a href=\"https://doi.org/10.1038/s41598-017-03171-4\">https://doi.org/10.1038/s41598-017-03171-4</a> (PMID 28607474); Roenneberg, Allebrandt, Merrow &amp; Vetter (2012). Social jetlag and obesity. Current Biology 22(10):939–943. <a href=\"https://doi.org/10.1016/j.cub.2012.03.038\">https://doi.org/10.1016/j.cub.2012.03.038</a> (PMID 22578422).",
+        "urls": [
+          "https://doi.org/10.1093/sleep/zsad253",
+          "https://doi.org/10.1038/s41598-017-03171-4",
+          "https://doi.org/10.1016/j.cub.2012.03.038"
+        ]
+      },
+      "note": "Mốc neo là **giờ thức**, không phải giờ đi ngủ — muốn ngủ nhiều hơn thì tối hôm trước lên giường sớm hơn, đừng dời giờ thức. Ngủ nướng cuối tuần **không trả được nợ ngủ**: thử nghiệm ngẫu nhiên ở [chương 2 mục 38](02-dung-chet-dan.md#entry-thuc-khuya-thi-ngu-bu-ngay-dem-sau-dung-de-don-toi) cho thấy ngủ bù hai ngày cuối tuần vẫn làm lệch pha sinh học, tăng cân và giảm nhạy insulin, nên cách bù đúng là tối hôm đó ngủ sớm, không phải sáng hôm sau ngủ thêm. Ngủ trưa cũng phải ngắn — quá 60 phút thì hại ([chương 2 mục 37](02-dung-chet-dan.md#entry-ngu-trua-duoi-30-phut-ngu-trua-dai-co-hai)) — và nên xong trước 15 giờ, không thì giờ ngủ buổi tối bị đẩy lùi. Người làm ca thì đừng nhảy ca ngay: giữ nguyên giờ thức 2 đến 3 ngày rồi dịch dần ([chương 2 mục 39](02-dung-chet-dan.md#entry-lam-ca-dem-chuyen-sang-ca-ngay-khi-con-chuyen-duoc)). Cuối cùng, cái bẫy quen thuộc nhất ở Việt Nam: báo thức reo rồi tắt, ngủ tiếp 30 phút — mỗi lần như vậy là giờ thức thực tế trượt thêm, và tính đều đặn mất đúng chỗ đó. Còn một chỗ phải nói rõ: nhóm nghiên cứu Phillips **suy ra bằng mô hình toán** rằng khác biệt về đồng hồ sinh học chủ yếu do mẫu ánh sáng mỗi ngày, chưa có thử nghiệm nào kiểm chứng — nên \"sáng ra ngoài gặp ánh sáng\" là suy luận hợp lý, không phải việc đã được chứng minh.",
+      "noteHtml": "<p>Mốc neo là <strong>giờ thức</strong>, không phải giờ đi ngủ — muốn ngủ nhiều hơn thì tối hôm trước lên giường sớm hơn, đừng dời giờ thức. Ngủ nướng cuối tuần <strong>không trả được nợ ngủ</strong>: thử nghiệm ngẫu nhiên ở <a href=\"/chuong/02-dung-chet-dan#entry-thuc-khuya-thi-ngu-bu-ngay-dem-sau-dung-de-don-toi\">chương 2 mục 38</a> cho thấy ngủ bù hai ngày cuối tuần vẫn làm lệch pha sinh học, tăng cân và giảm nhạy insulin, nên cách bù đúng là tối hôm đó ngủ sớm, không phải sáng hôm sau ngủ thêm. Ngủ trưa cũng phải ngắn — quá 60 phút thì hại (<a href=\"/chuong/02-dung-chet-dan#entry-ngu-trua-duoi-30-phut-ngu-trua-dai-co-hai\">chương 2 mục 37</a>) — và nên xong trước 15 giờ, không thì giờ ngủ buổi tối bị đẩy lùi. Người làm ca thì đừng nhảy ca ngay: giữ nguyên giờ thức 2 đến 3 ngày rồi dịch dần (<a href=\"/chuong/02-dung-chet-dan#entry-lam-ca-dem-chuyen-sang-ca-ngay-khi-con-chuyen-duoc\">chương 2 mục 39</a>). Cuối cùng, cái bẫy quen thuộc nhất ở Việt Nam: báo thức reo rồi tắt, ngủ tiếp 30 phút — mỗi lần như vậy là giờ thức thực tế trượt thêm, và tính đều đặn mất đúng chỗ đó. Còn một chỗ phải nói rõ: nhóm nghiên cứu Phillips <strong>suy ra bằng mô hình toán</strong> rằng khác biệt về đồng hồ sinh học chủ yếu do mẫu ánh sáng mỗi ngày, chưa có thử nghiệm nào kiểm chứng — nên &quot;sáng ra ngoài gặp ánh sáng&quot; là suy luận hợp lý, không phải việc đã được chứng minh.</p>\n"
+    },
+    {
+      "id": "entry-ngu-du-7-den-8-tieng-dung-coi-6-tieng-la-du",
+      "legacyId": "3-3",
+      "chapterNum": 3,
+      "chapterSlug": "03-dung-lang-phi-suc-luc",
+      "n": 3,
+      "title": "Ngủ đủ 7 đến 8 tiếng, đừng coi 6 tiếng là đủ",
+      "tags": {
+        "money": "0",
+        "time": "nhiều",
+        "will": "có",
+        "benefit": "lớn",
+        "lens": "thời-gian"
+      },
+      "grade": "A",
+      "cost": "Không tốn tiền nhưng tốn thời gian thật: phải lấy lại 1 đến 2 tiếng mỗi ngày từ chỗ khác, thường là từ điện thoại và phim. Hai tuần đầu cần ý chí vì cơ thể chưa quen ngủ sớm.",
+      "costHtml": "Không tốn tiền nhưng tốn thời gian thật: phải lấy lại 1 đến 2 tiếng mỗi ngày từ chỗ khác, thường là từ điện thoại và phim. Hai tuần đầu cần ý chí vì cơ thể chưa quen ngủ sớm.",
+      "plain": "Ngủ 6 tiếng một đêm suốt 14 đêm thì đầu óc sa sút ngang thức trắng 2 đêm — mà bạn không tự thấy, vì bạn quen dần với cơn buồn ngủ. Ngủ 7 đến 8 tiếng là mức của người lớn; ngủ quá dài cũng gắn với chết sớm hơn, nhưng phần lớn đó là dấu hiệu bệnh.",
+      "plainHtml": "Ngủ 6 tiếng một đêm suốt 14 đêm thì đầu óc sa sút ngang thức trắng 2 đêm — mà bạn không tự thấy, vì bạn quen dần với cơn buồn ngủ. Ngủ 7 đến 8 tiếng là mức của người lớn; ngủ quá dài cũng gắn với chết sớm hơn, nhưng phần lớn đó là dấu hiệu bệnh.",
+      "benefit": "Thử nghiệm ngẫu nhiên trên 48 người khỏe mạnh: chia thành 3 nhóm ngủ **4 tiếng**, **6 tiếng** hoặc **8 tiếng** mỗi đêm, giữ đúng như vậy **14 đêm**. Nhóm 4 tiếng và nhóm 6 tiếng suy giảm dần trên **mọi** bài kiểm tra trí óc, mức suy giảm tăng theo mức thiếu ngủ; ngủ 6 tiếng/đêm cho kết quả **tương đương thức trắng 2 đêm**. Điều đáng lo nhất: điểm tự đánh giá cơn buồn ngủ chỉ tăng mấy ngày đầu rồi gần như đứng yên, và **không phân biệt được nhóm 6 tiếng với nhóm 4 tiếng** — nghĩa là người thiếu ngủ không biết mình đang sa sút. Về lâu dài, phân tích gộp 16 nghiên cứu theo dõi (27 mẫu đoàn hệ, **1.382.999 người**, **112.566 ca tử vong**, theo dõi 4 đến 25 năm): ngủ ngắn có nguy cơ tử vong cao hơn **12%** (RR 1,12; 95% CI 1,06–1,18), ngủ dài cao hơn **30%** (1,30; 1,22–1,38) so với nhóm ngủ 7 đến 8 tiếng.",
+      "benefitHtml": "Thử nghiệm ngẫu nhiên trên 48 người khỏe mạnh: chia thành 3 nhóm ngủ <strong>4 tiếng</strong>, <strong>6 tiếng</strong> hoặc <strong>8 tiếng</strong> mỗi đêm, giữ đúng như vậy <strong>14 đêm</strong>. Nhóm 4 tiếng và nhóm 6 tiếng suy giảm dần trên <strong>mọi</strong> bài kiểm tra trí óc, mức suy giảm tăng theo mức thiếu ngủ; ngủ 6 tiếng/đêm cho kết quả <strong>tương đương thức trắng 2 đêm</strong>. Điều đáng lo nhất: điểm tự đánh giá cơn buồn ngủ chỉ tăng mấy ngày đầu rồi gần như đứng yên, và <strong>không phân biệt được nhóm 6 tiếng với nhóm 4 tiếng</strong> — nghĩa là người thiếu ngủ không biết mình đang sa sút. Về lâu dài, phân tích gộp 16 nghiên cứu theo dõi (27 mẫu đoàn hệ, <strong>1.382.999 người</strong>, <strong>112.566 ca tử vong</strong>, theo dõi 4 đến 25 năm): ngủ ngắn có nguy cơ tử vong cao hơn <strong>12%</strong> (RR 1,12; 95% CI 1,06–1,18), ngủ dài cao hơn <strong>30%</strong> (1,30; 1,22–1,38) so với nhóm ngủ 7 đến 8 tiếng.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Van Dongen, Maislin, Mullington & Dinges (2003). The cumulative cost of additional wakefulness: dose-response effects on neurobehavioral functions and sleep physiology from chronic sleep restriction and total sleep deprivation. Sleep 26(2):117–126. <https://doi.org/10.1093/sleep/26.2.117> (PMID 12683469); Cappuccio, D'Elia, Strazzullo & Miller (2010). Sleep duration and all-cause mortality: a systematic review and meta-analysis of prospective studies. Sleep 33(5):585–592. <https://doi.org/10.1093/sleep/33.5.585> (PMID 20469800).",
+        "html": "Van Dongen, Maislin, Mullington &amp; Dinges (2003). The cumulative cost of additional wakefulness: dose-response effects on neurobehavioral functions and sleep physiology from chronic sleep restriction and total sleep deprivation. Sleep 26(2):117–126. <a href=\"https://doi.org/10.1093/sleep/26.2.117\">https://doi.org/10.1093/sleep/26.2.117</a> (PMID 12683469); Cappuccio, D&#39;Elia, Strazzullo &amp; Miller (2010). Sleep duration and all-cause mortality: a systematic review and meta-analysis of prospective studies. Sleep 33(5):585–592. <a href=\"https://doi.org/10.1093/sleep/33.5.585\">https://doi.org/10.1093/sleep/33.5.585</a> (PMID 20469800).",
+        "urls": [
+          "https://doi.org/10.1093/sleep/26.2.117",
+          "https://doi.org/10.1093/sleep/33.5.585"
+        ]
+      },
+      "note": "Câu \"tôi ngủ 6 tiếng vẫn tỉnh táo\" **chính là thứ thử nghiệm trên đo được** — cảm giác tỉnh không đi cùng hiệu suất, nên đừng lấy cảm giác làm bằng chứng. Cà phê sữa đá và trà đá che cơn buồn ngủ chứ không trả lại phần trí óc đã mất; uống quá muộn trong ngày thì còn phá luôn giấc ngủ đêm đó ([mục 4](03-dung-lang-phi-suc-luc.md#entry-sau-2-gio-chieu-thi-dung-dung-caffeine)). Ngủ trưa **không thay** được giấc đêm — trưa dài quá 60 phút còn có hại ([chương 2 mục 37](02-dung-chet-dan.md#entry-ngu-trua-duoi-30-phut-ngu-trua-dai-co-hai)); ngủ bù cuối tuần cũng không trả được nợ ngủ ([chương 2 mục 38](02-dung-chet-dan.md#entry-thuc-khuya-thi-ngu-bu-ngay-dem-sau-dung-de-don-toi)). Con số 7 đến 8 tiếng là cho **người lớn**; trẻ vị thành niên cần nhiều hơn, nên đừng áp mức này cho con đang học cấp 3. Người già ngủ chập chờn là chuyện thường, nhưng nếu ban ngày buồn ngủ nhiều thì phải đi khám ([mục 27](03-dung-lang-phi-suc-luc.md#entry-ngay-to-co-nguoi-thay-ban-ngung-tho-khi-ngu-ban-ngay)). Còn nhóm ngủ dài: nguy cơ cao hơn chủ yếu vì người đã có bệnh ngủ nhiều, **không** phải vì ngủ nhiều gây bệnh — đừng cắt bớt giấc ngủ để \"phòng bệnh\".",
+      "noteHtml": "<p>Câu &quot;tôi ngủ 6 tiếng vẫn tỉnh táo&quot; <strong>chính là thứ thử nghiệm trên đo được</strong> — cảm giác tỉnh không đi cùng hiệu suất, nên đừng lấy cảm giác làm bằng chứng. Cà phê sữa đá và trà đá che cơn buồn ngủ chứ không trả lại phần trí óc đã mất; uống quá muộn trong ngày thì còn phá luôn giấc ngủ đêm đó (<a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-sau-2-gio-chieu-thi-dung-dung-caffeine\">mục 4</a>). Ngủ trưa <strong>không thay</strong> được giấc đêm — trưa dài quá 60 phút còn có hại (<a href=\"/chuong/02-dung-chet-dan#entry-ngu-trua-duoi-30-phut-ngu-trua-dai-co-hai\">chương 2 mục 37</a>); ngủ bù cuối tuần cũng không trả được nợ ngủ (<a href=\"/chuong/02-dung-chet-dan#entry-thuc-khuya-thi-ngu-bu-ngay-dem-sau-dung-de-don-toi\">chương 2 mục 38</a>). Con số 7 đến 8 tiếng là cho <strong>người lớn</strong>; trẻ vị thành niên cần nhiều hơn, nên đừng áp mức này cho con đang học cấp 3. Người già ngủ chập chờn là chuyện thường, nhưng nếu ban ngày buồn ngủ nhiều thì phải đi khám (<a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-ngay-to-co-nguoi-thay-ban-ngung-tho-khi-ngu-ban-ngay\">mục 27</a>). Còn nhóm ngủ dài: nguy cơ cao hơn chủ yếu vì người đã có bệnh ngủ nhiều, <strong>không</strong> phải vì ngủ nhiều gây bệnh — đừng cắt bớt giấc ngủ để &quot;phòng bệnh&quot;.</p>\n"
+    },
+    {
+      "id": "entry-sau-2-gio-chieu-thi-dung-dung-caffeine",
+      "legacyId": "3-4",
+      "chapterNum": 3,
+      "chapterSlug": "03-dung-lang-phi-suc-luc",
+      "n": 4,
+      "title": "Ngừng caffeine ít nhất 6 giờ trước giờ ngủ, kể cả khi làm ca",
+      "tags": {
+        "money": "0",
+        "time": "ít",
+        "will": "có",
+        "benefit": "vừa",
+        "lens": "thời-gian"
+      },
+      "grade": "A",
+      "cost": "Không tốn tiền, còn bớt tiền. Cái mất là ly cà phê chiều và mấy ngày đầu hơi vật vã (đau đầu nhẹ, buồn ngủ sớm hơn) — hết sau 1 đến 2 tuần.",
+      "costHtml": "Không tốn tiền, còn bớt tiền. Cái mất là ly cà phê chiều và mấy ngày đầu hơi vật vã (đau đầu nhẹ, buồn ngủ sớm hơn) — hết sau 1 đến 2 tuần.",
+      "plain": "Uống 400 mg caffeine, cỡ vài ly cà phê mạnh, thì dù uống trước giờ ngủ 6 tiếng, bạn vẫn ngủ ít hơn 41 phút — máy đo còn thấy hụt hơn 1 giờ. Nên ly cuối phải cách giờ đi ngủ 6 tiếng, đừng canh theo đồng hồ buổi chiều.",
+      "plainHtml": "Uống 400 mg caffeine, cỡ vài ly cà phê mạnh, thì dù uống trước giờ ngủ 6 tiếng, bạn vẫn ngủ ít hơn 41 phút — máy đo còn thấy hụt hơn 1 giờ. Nên ly cuối phải cách giờ đi ngủ 6 tiếng, đừng canh theo đồng hồ buổi chiều.",
+      "benefit": "Thử nghiệm ngẫu nhiên, mù đôi, có giả dược, 12 người, uống **400 mg** caffeine vào lúc đi ngủ, **3 tiếng** trước và **6 tiếng** trước giờ ngủ quen thuộc. Cả ba mốc đều làm giấc ngủ rối loạn rõ so với giả dược. Uống **6 tiếng** trước giờ ngủ: tổng thời gian ngủ theo nhật ký giảm **41 phút** (p = 0,08), còn máy đo khách quan cho thấy giảm **hơn 1 giờ**; thời gian để vào giấc tăng hơn gấp đôi. Uống 3 tiếng trước giờ ngủ thì thời gian vào giấc bị kéo dài nhiều nhất. Kết luận của nhóm tác giả: cắt caffeine ít nhất **6 tiếng** trước khi ngủ.",
+      "benefitHtml": "Thử nghiệm ngẫu nhiên, mù đôi, có giả dược, 12 người, uống <strong>400 mg</strong> caffeine vào lúc đi ngủ, <strong>3 tiếng</strong> trước và <strong>6 tiếng</strong> trước giờ ngủ quen thuộc. Cả ba mốc đều làm giấc ngủ rối loạn rõ so với giả dược. Uống <strong>6 tiếng</strong> trước giờ ngủ: tổng thời gian ngủ theo nhật ký giảm <strong>41 phút</strong> (p = 0,08), còn máy đo khách quan cho thấy giảm <strong>hơn 1 giờ</strong>; thời gian để vào giấc tăng hơn gấp đôi. Uống 3 tiếng trước giờ ngủ thì thời gian vào giấc bị kéo dài nhiều nhất. Kết luận của nhóm tác giả: cắt caffeine ít nhất <strong>6 tiếng</strong> trước khi ngủ.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Drake, Roehrs, Shambroom & Roth (2013). Caffeine effects on sleep taken 0, 3, or 6 hours before going to bed. Journal of Clinical Sleep Medicine 9(11):1195–1200. <https://doi.org/10.5664/jcsm.3170> (PMID 24235903; PMC3805807).",
+        "html": "Drake, Roehrs, Shambroom &amp; Roth (2013). Caffeine effects on sleep taken 0, 3, or 6 hours before going to bed. Journal of Clinical Sleep Medicine 9(11):1195–1200. <a href=\"https://doi.org/10.5664/jcsm.3170\">https://doi.org/10.5664/jcsm.3170</a> (PMID 24235903; PMC3805807).",
+        "urls": [
+          "https://doi.org/10.5664/jcsm.3170"
+        ]
+      },
+      "note": "Mốc đúng phải tính từ **giờ đi ngủ**, không phải từ \"2 giờ chiều\": ngủ 22 giờ thì ly cuối là 16 giờ, ngủ 23 giờ thì 17 giờ, ngủ 21 giờ thì 15 giờ — 2 giờ chiều là mốc dễ nhớ và còn dư an toàn với cả ba giờ ngủ trên. Cà phê pha phin ở Việt Nam đậm hơn cà phê pha máy nhiều, nên đừng đếm \"vài ly\" đừng đếm 'vài ly' như thể đó là cà phê pha máy; và phải tính cả trà đá, trà sữa, nước tăng lực, cà phê hòa tan 3 trong 1, chocolate đen — sữa không trung hòa được caffeine. Thời gian để lượng caffeine trong máu giảm còn một nửa thay đổi rất nhiều giữa người với người (thuốc tránh thai làm chậm lại, hút thuốc làm nhanh lên, bệnh gan làm chậm), nên câu \"tôi uống cà phê tối vẫn ngủ được\" là chuyện cơ địa của riêng người đó, không phải bằng chứng rằng caffeine vô hại. Đừng cắt phắt một ngày: giảm dần trong 1 tuần hoặc chuyển sang trà không caffeine để tránh đau đầu.",
+      "noteHtml": "<p>Mốc đúng phải tính từ <strong>giờ đi ngủ</strong>, không phải từ &quot;2 giờ chiều&quot;: ngủ 22 giờ thì ly cuối là 16 giờ, ngủ 23 giờ thì 17 giờ, ngủ 21 giờ thì 15 giờ — 2 giờ chiều là mốc dễ nhớ và còn dư an toàn với cả ba giờ ngủ trên. Cà phê pha phin ở Việt Nam đậm hơn cà phê pha máy nhiều, nên đừng đếm &quot;vài ly&quot; đừng đếm &#39;vài ly&#39; như thể đó là cà phê pha máy; và phải tính cả trà đá, trà sữa, nước tăng lực, cà phê hòa tan 3 trong 1, chocolate đen — sữa không trung hòa được caffeine. Thời gian để lượng caffeine trong máu giảm còn một nửa thay đổi rất nhiều giữa người với người (thuốc tránh thai làm chậm lại, hút thuốc làm nhanh lên, bệnh gan làm chậm), nên câu &quot;tôi uống cà phê tối vẫn ngủ được&quot; là chuyện cơ địa của riêng người đó, không phải bằng chứng rằng caffeine vô hại. Đừng cắt phắt một ngày: giảm dần trong 1 tuần hoặc chuyển sang trà không caffeine để tránh đau đầu.</p>\n"
+    },
+    {
+      "id": "entry-gom-email-va-tin-nhan-thanh-vai-lan-co-dinh-moi-ngay",
+      "legacyId": "3-5",
+      "chapterNum": 3,
+      "chapterSlug": "03-dung-lang-phi-suc-luc",
+      "n": 5,
+      "title": "Gom email và tin nhắn thành vài lần cố định mỗi ngày",
+      "tags": {
+        "money": "0",
+        "time": "ít",
+        "will": "có",
+        "benefit": "vừa",
+        "lens": "thời-gian"
+      },
+      "grade": "B",
+      "cost": "Không tốn tiền. Khoảng 15 phút để chọn 2 đến 3 khung giờ trong ngày, tắt thông báo của các kênh không gấp, và nói trước với người hay gửi việc cho mình. Cần chút ý chí trong tuần đầu vì tay vẫn quen mở ứng dụng.",
+      "costHtml": "Không tốn tiền. Khoảng 15 phút để chọn 2 đến 3 khung giờ trong ngày, tắt thông báo của các kênh không gấp, và nói trước với người hay gửi việc cho mình. Cần chút ý chí trong tuần đầu vì tay vẫn quen mở ứng dụng.",
+      "plain": "Mở hộp thư và tin nhắn 3 lần mỗi ngày thay vì mở liên tục. Thử nghiệm 124 người cho thấy tuần mở 3 lần có căng thẳng thấp hơn hẳn tuần mở không giới hạn; nhưng việc gom lại theo giờ cố định giúp bớt căng thẳng thì chưa nhất quán.",
+      "plainHtml": "Mở hộp thư và tin nhắn 3 lần mỗi ngày thay vì mở liên tục. Thử nghiệm 124 người cho thấy tuần mở 3 lần có căng thẳng thấp hơn hẳn tuần mở không giới hạn; nhưng việc gom lại theo giờ cố định giúp bớt căng thẳng thì chưa nhất quán.",
+      "benefit": "Thử nghiệm 2 tuần trên **124 người trưởng thành**, mỗi người trải qua cả hai tuần theo thứ tự ngẫu nhiên: một tuần chỉ được mở email **3 lần/ngày**, một tuần mở không giới hạn. Tuần mở 3 lần, mức căng thẳng hằng ngày **thấp hơn rõ rệt**; giảm căng thẳng kéo theo điểm hạnh phúc cao hơn trên nhiều mặt. Theo dõi 40 người làm việc văn phòng trong 12 ngày làm việc bằng phần mềm ghi lại hoạt động, cảm biến và khảo sát: ngày nào dùng email nhiều giờ hơn thì năng suất tự đánh giá thấp hơn và căng thẳng đo được cao hơn; người gom email thành lô báo năng suất cao hơn người để thông báo chen ngang — nhưng nhóm này **không** tìm thấy bằng chứng gom lô làm giảm căng thẳng. Nghĩa là: gom lại giúp bớt bị ngắt và thấy làm được việc hơn, còn tác dụng lên căng thẳng thì kết quả hai nghiên cứu chưa khớp nhau. Phần thông báo (khác với email) đã có thử nghiệm riêng ở [mục 1](03-dung-lang-phi-suc-luc.md#entry-tat-thong-bao-khong-can-thiet-de-dien-thoai-ra-ngoai-tam).",
+      "benefitHtml": "Thử nghiệm 2 tuần trên <strong>124 người trưởng thành</strong>, mỗi người trải qua cả hai tuần theo thứ tự ngẫu nhiên: một tuần chỉ được mở email <strong>3 lần/ngày</strong>, một tuần mở không giới hạn. Tuần mở 3 lần, mức căng thẳng hằng ngày <strong>thấp hơn rõ rệt</strong>; giảm căng thẳng kéo theo điểm hạnh phúc cao hơn trên nhiều mặt. Theo dõi 40 người làm việc văn phòng trong 12 ngày làm việc bằng phần mềm ghi lại hoạt động, cảm biến và khảo sát: ngày nào dùng email nhiều giờ hơn thì năng suất tự đánh giá thấp hơn và căng thẳng đo được cao hơn; người gom email thành lô báo năng suất cao hơn người để thông báo chen ngang — nhưng nhóm này <strong>không</strong> tìm thấy bằng chứng gom lô làm giảm căng thẳng. Nghĩa là: gom lại giúp bớt bị ngắt và thấy làm được việc hơn, còn tác dụng lên căng thẳng thì kết quả hai nghiên cứu chưa khớp nhau. Phần thông báo (khác với email) đã có thử nghiệm riêng ở <a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-tat-thong-bao-khong-can-thiet-de-dien-thoai-ra-ngoai-tam\">mục 1</a>.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Kushlev & Dunn (2015). Checking email less frequently reduces stress. Computers in Human Behavior 43:220–228. <https://doi.org/10.1016/j.chb.2014.11.005>; Mark, Iqbal, Czerwinski, Johns & Sano (2016). Email Duration, Batching and Self-interruption: Patterns of Email Use on Productivity and Stress. CHI '16. <https://doi.org/10.1145/2858036.2858262>.",
+        "html": "Kushlev &amp; Dunn (2015). Checking email less frequently reduces stress. Computers in Human Behavior 43:220–228. <a href=\"https://doi.org/10.1016/j.chb.2014.11.005\">https://doi.org/10.1016/j.chb.2014.11.005</a>; Mark, Iqbal, Czerwinski, Johns &amp; Sano (2016). Email Duration, Batching and Self-interruption: Patterns of Email Use on Productivity and Stress. CHI &#39;16. <a href=\"https://doi.org/10.1145/2858036.2858262\">https://doi.org/10.1145/2858036.2858262</a>.",
+        "urls": [
+          "https://doi.org/10.1016/j.chb.2014.11.005",
+          "https://doi.org/10.1145/2858036.2858262"
+        ]
+      },
+      "note": "Ở Việt Nam chỗ ngắt ngang chính là **Zalo**, mà Zalo không có chế độ gom lô — nên phải làm thủ công: tắt thông báo nhóm, ghim 3 đến 5 người thật sự cần, và tự đặt 2 đến 3 khung giờ mở máy. Nỗi sợ lớn nhất là \"trả lời chậm thì mất lòng\", nên cách gỡ là **nói trước một câu**: \"việc gấp thì gọi, còn lại việc gấp thì gọi, còn lại em trả lời vào mấy giờ cố định\" — người thật sự cần gấp sẽ gọi, còn người không gấp thì không cần bạn trả lời trong 5 phút. Đừng gom một kênh rồi để hai kênh kia réo: email công ty, Zalo, Messenger là ba nguồn ngắt khác nhau, hãy gom cả ba, mỗi kênh một lịch riêng. Nghề mà tốc độ trả lời chính là việc (chăm sóc khách hàng, bán hàng, lễ tân, tổng đài) thì giữ nguyên kênh chính và chỉ gom các kênh phụ. Và đừng kỳ vọng gom lô làm mình hết căng thẳng — bằng chứng chưa nhất quán, cái chắc chắn là bớt bị ngắt giữa việc đang làm.",
+      "noteHtml": "<p>Ở Việt Nam chỗ ngắt ngang chính là <strong>Zalo</strong>, mà Zalo không có chế độ gom lô — nên phải làm thủ công: tắt thông báo nhóm, ghim 3 đến 5 người thật sự cần, và tự đặt 2 đến 3 khung giờ mở máy. Nỗi sợ lớn nhất là &quot;trả lời chậm thì mất lòng&quot;, nên cách gỡ là <strong>nói trước một câu</strong>: &quot;việc gấp thì gọi, còn lại việc gấp thì gọi, còn lại em trả lời vào mấy giờ cố định&quot; — người thật sự cần gấp sẽ gọi, còn người không gấp thì không cần bạn trả lời trong 5 phút. Đừng gom một kênh rồi để hai kênh kia réo: email công ty, Zalo, Messenger là ba nguồn ngắt khác nhau, hãy gom cả ba, mỗi kênh một lịch riêng. Nghề mà tốc độ trả lời chính là việc (chăm sóc khách hàng, bán hàng, lễ tân, tổng đài) thì giữ nguyên kênh chính và chỉ gom các kênh phụ. Và đừng kỳ vọng gom lô làm mình hết căng thẳng — bằng chứng chưa nhất quán, cái chắc chắn là bớt bị ngắt giữa việc đang làm.</p>\n"
+    },
+    {
+      "id": "entry-dang-lam-viec-can-suy-nghi-lien-tuc-thi-chan-ca-nhung",
+      "legacyId": "3-6",
+      "chapterNum": 3,
+      "chapterSlug": "03-dung-lang-phi-suc-luc",
+      "n": 6,
+      "title": "Đang làm việc cần suy nghĩ liên tục thì chặn cả những ngắt quãng vài giây",
+      "tags": {
+        "money": "0",
+        "time": "ít",
+        "will": "có",
+        "benefit": "vừa",
+        "lens": "thời-gian"
+      },
+      "grade": "A",
+      "cost": "Không tốn tiền. Cần một tai nghe (kể cả không bật nhạc), một góc yên tĩnh hoặc một câu nói trước với người ngồi cạnh; tốn chút ý chí vì người khác vẫn tìm tới.",
+      "costHtml": "Không tốn tiền. Cần một tai nghe (kể cả không bật nhạc), một góc yên tĩnh hoặc một câu nói trước với người ngồi cạnh; tốn chút ý chí vì người khác vẫn tìm tới.",
+      "plain": "Một ngắt quãng ngắn cũng làm bạn phải dựng lại mạch nghĩ: bị ngắt thì thao tác đầu tiên khi quay lại mất 1.548 mili giây, thay vì 949 mili giây, ngắt càng lâu càng chậm, và ngắt chỉ 3 giây đã đủ. Người bị ngắt làm xong nhanh hơn nhưng căng thẳng, bực bội và mệt hơn.",
+      "plainHtml": "Một ngắt quãng ngắn cũng làm bạn phải dựng lại mạch nghĩ: bị ngắt thì thao tác đầu tiên khi quay lại mất 1.548 mili giây, thay vì 949 mili giây, ngắt càng lâu càng chậm, và ngắt chỉ 3 giây đã đủ. Người bị ngắt làm xong nhanh hơn nhưng căng thẳng, bực bội và mệt hơn.",
+      "benefit": "Ba thí nghiệm cho người tham gia làm hai việc lồng vào nhau rồi ngắt giữa chừng: thí nghiệm 1 ngắt **3, 8 và 13 giây**, thí nghiệm 2 mở rộng lên **3, 8, 13, 23, 38 và 58 giây**, thí nghiệm 3 đổi độ khó của việc chen vào. Kết quả: **ngắt càng lâu và càng khó thì quay lại càng chậm**. Thí nghiệm 1 đo được thời gian quay lại trung bình **1.548 ms** (độ lệch 231), trong khi khoảng cách giữa hai thao tác khi **không** bị ngắt chỉ là **949 ms** (độ lệch 283) — tức là ngắt một cái, thao tác quay lại lâu hơn quá nửa so với bình thường. Đường cong tăng dần từ **3 đến 58 giây** rồi bắt đầu bão hòa ở khoảng giữa **13 và 23 giây**, đúng như cách giải thích \"phải nạp lại mục tiêu đang làm vào đầu\": cái giá không nằm ở mấy giây bị lấy đi mà ở chỗ phải dựng lại mạch — và vì thế ngắt 3 giây cũng đã có giá. Thí nghiệm khác trên **48 người** (bị ngắt bằng điện thoại hoặc tin nhắn giữa lúc làm một việc giấy tờ): nhóm bị ngắt **làm xong nhanh hơn** và chất lượng không khác, nhưng **căng thẳng, bực bội, áp lực thời gian và nỗ lực đều cao hơn** — họ bù bằng cách làm gấp.",
+      "benefitHtml": "Ba thí nghiệm cho người tham gia làm hai việc lồng vào nhau rồi ngắt giữa chừng: thí nghiệm 1 ngắt <strong>3, 8 và 13 giây</strong>, thí nghiệm 2 mở rộng lên <strong>3, 8, 13, 23, 38 và 58 giây</strong>, thí nghiệm 3 đổi độ khó của việc chen vào. Kết quả: <strong>ngắt càng lâu và càng khó thì quay lại càng chậm</strong>. Thí nghiệm 1 đo được thời gian quay lại trung bình <strong>1.548 ms</strong> (độ lệch 231), trong khi khoảng cách giữa hai thao tác khi <strong>không</strong> bị ngắt chỉ là <strong>949 ms</strong> (độ lệch 283) — tức là ngắt một cái, thao tác quay lại lâu hơn quá nửa so với bình thường. Đường cong tăng dần từ <strong>3 đến 58 giây</strong> rồi bắt đầu bão hòa ở khoảng giữa <strong>13 và 23 giây</strong>, đúng như cách giải thích &quot;phải nạp lại mục tiêu đang làm vào đầu&quot;: cái giá không nằm ở mấy giây bị lấy đi mà ở chỗ phải dựng lại mạch — và vì thế ngắt 3 giây cũng đã có giá. Thí nghiệm khác trên <strong>48 người</strong> (bị ngắt bằng điện thoại hoặc tin nhắn giữa lúc làm một việc giấy tờ): nhóm bị ngắt <strong>làm xong nhanh hơn</strong> và chất lượng không khác, nhưng <strong>căng thẳng, bực bội, áp lực thời gian và nỗ lực đều cao hơn</strong> — họ bù bằng cách làm gấp.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Monk, Trafton & Boehm-Davis (2008). The effect of interruption duration and demand on resuming suspended goals. Journal of Experimental Psychology: Applied 14(4):299–313. <https://doi.org/10.1037/a0014402> (PMID 19102614); Mark, Gudith & Klocke (2008). The cost of interrupted work: more speed and stress. CHI '08. <https://doi.org/10.1145/1357054.1357072>.",
+        "html": "Monk, Trafton &amp; Boehm-Davis (2008). The effect of interruption duration and demand on resuming suspended goals. Journal of Experimental Psychology: Applied 14(4):299–313. <a href=\"https://doi.org/10.1037/a0014402\">https://doi.org/10.1037/a0014402</a> (PMID 19102614); Mark, Gudith &amp; Klocke (2008). The cost of interrupted work: more speed and stress. CHI &#39;08. <a href=\"https://doi.org/10.1145/1357054.1357072\">https://doi.org/10.1145/1357054.1357072</a>.",
+        "urls": [
+          "https://doi.org/10.1037/a0014402",
+          "https://doi.org/10.1145/1357054.1357072"
+        ]
+      },
+      "note": "Câu \"chỉ 5 giây thôi mà\" hiểu sai cái thật sự bị mất: cái mất là **mạch suy nghĩ phải dựng lại**, không phải 5 giây. Ở Việt Nam, phần lớn ngắt quãng là **tự ngắt** — tự mở Zalo, tự xem thông báo — nên chặn người khác là chưa đủ, phải chặn chính mình ([mục 1](03-dung-lang-phi-suc-luc.md#entry-tat-thong-bao-khong-can-thiet-de-dien-thoai-ra-ngoai-tam)). Cạm bẫy thứ hai là tin vào \"làm nhanh hơn là tốt hơn\": người bị ngắt xong việc nhanh hơn thật, nhưng với việc cần chất lượng sâu — viết báo cáo, viết code, tính toán, học bài — cái giá hiện ra muộn hơn dưới dạng lỗi khó thấy và phải làm lại. Môi trường làm việc ở Việt Nam hay gặp: phòng mở, quán cà phê, văn phòng chung nhiều máy in; cách chặn rẻ nhất là làm tập trung từng đợt 25 đến 50 phút, tai nghe (không cần bật nhạc, chỉ để báo hiệu), và câu \"10 phút nữa em trả lời\". Nhưng đừng chặn ở chỗ mà việc của bạn chính là bị gọi: cấp cứu, trực ca, tổng đài. Còn con số **\"23 phút 15 giây\"** hay được gán cho nghiên cứu của Gloria Mark: bài gốc CHI 2005 ghi **25 phút 26 giây** (độ lệch 54 phút 48 giây), với **77,2%** việc bị ngắt được quay lại trong cùng ngày và trước khi quay lại thì chen vào trung bình **2,26** việc khác. Hai bộ số khác nhau, đừng tráo cho nhau — và đừng dùng 23 phút 15 giây như thể nó là kết quả của bài báo.",
+      "noteHtml": "<p>Câu &quot;chỉ 5 giây thôi mà&quot; hiểu sai cái thật sự bị mất: cái mất là <strong>mạch suy nghĩ phải dựng lại</strong>, không phải 5 giây. Ở Việt Nam, phần lớn ngắt quãng là <strong>tự ngắt</strong> — tự mở Zalo, tự xem thông báo — nên chặn người khác là chưa đủ, phải chặn chính mình (<a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-tat-thong-bao-khong-can-thiet-de-dien-thoai-ra-ngoai-tam\">mục 1</a>). Cạm bẫy thứ hai là tin vào &quot;làm nhanh hơn là tốt hơn&quot;: người bị ngắt xong việc nhanh hơn thật, nhưng với việc cần chất lượng sâu — viết báo cáo, viết code, tính toán, học bài — cái giá hiện ra muộn hơn dưới dạng lỗi khó thấy và phải làm lại. Môi trường làm việc ở Việt Nam hay gặp: phòng mở, quán cà phê, văn phòng chung nhiều máy in; cách chặn rẻ nhất là làm tập trung từng đợt 25 đến 50 phút, tai nghe (không cần bật nhạc, chỉ để báo hiệu), và câu &quot;10 phút nữa em trả lời&quot;. Nhưng đừng chặn ở chỗ mà việc của bạn chính là bị gọi: cấp cứu, trực ca, tổng đài. Còn con số <strong>&quot;23 phút 15 giây&quot;</strong> hay được gán cho nghiên cứu của Gloria Mark: bài gốc CHI 2005 ghi <strong>25 phút 26 giây</strong> (độ lệch 54 phút 48 giây), với <strong>77,2%</strong> việc bị ngắt được quay lại trong cùng ngày và trước khi quay lại thì chen vào trung bình <strong>2,26</strong> việc khác. Hai bộ số khác nhau, đừng tráo cho nhau — và đừng dùng 23 phút 15 giây như thể nó là kết quả của bài báo.</p>\n"
+    },
+    {
+      "id": "entry-mot-luc-chi-lam-mot-viec-dung-vua-hop-vua-tra-loi",
+      "legacyId": "3-7",
+      "chapterNum": 3,
+      "chapterSlug": "03-dung-lang-phi-suc-luc",
+      "n": 7,
+      "title": "Một lúc chỉ làm một việc — đừng vừa họp vừa trả lời tin nhắn",
+      "tags": {
+        "money": "0",
+        "time": "ít",
+        "will": "có",
+        "benefit": "vừa",
+        "lens": "thời-gian"
+      },
+      "grade": "A",
+      "cost": "Không tốn tiền. Cái mất là cảm giác \"tranh thủ được việc\" trong lúc họp, và phải chịu một chút khó chịu khi để tin nhắn đó lại.",
+      "costHtml": "Không tốn tiền. Cái mất là cảm giác &quot;tranh thủ được việc&quot; trong lúc họp, và phải chịu một chút khó chịu khi để tin nhắn đó lại.",
+      "plain": "Trong thí nghiệm ở lớp học, vừa nghe giảng vừa làm việc khác thì điểm hiểu bài thấp hơn 11%; người ngồi nhìn thấy màn hình của bạn cũng mất 17% điểm hiểu bài. Còn chuyện \"người hay đa nhiệm thì não kém hơn\" thì bằng chứng yếu — chỉ 2 trong 14 lần thử lại là đứng vững.",
+      "plainHtml": "Trong thí nghiệm ở lớp học, vừa nghe giảng vừa làm việc khác thì điểm hiểu bài thấp hơn 11%; người ngồi nhìn thấy màn hình của bạn cũng mất 17% điểm hiểu bài. Còn chuyện &quot;người hay đa nhiệm thì não kém hơn&quot; thì bằng chứng yếu — chỉ 2 trong 14 lần thử lại là đứng vững.",
+      "benefit": "Thí nghiệm trong lớp học mô phỏng: sinh viên vừa nghe giảng vừa dùng laptop làm việc khác có điểm kiểm tra hiểu bài **thấp hơn 11%** (p < 0,01) so với nhóm không làm việc riêng; và người **ngồi trong tầm nhìn** màn hình của người đa nhiệm bị giảm **17%** điểm hiểu bài (p < 0,001) — tức là cái giá lan sang người bên cạnh, dù người đó không làm gì sai. Về chuyện \"đa nhiệm lâu dài làm hỏng khả năng tập trung\": nghiên cứu năm 2009 thấy người đa nhiệm nhiều lọc nhiễu kém hơn, nhưng khi làm lại thì trong **14** phép thử chỉ **5** cho kết quả cùng chiều và chỉ **2** đứng vững khi phân tích chặt hơn; gộp **39** cỡ hiệu ứng của toàn bộ y văn thì liên hệ này **yếu nhưng có thật**. Nói gọn: làm hai việc cùng lúc thì hại ngay và rõ; còn \"đa nhiệm lâu năm làm hỏng não\" thì đừng nói quá.",
+      "benefitHtml": "Thí nghiệm trong lớp học mô phỏng: sinh viên vừa nghe giảng vừa dùng laptop làm việc khác có điểm kiểm tra hiểu bài <strong>thấp hơn 11%</strong> (p &lt; 0,01) so với nhóm không làm việc riêng; và người <strong>ngồi trong tầm nhìn</strong> màn hình của người đa nhiệm bị giảm <strong>17%</strong> điểm hiểu bài (p &lt; 0,001) — tức là cái giá lan sang người bên cạnh, dù người đó không làm gì sai. Về chuyện &quot;đa nhiệm lâu dài làm hỏng khả năng tập trung&quot;: nghiên cứu năm 2009 thấy người đa nhiệm nhiều lọc nhiễu kém hơn, nhưng khi làm lại thì trong <strong>14</strong> phép thử chỉ <strong>5</strong> cho kết quả cùng chiều và chỉ <strong>2</strong> đứng vững khi phân tích chặt hơn; gộp <strong>39</strong> cỡ hiệu ứng của toàn bộ y văn thì liên hệ này <strong>yếu nhưng có thật</strong>. Nói gọn: làm hai việc cùng lúc thì hại ngay và rõ; còn &quot;đa nhiệm lâu năm làm hỏng não&quot; thì đừng nói quá.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Sana, Weston & Cepeda (2013). Laptop multitasking hinders classroom learning for both users and nearby peers. Computers & Education 62:24–31. <https://doi.org/10.1016/j.compedu.2012.10.003>; Ophir, Nass & Wagner (2009). Cognitive control in media multitaskers. PNAS 106(37):15583–15587. <https://doi.org/10.1073/pnas.0903620106> (PMID 19706386); Wiradhany & Nieuwenstein (2017). Cognitive control in media multitaskers: Two replication studies and a meta-analysis. Attention, Perception, & Psychophysics 79(8):2620–2641. <https://doi.org/10.3758/s13414-017-1408-4> (PMID 28840547).",
+        "html": "Sana, Weston &amp; Cepeda (2013). Laptop multitasking hinders classroom learning for both users and nearby peers. Computers &amp; Education 62:24–31. <a href=\"https://doi.org/10.1016/j.compedu.2012.10.003\">https://doi.org/10.1016/j.compedu.2012.10.003</a>; Ophir, Nass &amp; Wagner (2009). Cognitive control in media multitaskers. PNAS 106(37):15583–15587. <a href=\"https://doi.org/10.1073/pnas.0903620106\">https://doi.org/10.1073/pnas.0903620106</a> (PMID 19706386); Wiradhany &amp; Nieuwenstein (2017). Cognitive control in media multitaskers: Two replication studies and a meta-analysis. Attention, Perception, &amp; Psychophysics 79(8):2620–2641. <a href=\"https://doi.org/10.3758/s13414-017-1408-4\">https://doi.org/10.3758/s13414-017-1408-4</a> (PMID 28840547).",
+        "urls": [
+          "https://doi.org/10.1016/j.compedu.2012.10.003",
+          "https://doi.org/10.1073/pnas.0903620106",
+          "https://doi.org/10.3758/s13414-017-1408-4"
+        ]
+      },
+      "note": "\"Đa nhiệm là một kỹ năng\" là câu sai phổ biến nhất — Não người phải chuyển qua lại giữa các việc, nên bạn chậm hơn và sai nhiều hơn dù vẫn thấy mình làm được cả hai. chậm và sai chứ không phải ở chỗ \"làm được cả hai\". Ở Việt Nam, chỗ đa nhiệm tốn kém nhất là **họp online**: vừa nghe vừa trả lời Zalo thì đến đoạn cần quyết định là mất mạch, và biên bản họp thường ghi thiếu đúng phần đó. Để điện thoại trên bàn họp cũng đủ làm mất tập trung: màn hình sáng lên là mắt liếc, dù không mở. Trong lớp, trong phòng họp, đừng mở màn hình việc riêng, vì người ngồi sau cũng bị phân tâm theo. Nghề buộc phải xoay xở nhiều việc một lúc (lễ tân, pha chế giờ cao điểm, trực tổng đài) thì chia theo **nhịp** — làm xong việc này rồi sang việc kia — chứ không cố làm cùng lúc.",
+      "noteHtml": "<p>&quot;Đa nhiệm là một kỹ năng&quot; là câu sai phổ biến nhất — Não người phải chuyển qua lại giữa các việc, nên bạn chậm hơn và sai nhiều hơn dù vẫn thấy mình làm được cả hai. chậm và sai chứ không phải ở chỗ &quot;làm được cả hai&quot;. Ở Việt Nam, chỗ đa nhiệm tốn kém nhất là <strong>họp online</strong>: vừa nghe vừa trả lời Zalo thì đến đoạn cần quyết định là mất mạch, và biên bản họp thường ghi thiếu đúng phần đó. Để điện thoại trên bàn họp cũng đủ làm mất tập trung: màn hình sáng lên là mắt liếc, dù không mở. Trong lớp, trong phòng họp, đừng mở màn hình việc riêng, vì người ngồi sau cũng bị phân tâm theo. Nghề buộc phải xoay xở nhiều việc một lúc (lễ tân, pha chế giờ cao điểm, trực tổng đài) thì chia theo <strong>nhịp</strong> — làm xong việc này rồi sang việc kia — chứ không cố làm cùng lúc.</p>\n"
+    },
+    {
+      "id": "entry-mot-gio-truoc-khi-ngu-khong-nhin-man-hinh-phat-sang",
+      "legacyId": "3-8",
+      "chapterNum": 3,
+      "chapterSlug": "03-dung-lang-phi-suc-luc",
+      "n": 8,
+      "title": "Một giờ trước khi ngủ không nhìn màn hình phát sáng",
+      "tags": {
+        "money": "0",
+        "time": "ít",
+        "will": "có",
+        "benefit": "vừa",
+        "lens": "thời-gian"
+      },
+      "grade": "B",
+      "cost": "Không tốn tiền. Cái mất là một giờ lướt điện thoại — thường là phần thời gian dễ chịu nhất trong ngày, nên đây là mục cần ý chí thật.",
+      "costHtml": "Không tốn tiền. Cái mất là một giờ lướt điện thoại — thường là phần thời gian dễ chịu nhất trong ngày, nên đây là mục cần ý chí thật.",
+      "plain": "Đọc trên máy phát sáng suốt 4 giờ trước giờ ngủ thì vào giấc chậm hơn 10 phút và đồng hồ sinh học trễ 1,5 giờ (12 người). Ở trẻ 6 đến 19 tuổi, dùng máy trước giờ ngủ gắn với khả năng ngủ không đủ giấc cao hơn rõ rệt.",
+      "plainHtml": "Đọc trên máy phát sáng suốt 4 giờ trước giờ ngủ thì vào giấc chậm hơn 10 phút và đồng hồ sinh học trễ 1,5 giờ (12 người). Ở trẻ 6 đến 19 tuổi, dùng máy trước giờ ngủ gắn với khả năng ngủ không đủ giấc cao hơn rõ rệt.",
+      "benefit": "Thí nghiệm ngẫu nhiên 12 người, mỗi người đọc sách điện tử phát sáng 5 đêm và đọc sách giấy 5 đêm, mỗi buổi đọc 4 giờ trước giờ ngủ: đọc trên máy thì thời gian vào giấc **25,65 phút** so với **15,75 phút** (chậm hơn gần **10 phút**, P = 0,009), melatonin bắt đầu tiết **22:31** so với **21:01** (đồng hồ sinh học trễ **1,5 giờ**), REM ít hơn (109 so với 121 phút), và buổi sáng hôm sau tỉnh táo kém hơn. Phân tích gộp 20 nghiên cứu trên **125.198** trẻ và vị thành niên **6 đến 19 tuổi**: dùng máy trước giờ ngủ làm khả năng ngủ không đủ giấc cao gấp **2,17 lần** (95% CI 1,42–3,32), ngủ chất lượng kém 1,46 lần, buồn ngủ ban ngày 2,72 lần. Điều đáng chú ý: chỉ cần **có** máy trong phòng ngủ, không dùng, cũng đã tăng nguy cơ thiếu ngủ lên **1,79 lần**.",
+      "benefitHtml": "Thí nghiệm ngẫu nhiên 12 người, mỗi người đọc sách điện tử phát sáng 5 đêm và đọc sách giấy 5 đêm, mỗi buổi đọc 4 giờ trước giờ ngủ: đọc trên máy thì thời gian vào giấc <strong>25,65 phút</strong> so với <strong>15,75 phút</strong> (chậm hơn gần <strong>10 phút</strong>, P = 0,009), melatonin bắt đầu tiết <strong>22:31</strong> so với <strong>21:01</strong> (đồng hồ sinh học trễ <strong>1,5 giờ</strong>), REM ít hơn (109 so với 121 phút), và buổi sáng hôm sau tỉnh táo kém hơn. Phân tích gộp 20 nghiên cứu trên <strong>125.198</strong> trẻ và vị thành niên <strong>6 đến 19 tuổi</strong>: dùng máy trước giờ ngủ làm khả năng ngủ không đủ giấc cao gấp <strong>2,17 lần</strong> (95% CI 1,42–3,32), ngủ chất lượng kém 1,46 lần, buồn ngủ ban ngày 2,72 lần. Điều đáng chú ý: chỉ cần <strong>có</strong> máy trong phòng ngủ, không dùng, cũng đã tăng nguy cơ thiếu ngủ lên <strong>1,79 lần</strong>.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Chang, Aeschbach, Duffy & Czeisler (2015). Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness. PNAS 112(4):1232–1237. <https://doi.org/10.1073/pnas.1418490112> (PMID 25535358; PMC4313820); Carter, Rees, Hale, Bhattacharjee & Paradkar (2016). Association Between Portable Screen-Based Media Device Access or Use and Sleep Outcomes: A Systematic Review and Meta-analysis. JAMA Pediatrics 170(12):1202–1208. <https://doi.org/10.1001/jamapediatrics.2016.2341> (PMID 27802500).",
+        "html": "Chang, Aeschbach, Duffy &amp; Czeisler (2015). Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness. PNAS 112(4):1232–1237. <a href=\"https://doi.org/10.1073/pnas.1418490112\">https://doi.org/10.1073/pnas.1418490112</a> (PMID 25535358; PMC4313820); Carter, Rees, Hale, Bhattacharjee &amp; Paradkar (2016). Association Between Portable Screen-Based Media Device Access or Use and Sleep Outcomes: A Systematic Review and Meta-analysis. JAMA Pediatrics 170(12):1202–1208. <a href=\"https://doi.org/10.1001/jamapediatrics.2016.2341\">https://doi.org/10.1001/jamapediatrics.2016.2341</a> (PMID 27802500).",
+        "urls": [
+          "https://doi.org/10.1073/pnas.1418490112",
+          "https://doi.org/10.1001/jamapediatrics.2016.2341"
+        ]
+      },
+      "note": "Thí nghiệm nói trên cho đọc **4 giờ**, không phải 1 giờ — con số \"một giờ\" là quy ước dễ làm, không phải mốc mà nghiên cứu chứng minh; đừng kể \"khoa học bảo phải cắt đúng 60 phút\". Phần lớn tác hại ở người lớn không phải do ánh sáng mà do **dời giờ đi ngủ**: \"xem nốt tập này\" kéo 20 phút thành 90 phút, nên cách chặn hiệu quả là đặt báo thức tắt máy chứ không phải giảm độ sáng. Với trẻ và vị thành niên, bằng chứng mạnh nhất là chuyện **để máy trong phòng ngủ** — chỉ cần có máy là nguy cơ đã tăng, nên sạc máy ở phòng khác. Kính lọc ánh sáng xanh và chế độ đèn vàng thì giúp dễ chịu hơn nhưng không thay được việc cắt giờ nhìn màn hình; máy đọc sách không có đèn nền, đọc nhờ đèn trong phòng là lựa chọn hợp lý. Nếu buộc phải dùng máy (đang trực, con nhỏ ngủ chưa yên), để máy xa giường và bật chế độ tối.",
+      "noteHtml": "<p>Thí nghiệm nói trên cho đọc <strong>4 giờ</strong>, không phải 1 giờ — con số &quot;một giờ&quot; là quy ước dễ làm, không phải mốc mà nghiên cứu chứng minh; đừng kể &quot;khoa học bảo phải cắt đúng 60 phút&quot;. Phần lớn tác hại ở người lớn không phải do ánh sáng mà do <strong>dời giờ đi ngủ</strong>: &quot;xem nốt tập này&quot; kéo 20 phút thành 90 phút, nên cách chặn hiệu quả là đặt báo thức tắt máy chứ không phải giảm độ sáng. Với trẻ và vị thành niên, bằng chứng mạnh nhất là chuyện <strong>để máy trong phòng ngủ</strong> — chỉ cần có máy là nguy cơ đã tăng, nên sạc máy ở phòng khác. Kính lọc ánh sáng xanh và chế độ đèn vàng thì giúp dễ chịu hơn nhưng không thay được việc cắt giờ nhìn màn hình; máy đọc sách không có đèn nền, đọc nhờ đèn trong phòng là lựa chọn hợp lý. Nếu buộc phải dùng máy (đang trực, con nhỏ ngủ chưa yên), để máy xa giường và bật chế độ tối.</p>\n"
+    },
+    {
+      "id": "entry-den-gio-la-ngu-dung-thuc-vi-game-video-ngan-hay-noi",
+      "legacyId": "3-9",
+      "chapterNum": 3,
+      "chapterSlug": "03-dung-lang-phi-suc-luc",
+      "n": 9,
+      "title": "Đến giờ là ngủ — đừng thức vì game, video ngắn hay nội dung khiêu dâm",
+      "tags": {
+        "money": "0",
+        "time": "ít",
+        "will": "có",
+        "benefit": "vừa",
+        "lens": "thời-gian"
+      },
+      "grade": "C",
+      "cost": "Không tốn tiền. Cái mất là khoảng thời gian riêng buổi tối — thứ nhiều người chỉ có được sau khi con ngủ và việc xong, nên đây là mục khó nhất chương này về mặt ý chí.",
+      "costHtml": "Không tốn tiền. Cái mất là khoảng thời gian riêng buổi tối — thứ nhiều người chỉ có được sau khi con ngủ và việc xong, nên đây là mục khó nhất chương này về mặt ý chí.",
+      "plain": "Thức thêm vì game hay video ngắn thường không phải vì bận — đó là tự hoãn giờ ngủ. Khảo sát 2.431 người trưởng thành: nhiều người thường đi ngủ muộn hơn dự định mà không có gì cản, và chuyện hoãn đó là một đường dẫn tới thiếu ngủ.",
+      "plainHtml": "Thức thêm vì game hay video ngắn thường không phải vì bận — đó là tự hoãn giờ ngủ. Khảo sát 2.431 người trưởng thành: nhiều người thường đi ngủ muộn hơn dự định mà không có gì cản, và chuyện hoãn đó là một đường dẫn tới thiếu ngủ.",
+      "benefit": "Hai khảo sát đặt tên cho hiện tượng này là **hoãn giờ ngủ**: đi ngủ muộn hơn giờ mình đã định, trong khi không có việc gì bắt buộc phải làm nốt. Khảo sát **177** người trưởng thành: ai càng kém tự điều chỉnh bản thân thì càng hay hoãn giờ ngủ, và mức hoãn dự báo tình trạng thiếu ngủ **kể cả sau khi đã tính tới tuổi, giới và các yếu tố khác**. Khảo sát đại diện trên **2.431** người trưởng thành: một phần lớn dân số thường xuyên đi ngủ muộn hơn mong muốn, và mối liên hệ giữa khả năng tự điều chỉnh với thiếu ngủ đi **qua** chuyện hoãn giờ ngủ — nghĩa là thiếu ngủ thường bắt đầu từ một quyết định cụ thể mỗi tối.",
+      "benefitHtml": "Hai khảo sát đặt tên cho hiện tượng này là <strong>hoãn giờ ngủ</strong>: đi ngủ muộn hơn giờ mình đã định, trong khi không có việc gì bắt buộc phải làm nốt. Khảo sát <strong>177</strong> người trưởng thành: ai càng kém tự điều chỉnh bản thân thì càng hay hoãn giờ ngủ, và mức hoãn dự báo tình trạng thiếu ngủ <strong>kể cả sau khi đã tính tới tuổi, giới và các yếu tố khác</strong>. Khảo sát đại diện trên <strong>2.431</strong> người trưởng thành: một phần lớn dân số thường xuyên đi ngủ muộn hơn mong muốn, và mối liên hệ giữa khả năng tự điều chỉnh với thiếu ngủ đi <strong>qua</strong> chuyện hoãn giờ ngủ — nghĩa là thiếu ngủ thường bắt đầu từ một quyết định cụ thể mỗi tối.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Kroese, De Ridder, Evers & Adriaanse (2014). Bedtime procrastination: introducing a new area of procrastination. Frontiers in Psychology 5:611. <https://doi.org/10.3389/fpsyg.2014.00611> (PMID 24994989; PMC4062817); Kroese, Evers, Adriaanse & de Ridder (2016). Bedtime procrastination: A self-regulation perspective on sleep insufficiency in the general population. Journal of Health Psychology 21(5):853–862. <https://doi.org/10.1177/1359105314540014> (PMID 24997168).",
+        "html": "Kroese, De Ridder, Evers &amp; Adriaanse (2014). Bedtime procrastination: introducing a new area of procrastination. Frontiers in Psychology 5:611. <a href=\"https://doi.org/10.3389/fpsyg.2014.00611\">https://doi.org/10.3389/fpsyg.2014.00611</a> (PMID 24994989; PMC4062817); Kroese, Evers, Adriaanse &amp; de Ridder (2016). Bedtime procrastination: A self-regulation perspective on sleep insufficiency in the general population. Journal of Health Psychology 21(5):853–862. <a href=\"https://doi.org/10.1177/1359105314540014\">https://doi.org/10.1177/1359105314540014</a> (PMID 24997168).",
+        "urls": [
+          "https://doi.org/10.3389/fpsyg.2014.00611",
+          "https://doi.org/10.1177/1359105314540014"
+        ]
+      },
+      "note": "Xếp **C** vì cả hai là khảo sát tự khai, không có thí nghiệm nào chứng minh \"cắt game thì ngủ đủ hơn\" — nhưng lời khuyên ở đây gần như không cần bằng chứng mạnh để làm. Điểm cốt lõi: thủ phạm không phải game hay loại nội dung, mà là **quyết định hoãn** — nên đổi nội dung từ game sang sách vẫn hoãn y như cũ nếu không đổi cách tự dừng lại. Mấy cái bẫy cụ thể ở Việt Nam: video ngắn có **tự động phát** nên không có điểm dừng tự nhiên, phải bấm thoát chứ không có \"hết tập\"; điện thoại để trong tầm tay trên giường thì mỗi lần trở mình là một lần mở; và \"thức để có thời gian riêng\" là nhu cầu thật — cách xử lý là **giành thời gian riêng vào ban ngày** (nghỉ trưa, 30 phút sau giờ làm) chứ không phải cấm mình giải trí. Cách làm hiệu quả hơn ý chí: đặt báo thức \"tắt máy\" sớm hơn giờ ngủ 30 phút, sạc điện thoại ở phòng khác, và cài giới hạn thời gian cho ứng dụng video ngắn ngay trong máy.",
+      "noteHtml": "<p>Xếp <strong>C</strong> vì cả hai là khảo sát tự khai, không có thí nghiệm nào chứng minh &quot;cắt game thì ngủ đủ hơn&quot; — nhưng lời khuyên ở đây gần như không cần bằng chứng mạnh để làm. Điểm cốt lõi: thủ phạm không phải game hay loại nội dung, mà là <strong>quyết định hoãn</strong> — nên đổi nội dung từ game sang sách vẫn hoãn y như cũ nếu không đổi cách tự dừng lại. Mấy cái bẫy cụ thể ở Việt Nam: video ngắn có <strong>tự động phát</strong> nên không có điểm dừng tự nhiên, phải bấm thoát chứ không có &quot;hết tập&quot;; điện thoại để trong tầm tay trên giường thì mỗi lần trở mình là một lần mở; và &quot;thức để có thời gian riêng&quot; là nhu cầu thật — cách xử lý là <strong>giành thời gian riêng vào ban ngày</strong> (nghỉ trưa, 30 phút sau giờ làm) chứ không phải cấm mình giải trí. Cách làm hiệu quả hơn ý chí: đặt báo thức &quot;tắt máy&quot; sớm hơn giờ ngủ 30 phút, sạc điện thoại ở phòng khác, và cài giới hạn thời gian cho ứng dụng video ngắn ngay trong máy.</p>\n"
+    },
+    {
+      "id": "entry-dem-khuya-khong-quyet-dinh-viec-lon-khong-gui-tin-nhan-quan",
+      "legacyId": "3-10",
+      "chapterNum": 3,
+      "chapterSlug": "03-dung-lang-phi-suc-luc",
+      "n": 10,
+      "title": "Đêm khuya không quyết định việc lớn, không gửi tin nhắn quan trọng",
+      "tags": {
+        "money": "0",
+        "time": "ít",
+        "will": "có",
+        "benefit": "vừa",
+        "lens": "thời-gian"
+      },
+      "grade": "B",
+      "cost": "Không tốn tiền. Cái mất là cảm giác \"giải quyết cho xong ngay bây giờ\" — phải chịu để việc đó dang dở qua một đêm.",
+      "costHtml": "Không tốn tiền. Cái mất là cảm giác &quot;giải quyết cho xong ngay bây giờ&quot; — phải chịu để việc đó dang dở qua một đêm.",
+      "plain": "Thiếu ngủ làm người ta dễ liều hơn: gộp 579.380 người, Ở vị thành niên, thiếu ngủ gắn với khả năng có hành vi liều lĩnh cao hơn. Nên việc lớn hay tin nhắn quan trọng thì để sáng hôm sau; nếu sáng ra vẫn thấy đúng thì làm.",
+      "plainHtml": "Thiếu ngủ làm người ta dễ liều hơn: gộp 579.380 người, Ở vị thành niên, thiếu ngủ gắn với khả năng có hành vi liều lĩnh cao hơn. Nên việc lớn hay tin nhắn quan trọng thì để sáng hôm sau; nếu sáng ra vẫn thấy đúng thì làm.",
+      "benefit": "Phân tích gộp **26 nghiên cứu** trên **579.380** người (24 nghiên cứu đủ điều kiện gộp): thiếu ngủ gắn với khả năng làm việc liều cao gấp **1,43 lần** (95% CI 1,26–1,62), và hướng này lặp lại ở đủ loại hành vi liều — uống rượu, dùng chất gây nghiện, hút thuốc, bạo lực, tham gia giao thông liều lĩnh, quan hệ tình dục không an toàn. Tổng quan **23 nghiên cứu** về thiếu ngủ và hành vi liều kết luận cùng chiều, có dấu hiệu quan hệ **nhân quả**, và cơ chế được cho là một vùng ở phía trước não\" (để tên chuyên môn trong ngoặc nếu cần) hoạt động kém đi — vùng này làm nhiệm vụ hãm lại các lựa chọn có hậu quả xấu.",
+      "benefitHtml": "Phân tích gộp <strong>26 nghiên cứu</strong> trên <strong>579.380</strong> người (24 nghiên cứu đủ điều kiện gộp): thiếu ngủ gắn với khả năng làm việc liều cao gấp <strong>1,43 lần</strong> (95% CI 1,26–1,62), và hướng này lặp lại ở đủ loại hành vi liều — uống rượu, dùng chất gây nghiện, hút thuốc, bạo lực, tham gia giao thông liều lĩnh, quan hệ tình dục không an toàn. Tổng quan <strong>23 nghiên cứu</strong> về thiếu ngủ và hành vi liều kết luận cùng chiều, có dấu hiệu quan hệ <strong>nhân quả</strong>, và cơ chế được cho là một vùng ở phía trước não&quot; (để tên chuyên môn trong ngoặc nếu cần) hoạt động kém đi — vùng này làm nhiệm vụ hãm lại các lựa chọn có hậu quả xấu.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Short & Weber (2018). Sleep duration and risk-taking in adolescents: A systematic review and meta-analysis. Sleep Medicine Reviews 41:185–196. <https://doi.org/10.1016/j.smrv.2018.03.006> (PMID 29934128); Womack, Hook, Reyna & Ramos (2013). Sleep loss and risk-taking behavior: a review of the literature. Behavioral Sleep Medicine 11(5):343–359. <https://doi.org/10.1080/15402002.2012.703628> (PMID 23286526).",
+        "html": "Short &amp; Weber (2018). Sleep duration and risk-taking in adolescents: A systematic review and meta-analysis. Sleep Medicine Reviews 41:185–196. <a href=\"https://doi.org/10.1016/j.smrv.2018.03.006\">https://doi.org/10.1016/j.smrv.2018.03.006</a> (PMID 29934128); Womack, Hook, Reyna &amp; Ramos (2013). Sleep loss and risk-taking behavior: a review of the literature. Behavioral Sleep Medicine 11(5):343–359. <a href=\"https://doi.org/10.1080/15402002.2012.703628\">https://doi.org/10.1080/15402002.2012.703628</a> (PMID 23286526).",
+        "urls": [
+          "https://doi.org/10.1016/j.smrv.2018.03.006",
+          "https://doi.org/10.1080/15402002.2012.703628"
+        ]
+      },
+      "note": "Chỗ yếu phải nói thẳng: phân tích gộp mạnh nhất là trên **vị thành niên**, và phần lớn nghiên cứu là cắt ngang, ít thí nghiệm — nên \"đêm khuya làm bạn liều hơn\" là suy luận hợp lý chứ không phải định luật đã đo trên người lớn. Nhưng lời khuyên thì rẻ: hoãn tới sáng chẳng mất gì, còn tin nhắn đã gửi thì không lấy lại được. Ở Việt Nam, ba tình huống tốn kém nhất là **nhắn cho sếp hoặc người yêu lúc 1 giờ sáng** (Zalo hiện \"đã xem\", xóa bên mình không xóa được bên kia), **chốt tiền đặt cọc hoặc vay qua app** trong lúc buồn ngủ, và **trả lời tin nhắn trong nhóm công ty** khi đang bực. Cách làm cụ thể: viết câu định nhắn ra ghi chú, hẹn 9 giờ sáng mai xử lý — sáng ra đa số sẽ thấy không đáng nhắn; còn nếu vẫn đáng thì lúc đó mình nói gọn và đúng hơn nhiều. Rượu bia làm phần này tệ hơn hẳn: đêm khuya mà có rượu thì đừng quyết gì, kể cả chuyện nhỏ.",
+      "noteHtml": "<p>Chỗ yếu phải nói thẳng: phân tích gộp mạnh nhất là trên <strong>vị thành niên</strong>, và phần lớn nghiên cứu là cắt ngang, ít thí nghiệm — nên &quot;đêm khuya làm bạn liều hơn&quot; là suy luận hợp lý chứ không phải định luật đã đo trên người lớn. Nhưng lời khuyên thì rẻ: hoãn tới sáng chẳng mất gì, còn tin nhắn đã gửi thì không lấy lại được. Ở Việt Nam, ba tình huống tốn kém nhất là <strong>nhắn cho sếp hoặc người yêu lúc 1 giờ sáng</strong> (Zalo hiện &quot;đã xem&quot;, xóa bên mình không xóa được bên kia), <strong>chốt tiền đặt cọc hoặc vay qua app</strong> trong lúc buồn ngủ, và <strong>trả lời tin nhắn trong nhóm công ty</strong> khi đang bực. Cách làm cụ thể: viết câu định nhắn ra ghi chú, hẹn 9 giờ sáng mai xử lý — sáng ra đa số sẽ thấy không đáng nhắn; còn nếu vẫn đáng thì lúc đó mình nói gọn và đúng hơn nhiều. Rượu bia làm phần này tệ hơn hẳn: đêm khuya mà có rượu thì đừng quyết gì, kể cả chuyện nhỏ.</p>\n"
+    },
+    {
+      "id": "entry-chieu-buon-ngu-thi-chop-10-phut-dung-ngu-nua-tieng",
+      "legacyId": "3-11",
+      "chapterNum": 3,
+      "chapterSlug": "03-dung-lang-phi-suc-luc",
+      "n": 11,
+      "title": "Chiều buồn ngủ thì chợp 10 phút, đừng ngủ nửa tiếng",
+      "tags": {
+        "money": "0",
+        "time": "ít",
+        "will": "ít",
+        "benefit": "vừa",
+        "lens": "thời-gian"
+      },
+      "grade": "A",
+      "cost": "Không tốn tiền. Mất khoảng 15 phút, trong đó 10 phút ngủ và 5 phút để vào giấc — rẻ hơn nhiều so với một buổi chiều làm việc nửa vời.",
+      "costHtml": "Không tốn tiền. Mất khoảng 15 phút, trong đó 10 phút ngủ và 5 phút để vào giấc — rẻ hơn nhiều so với một buổi chiều làm việc nửa vời.",
+      "plain": "Sau một đêm ngủ ít, trong các mức đã thử, chợp 10 phút hiệu quả nhất: tỉnh dậy là thấy khác ngay, lợi ích kéo dài tới 155 phút. Ngủ 30 phút thì lúc tỉnh bị choáng, phải chờ mới làm được việc.",
+      "plainHtml": "Sau một đêm ngủ ít, trong các mức đã thử, chợp 10 phút hiệu quả nhất: tỉnh dậy là thấy khác ngay, lợi ích kéo dài tới 155 phút. Ngủ 30 phút thì lúc tỉnh bị choáng, phải chờ mới làm được việc.",
+      "benefit": "Thí nghiệm trên **24** người trẻ, đêm trước chỉ ngủ khoảng 5 tiếng, rồi chiều hôm sau chợp ở 5 mức: không ngủ, ngủ **5**, **10**, **20** hoặc **30 phút**, sau đó làm bài kiểm tra trong 3 giờ. Ngủ **5 phút** gần như không có tác dụng gì. Ngủ **10 phút** cải thiện **ngay** mọi chỉ số (thời gian vào giấc, cảm giác buồn ngủ, mệt, tỉnh táo, kết quả bài tập), một phần lợi ích kéo dài tới **155 phút**. Ngủ **20 phút** thì lợi ích chỉ xuất hiện sau khoảng 35 phút và kéo dài tới 125 phút. Ngủ **30 phút** gây ra một quãng **giảm tỉnh táo ngay sau khi dậy** — đúng kiểu choáng khi tỉnh dậy — rồi sau đó mới có lợi. Kết luận của nhóm tác giả: 10 phút là mức hiệu quả nhất trong các mức đã thử.",
+      "benefitHtml": "Thí nghiệm trên <strong>24</strong> người trẻ, đêm trước chỉ ngủ khoảng 5 tiếng, rồi chiều hôm sau chợp ở 5 mức: không ngủ, ngủ <strong>5</strong>, <strong>10</strong>, <strong>20</strong> hoặc <strong>30 phút</strong>, sau đó làm bài kiểm tra trong 3 giờ. Ngủ <strong>5 phút</strong> gần như không có tác dụng gì. Ngủ <strong>10 phút</strong> cải thiện <strong>ngay</strong> mọi chỉ số (thời gian vào giấc, cảm giác buồn ngủ, mệt, tỉnh táo, kết quả bài tập), một phần lợi ích kéo dài tới <strong>155 phút</strong>. Ngủ <strong>20 phút</strong> thì lợi ích chỉ xuất hiện sau khoảng 35 phút và kéo dài tới 125 phút. Ngủ <strong>30 phút</strong> gây ra một quãng <strong>giảm tỉnh táo ngay sau khi dậy</strong> — đúng kiểu choáng khi tỉnh dậy — rồi sau đó mới có lợi. Kết luận của nhóm tác giả: 10 phút là mức hiệu quả nhất trong các mức đã thử.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Brooks & Lack (2006). A brief afternoon nap following nocturnal sleep restriction: which nap duration is most recuperative? Sleep 29(6):831–840. <https://doi.org/10.1093/sleep/29.6.831> (PMID 16796222).",
+        "html": "Brooks &amp; Lack (2006). A brief afternoon nap following nocturnal sleep restriction: which nap duration is most recuperative? Sleep 29(6):831–840. <a href=\"https://doi.org/10.1093/sleep/29.6.831\">https://doi.org/10.1093/sleep/29.6.831</a> (PMID 16796222).",
+        "urls": [
+          "https://doi.org/10.1093/sleep/29.6.831"
+        ]
+      },
+      "note": "Đây là bản **ngắn** của chuyện ngủ trưa; còn mặt kia — ngủ trưa **quá 60 phút** thì có liên quan tới tăng nguy cơ tim mạch và tử vong — đã có ở [chương 2 mục 37](02-dung-chet-dan.md#entry-ngu-trua-duoi-30-phut-ngu-trua-dai-co-hai), đừng trộn hai mục làm một. Con số \"10 phút\" là **thời gian thực sự ngủ**, không phải thời gian nằm: người bình thường mất khoảng 5 phút mới vào giấc, nên hãy đặt báo thức 15 phút. Bẫy ở Việt Nam: văn hóa ngủ trưa 1 đến 2 tiếng ở cơ quan và ở quê khó bỏ, nên phải nói trước với đồng nghiệp là mình ngủ ngắn; ngủ trên bàn hoặc ghế thì nên dùng gối cổ để khỏi đau; và đừng ngủ sau 15 giờ vì sẽ đẩy lùi giờ ngủ buổi tối ([mục 2](03-dung-lang-phi-suc-luc.md#entry-giu-gio-thuc-co-dinh-cuoi-tuan-cung-vay)). Người đang mất ngủ ban đêm thì chợp ngắn cũng có thể làm đêm khó ngủ hơn — khi đó bỏ giấc trưa, đừng cố.",
+      "noteHtml": "<p>Đây là bản <strong>ngắn</strong> của chuyện ngủ trưa; còn mặt kia — ngủ trưa <strong>quá 60 phút</strong> thì có liên quan tới tăng nguy cơ tim mạch và tử vong — đã có ở <a href=\"/chuong/02-dung-chet-dan#entry-ngu-trua-duoi-30-phut-ngu-trua-dai-co-hai\">chương 2 mục 37</a>, đừng trộn hai mục làm một. Con số &quot;10 phút&quot; là <strong>thời gian thực sự ngủ</strong>, không phải thời gian nằm: người bình thường mất khoảng 5 phút mới vào giấc, nên hãy đặt báo thức 15 phút. Bẫy ở Việt Nam: văn hóa ngủ trưa 1 đến 2 tiếng ở cơ quan và ở quê khó bỏ, nên phải nói trước với đồng nghiệp là mình ngủ ngắn; ngủ trên bàn hoặc ghế thì nên dùng gối cổ để khỏi đau; và đừng ngủ sau 15 giờ vì sẽ đẩy lùi giờ ngủ buổi tối (<a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-giu-gio-thuc-co-dinh-cuoi-tuan-cung-vay\">mục 2</a>). Người đang mất ngủ ban đêm thì chợp ngắn cũng có thể làm đêm khó ngủ hơn — khi đó bỏ giấc trưa, đừng cố.</p>\n"
+    },
+    {
+      "id": "entry-lam-viec-o-phong-mo-thi-dung-nut-tai-hoac-tim-phong",
+      "legacyId": "3-12",
+      "chapterNum": 3,
+      "chapterSlug": "03-dung-lang-phi-suc-luc",
+      "n": 12,
+      "title": "Làm việc ở phòng mở thì dùng nút tai, hoặc tìm phòng yên tĩnh cho việc cần ghi nhớ",
+      "tags": {
+        "money": "ít",
+        "time": "ít",
+        "will": "ít",
+        "benefit": "vừa",
+        "lens": "thời-gian"
+      },
+      "grade": "B",
+      "cost": "Một đôi nút tai xốp hoặc một chiếc tai nghe chụp tai — Một đôi nút tai xốp là đủ, giá rẻ; hoặc một chiếc tai nghe chụp tai, mua một lần dùng nhiều tháng. Không tốn thêm thời gian.",
+      "costHtml": "Một đôi nút tai xốp hoặc một chiếc tai nghe chụp tai — Một đôi nút tai xốp là đủ, giá rẻ; hoặc một chiếc tai nghe chụp tai, mua một lần dùng nhiều tháng. Không tốn thêm thời gian.",
+      "plain": "Ở phòng mở, người làm ở phòng mở làm bài cần tập trung kém hơn 14% so với người có phòng riêng. Tiếng nói chuyện phá việc ghi nhớ mạnh nhất, nên việc cần nhớ thì tìm phòng yên hoặc đeo nút tai.",
+      "plainHtml": "Ở phòng mở, người làm ở phòng mở làm bài cần tập trung kém hơn 14% so với người có phòng riêng. Tiếng nói chuyện phá việc ghi nhớ mạnh nhất, nên việc cần nhớ thì tìm phòng yên hoặc đeo nút tai.",
+      "benefit": "Nghiên cứu thực địa ở 5 văn phòng, **113** nhân viên, đo bằng bài tập trí óc chứ không phải lời tự khai: người ở phòng mở làm **kém hơn 14%** so với người có phòng riêng, và phòng riêng có mức ồn **thấp hơn 15** đơn vị (LAeq). Sau khi công ty chuyển sang kiểu \"chỗ nào làm việc đó\", người ngồi ở khu không hạn chế tiếng ồn làm kém hơn **mọi** khu còn lại, còn khi chuyển sang khu yên thì kết quả tốt lên. Về loại tiếng: tổng quan **14 thí nghiệm** với **34** phép đo cho thấy hiệu năng bắt đầu giảm khi độ nghe rõ của tiếng nói đạt 0,21 trên thang từ 0 đến 1 và giảm mạnh nhất ở mức 0,44; trong đó **bài ghi nhớ ngắn hạn bằng lời** bị ảnh hưởng mạnh nhất và đều nhất — đúng loại việc \"đọc xong phải nhớ để làm tiếp\". Một phân tích gộp **242 nghiên cứu, 797 cỡ hiệu ứng** xác nhận ồn làm giảm hiệu năng, mức giảm tùy loại việc và tùy loại tiếng.",
+      "benefitHtml": "Nghiên cứu thực địa ở 5 văn phòng, <strong>113</strong> nhân viên, đo bằng bài tập trí óc chứ không phải lời tự khai: người ở phòng mở làm <strong>kém hơn 14%</strong> so với người có phòng riêng, và phòng riêng có mức ồn <strong>thấp hơn 15</strong> đơn vị (LAeq). Sau khi công ty chuyển sang kiểu &quot;chỗ nào làm việc đó&quot;, người ngồi ở khu không hạn chế tiếng ồn làm kém hơn <strong>mọi</strong> khu còn lại, còn khi chuyển sang khu yên thì kết quả tốt lên. Về loại tiếng: tổng quan <strong>14 thí nghiệm</strong> với <strong>34</strong> phép đo cho thấy hiệu năng bắt đầu giảm khi độ nghe rõ của tiếng nói đạt 0,21 trên thang từ 0 đến 1 và giảm mạnh nhất ở mức 0,44; trong đó <strong>bài ghi nhớ ngắn hạn bằng lời</strong> bị ảnh hưởng mạnh nhất và đều nhất — đúng loại việc &quot;đọc xong phải nhớ để làm tiếp&quot;. Một phân tích gộp <strong>242 nghiên cứu, 797 cỡ hiệu ứng</strong> xác nhận ồn làm giảm hiệu năng, mức giảm tùy loại việc và tùy loại tiếng.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Jahncke & Hallman (2020). Objective measures of cognitive performance in activity based workplaces and traditional office types. Journal of Environmental Psychology 72:101503. <https://doi.org/10.1016/j.jenvp.2020.101503> (PMID 33052159); Haapakangas, Hongisto & Liebl (2020). The relation between the intelligibility of irrelevant speech and cognitive performance — a revised model based on laboratory studies. Indoor Air 30(6):1130–1146. <https://doi.org/10.1111/ina.12726> (PMID 32735743); Szalma & Hancock (2011). Noise effects on human performance: a meta-analytic synthesis. Psychological Bulletin 137(4):682–707. <https://doi.org/10.1037/a0023987> (PMID 21707130).",
+        "html": "Jahncke &amp; Hallman (2020). Objective measures of cognitive performance in activity based workplaces and traditional office types. Journal of Environmental Psychology 72:101503. <a href=\"https://doi.org/10.1016/j.jenvp.2020.101503\">https://doi.org/10.1016/j.jenvp.2020.101503</a> (PMID 33052159); Haapakangas, Hongisto &amp; Liebl (2020). The relation between the intelligibility of irrelevant speech and cognitive performance — a revised model based on laboratory studies. Indoor Air 30(6):1130–1146. <a href=\"https://doi.org/10.1111/ina.12726\">https://doi.org/10.1111/ina.12726</a> (PMID 32735743); Szalma &amp; Hancock (2011). Noise effects on human performance: a meta-analytic synthesis. Psychological Bulletin 137(4):682–707. <a href=\"https://doi.org/10.1037/a0023987\">https://doi.org/10.1037/a0023987</a> (PMID 21707130).",
+        "urls": [
+          "https://doi.org/10.1016/j.jenvp.2020.101503",
+          "https://doi.org/10.1111/ina.12726",
+          "https://doi.org/10.1037/a0023987"
+        ]
+      },
+      "note": "Nút tai chỉ hiệu quả khi đeo đúng: vo tròn, kéo vành tai lên rồi ấn sâu, giữ vài giây cho nở ra — đeo hờ thì gần như không giảm gì mà vẫn thấy khó chịu. Tai nghe chống ồn chủ động giỏi với tiếng ồn **đều** (điều hòa, quạt, tiếng xe) nhưng **kém** với tiếng nói chuyện, vì bộ lọc được thiết kế cho tiếng ù chứ không cho giọng người; muốn chặn giọng nói thì nút tai xốp hoặc tai nghe chụp tai kín vẫn hơn. Ở Việt Nam, ba chỗ hay gặp: văn phòng mở của công ty, quán cà phê \"để tập trung\" (chỉ đúng khi quán vắng; quán đông còn tệ hơn văn phòng), và coworking. Nếu công ty có nhiều khu thì chọn khu yên cho việc cần nhớ và để việc trả lời tin nhắn, họp ngắn ở khu ồn — đúng cách các văn phòng kiểu mới đang làm. Đừng đeo nút tai ở chỗ mà việc của bạn là nghe: trực điện thoại, trông trẻ, trực ca.",
+      "noteHtml": "<p>Nút tai chỉ hiệu quả khi đeo đúng: vo tròn, kéo vành tai lên rồi ấn sâu, giữ vài giây cho nở ra — đeo hờ thì gần như không giảm gì mà vẫn thấy khó chịu. Tai nghe chống ồn chủ động giỏi với tiếng ồn <strong>đều</strong> (điều hòa, quạt, tiếng xe) nhưng <strong>kém</strong> với tiếng nói chuyện, vì bộ lọc được thiết kế cho tiếng ù chứ không cho giọng người; muốn chặn giọng nói thì nút tai xốp hoặc tai nghe chụp tai kín vẫn hơn. Ở Việt Nam, ba chỗ hay gặp: văn phòng mở của công ty, quán cà phê &quot;để tập trung&quot; (chỉ đúng khi quán vắng; quán đông còn tệ hơn văn phòng), và coworking. Nếu công ty có nhiều khu thì chọn khu yên cho việc cần nhớ và để việc trả lời tin nhắn, họp ngắn ở khu ồn — đúng cách các văn phòng kiểu mới đang làm. Đừng đeo nút tai ở chỗ mà việc của bạn là nghe: trực điện thoại, trông trẻ, trực ca.</p>\n"
+    },
+    {
+      "id": "entry-dung-cu-tang-gio-lam-mai",
+      "legacyId": "3-13",
+      "chapterNum": 3,
+      "chapterSlug": "03-dung-lang-phi-suc-luc",
+      "n": 13,
+      "title": "Đừng cứ tăng giờ làm mãi",
+      "tags": {
+        "money": "ít",
+        "time": "ít",
+        "will": "có",
+        "benefit": "lớn",
+        "lens": "mắc-bệnh"
+      },
+      "grade": "B",
+      "cost": "Không tốn tiền để làm, nhưng có thể **mất tiền thật**: bớt giờ làm thêm là bớt thu nhập, và với nhiều người đó là khoản không bỏ được. Cái giá thật của mục này là phải chọn giữa tiền hôm nay và sức khỏe về sau.",
+      "costHtml": "Không tốn tiền để làm, nhưng có thể <strong>mất tiền thật</strong>: bớt giờ làm thêm là bớt thu nhập, và với nhiều người đó là khoản không bỏ được. Cái giá thật của mục này là phải chọn giữa tiền hôm nay và sức khỏe về sau.",
+      "plain": "Làm từ 55 giờ mỗi tuần trở lên thì nguy cơ bệnh mạch vành tăng 13% và đột quỵ tăng 33%. Đó là mức tăng tương đối, không phải 13% người làm nhiều giờ sẽ bị đau tim. Bớt giờ làm thêm là bớt thu nhập thật, nên phải đặt trần trước chứ đừng chờ cơ thể báo.",
+      "plainHtml": "Làm từ 55 giờ mỗi tuần trở lên thì nguy cơ bệnh mạch vành tăng 13% và đột quỵ tăng 33%. Đó là mức tăng tương đối, không phải 13% người làm nhiều giờ sẽ bị đau tim. Bớt giờ làm thêm là bớt thu nhập thật, nên phải đặt trần trước chứ đừng chờ cơ thể báo.",
+      "benefit": "Phân tích gộp **25 nghiên cứu** từ **24** nhóm nghiên cứu ở châu Âu, Mỹ và Úc: so với tuần 35 đến 40 giờ, làm **từ 55 giờ mỗi tuần** trở lên làm nguy cơ bệnh mạch vành **tăng 13%** (RR 1,13; 95% CI 1,02–1,26) và nguy cơ đột quỵ **tăng 33%** (RR 1,33; 1,11–1,61) — tính trên 603.838 người cho bệnh mạch vành và 528.908 người cho đột quỵ. Ước tính của WHO và ILO cho năm 2016: **488 triệu** người, tức **8,9%** dân số thế giới, đang làm từ 55 giờ mỗi tuần trở lên; phần phơi nhiễm này quy cho **745.194 ca tử vong** và **23,3 triệu** năm sống mất đi do bệnh tật mỗi năm. Về năng suất, phân tích trên công nhân nhà máy đạn dược cho thấy quan hệ **không tuyến tính**: dưới một ngưỡng giờ thì sản lượng tăng tỷ lệ thuận với giờ, vượt ngưỡng đó thì tăng **chậm dần** — tức giờ thêm vào ngày càng ít giá trị.",
+      "benefitHtml": "Phân tích gộp <strong>25 nghiên cứu</strong> từ <strong>24</strong> nhóm nghiên cứu ở châu Âu, Mỹ và Úc: so với tuần 35 đến 40 giờ, làm <strong>từ 55 giờ mỗi tuần</strong> trở lên làm nguy cơ bệnh mạch vành <strong>tăng 13%</strong> (RR 1,13; 95% CI 1,02–1,26) và nguy cơ đột quỵ <strong>tăng 33%</strong> (RR 1,33; 1,11–1,61) — tính trên 603.838 người cho bệnh mạch vành và 528.908 người cho đột quỵ. Ước tính của WHO và ILO cho năm 2016: <strong>488 triệu</strong> người, tức <strong>8,9%</strong> dân số thế giới, đang làm từ 55 giờ mỗi tuần trở lên; phần phơi nhiễm này quy cho <strong>745.194 ca tử vong</strong> và <strong>23,3 triệu</strong> năm sống mất đi do bệnh tật mỗi năm. Về năng suất, phân tích trên công nhân nhà máy đạn dược cho thấy quan hệ <strong>không tuyến tính</strong>: dưới một ngưỡng giờ thì sản lượng tăng tỷ lệ thuận với giờ, vượt ngưỡng đó thì tăng <strong>chậm dần</strong> — tức giờ thêm vào ngày càng ít giá trị.",
+      "vnLaw": "Khung pháp lý Việt Nam hiện hành: giờ làm việc bình thường **không quá 8 giờ một ngày và 48 giờ một tuần** (Điều 105 Bộ luật Lao động 2019); làm thêm **không quá 40 giờ một tháng**, **không quá 200 giờ một năm**, và một số ngành nghề được tới **300 giờ một năm** (Điều 107).",
+      "vnLawHtml": "Khung pháp lý Việt Nam hiện hành: giờ làm việc bình thường <strong>không quá 8 giờ một ngày và 48 giờ một tuần</strong> (Điều 105 Bộ luật Lao động 2019); làm thêm <strong>không quá 40 giờ một tháng</strong>, <strong>không quá 200 giờ một năm</strong>, và một số ngành nghề được tới <strong>300 giờ một năm</strong> (Điều 107).",
+      "sources": {
+        "raw": "Kivimäki et al. (2015). Long working hours and risk of coronary heart disease and stroke: a systematic review and meta-analysis of published and unpublished data for 603,838 individuals. The Lancet 386(10005):1739–1746. <https://doi.org/10.1016/S0140-6736(15)60295-1> (PMID 26298822); Pega et al. (2021). Global, regional, and national burdens of ischemic heart disease and stroke attributable to exposure to long working hours for 194 countries, 2000–2016. Environment International 154:106595. <https://doi.org/10.1016/j.envint.2021.106595> (PMID 34011457); Pencavel (2015). The Productivity of Working Hours. The Economic Journal 125(589):2052–2076. <https://doi.org/10.1111/ecoj.12166>; Bộ luật Lao động số 45/2019/QH14, Điều 105 và Điều 107 <https://vanban.chinhphu.vn/?pageid=27160&docid=198540>.",
+        "html": "Kivimäki et al. (2015). Long working hours and risk of coronary heart disease and stroke: a systematic review and meta-analysis of published and unpublished data for 603,838 individuals. The Lancet 386(10005):1739–1746. <a href=\"https://doi.org/10.1016/S0140-6736(15)60295-1\">https://doi.org/10.1016/S0140-6736(15)60295-1</a> (PMID 26298822); Pega et al. (2021). Global, regional, and national burdens of ischemic heart disease and stroke attributable to exposure to long working hours for 194 countries, 2000–2016. Environment International 154:106595. <a href=\"https://doi.org/10.1016/j.envint.2021.106595\">https://doi.org/10.1016/j.envint.2021.106595</a> (PMID 34011457); Pencavel (2015). The Productivity of Working Hours. The Economic Journal 125(589):2052–2076. <a href=\"https://doi.org/10.1111/ecoj.12166\">https://doi.org/10.1111/ecoj.12166</a>; Bộ luật Lao động số 45/2019/QH14, Điều 105 và Điều 107 <a href=\"https://vanban.chinhphu.vn/?pageid=27160&docid=198540\">https://vanban.chinhphu.vn/?pageid=27160&amp;docid=198540</a>.",
+        "urls": [
+          "https://doi.org/10.1016/S0140-6736(15)60295-1",
+          "https://doi.org/10.1016/j.envint.2021.106595",
+          "https://doi.org/10.1111/ecoj.12166",
+          "https://vanban.chinhphu.vn/?pageid=27160&docid=198540"
+        ]
+      },
+      "note": "Điểm phải nói cho đúng: nguy cơ **tăng 13%** và **33%** là mức tăng **tương đối**, không phải \"13% người làm 55 giờ sẽ bị đau tim\". Nếu nguy cơ ban đầu là khoảng 5% mắc bệnh trong 10 năm thì tăng 13% đưa lên khoảng 5,6% — nhỏ với một người, nhưng lớn khi tính trên cả nền kinh tế và với cả nền kinh tế. Cũng đừng đọc thành \"làm 41 giờ là an toàn\": các nghiên cứu so mốc **55 giờ** trở lên, vùng giữa chưa được đo rõ. Ở Việt Nam, chỗ dễ trượt nhất là **làm thêm không lương** dưới danh nghĩa \"cố gắng\": công ty không trả nhưng giờ vẫn mất, và luật đặt trần 40 giờ làm thêm một tháng là để bảo vệ chỗ đó. Nếu đang phải làm quá trần này thì việc cần làm không phải là \"chịu khó hơn\" mà là đếm lại giờ và nói chuyện với người giao việc. Và nhớ: giờ làm thêm chỉ có ích khi việc đó thật sự cần — làm thêm để bù cho một quy trình hỏng thì càng làm càng hỏng.",
+      "noteHtml": "<p>Điểm phải nói cho đúng: nguy cơ <strong>tăng 13%</strong> và <strong>33%</strong> là mức tăng <strong>tương đối</strong>, không phải &quot;13% người làm 55 giờ sẽ bị đau tim&quot;. Nếu nguy cơ ban đầu là khoảng 5% mắc bệnh trong 10 năm thì tăng 13% đưa lên khoảng 5,6% — nhỏ với một người, nhưng lớn khi tính trên cả nền kinh tế và với cả nền kinh tế. Cũng đừng đọc thành &quot;làm 41 giờ là an toàn&quot;: các nghiên cứu so mốc <strong>55 giờ</strong> trở lên, vùng giữa chưa được đo rõ. Ở Việt Nam, chỗ dễ trượt nhất là <strong>làm thêm không lương</strong> dưới danh nghĩa &quot;cố gắng&quot;: công ty không trả nhưng giờ vẫn mất, và luật đặt trần 40 giờ làm thêm một tháng là để bảo vệ chỗ đó. Nếu đang phải làm quá trần này thì việc cần làm không phải là &quot;chịu khó hơn&quot; mà là đếm lại giờ và nói chuyện với người giao việc. Và nhớ: giờ làm thêm chỉ có ích khi việc đó thật sự cần — làm thêm để bù cho một quy trình hỏng thì càng làm càng hỏng.</p>\n"
+    },
+    {
+      "id": "entry-thay-minh-cu-nghi-vong-vo-ve-mot-chuyen-kho-chiu-thi",
+      "legacyId": "3-14",
+      "chapterNum": 3,
+      "chapterSlug": "03-dung-lang-phi-suc-luc",
+      "n": 14,
+      "title": "Thấy mình cứ nghĩ vòng vo về một chuyện khó chịu thì đổi sang việc cần tay chân",
+      "tags": {
+        "money": "0",
+        "time": "ít",
+        "will": "ít",
+        "benefit": "vừa",
+        "lens": "triệu-chứng"
+      },
+      "grade": "B",
+      "cost": "Không tốn tiền. Cái mất là cảm giác \"phải nghĩ cho ra\" — nhiều người tin rằng cứ nghĩ tiếp thì sẽ tìm được lối, nên bỏ dở rất khó chịu.",
+      "costHtml": "Không tốn tiền. Cái mất là cảm giác &quot;phải nghĩ cho ra&quot; — nhiều người tin rằng cứ nghĩ tiếp thì sẽ tìm được lối, nên bỏ dở rất khó chịu.",
+      "plain": "Khi cứ nghĩ vòng vo về một chuyện khó chịu, nghĩ tiếp không làm nó nhẹ đi — chuyển sang việc cần tay chân hoặc việc phải tập trung thì tâm trạng dịu xuống nhanh hơn. Nhưng đó chỉ là cắt cơn, không phải chữa gốc.",
+      "plainHtml": "Khi cứ nghĩ vòng vo về một chuyện khó chịu, nghĩ tiếp không làm nó nhẹ đi — chuyển sang việc cần tay chân hoặc việc phải tập trung thì tâm trạng dịu xuống nhanh hơn. Nhưng đó chỉ là cắt cơn, không phải chữa gốc.",
+      "benefit": "Tổng quan các nghiên cứu về \"nghĩ vòng vo\" (rumination) cho thấy kiểu nghĩ này **làm nặng thêm trầm cảm, tăng suy nghĩ tiêu cực, làm hỏng khả năng giải quyết vấn đề, cản trở việc làm những gì cần làm, và bào mòn quan hệ với người xung quanh**; nó dự báo khởi phát trầm cảm tốt hơn là dự báo thời gian kéo dài cơn, và cũng gắn với lo âu, ăn vô độ, uống rượu quá mức và tự làm đau bản thân. Về cách cắt cơn, **hàng chục thí nghiệm** cho thấy các hoạt động phân tâm tích cực — việc khiến mình bận tay hoặc phải chú ý — **giúp tâm trạng đang trầm nhẹ đi rõ hơn** so với việc ngồi nghĩ tiếp về chuyện đó. Tổng quan cũng nói rõ điểm yếu: trong các nghiên cứu chỉ quan sát, người hay dùng cách phân tâm **không** thấy có ít triệu chứng trầm cảm hơn về lâu dài.",
+      "benefitHtml": "Tổng quan các nghiên cứu về &quot;nghĩ vòng vo&quot; (rumination) cho thấy kiểu nghĩ này <strong>làm nặng thêm trầm cảm, tăng suy nghĩ tiêu cực, làm hỏng khả năng giải quyết vấn đề, cản trở việc làm những gì cần làm, và bào mòn quan hệ với người xung quanh</strong>; nó dự báo khởi phát trầm cảm tốt hơn là dự báo thời gian kéo dài cơn, và cũng gắn với lo âu, ăn vô độ, uống rượu quá mức và tự làm đau bản thân. Về cách cắt cơn, <strong>hàng chục thí nghiệm</strong> cho thấy các hoạt động phân tâm tích cực — việc khiến mình bận tay hoặc phải chú ý — <strong>giúp tâm trạng đang trầm nhẹ đi rõ hơn</strong> so với việc ngồi nghĩ tiếp về chuyện đó. Tổng quan cũng nói rõ điểm yếu: trong các nghiên cứu chỉ quan sát, người hay dùng cách phân tâm <strong>không</strong> thấy có ít triệu chứng trầm cảm hơn về lâu dài.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Nolen-Hoeksema, Wisco & Lyubomirsky (2008). Rethinking Rumination. Perspectives on Psychological Science 3(5):400–424. <https://doi.org/10.1111/j.1745-6924.2008.00088.x> (PMID 26158958); Nolen-Hoeksema & Morrow (1993). Effects of rumination and distraction on naturally occurring depressed mood. Cognition and Emotion 7(6):561–570. <https://doi.org/10.1080/02699939308409206>.",
+        "html": "Nolen-Hoeksema, Wisco &amp; Lyubomirsky (2008). Rethinking Rumination. Perspectives on Psychological Science 3(5):400–424. <a href=\"https://doi.org/10.1111/j.1745-6924.2008.00088.x\">https://doi.org/10.1111/j.1745-6924.2008.00088.x</a> (PMID 26158958); Nolen-Hoeksema &amp; Morrow (1993). Effects of rumination and distraction on naturally occurring depressed mood. Cognition and Emotion 7(6):561–570. <a href=\"https://doi.org/10.1080/02699939308409206\">https://doi.org/10.1080/02699939308409206</a>.",
+        "urls": [
+          "https://doi.org/10.1111/j.1745-6924.2008.00088.x",
+          "https://doi.org/10.1080/02699939308409206"
+        ]
+      },
+      "note": "\"Đổi sang việc tay chân\" hiệu quả vì nó chiếm đúng chỗ mà dòng suy nghĩ đang chiếm — rửa bát, lau nhà, sửa cái quạt, đi bộ đếm cây, chơi với con. Ngược lại, nằm xem video ngắn hay lướt điện thoại **không** phải là phân tâm tích cực: tay rảnh, đầu vẫn quay lại chuyện cũ sau vài phút. Điều quan trọng phải nói cho đúng: đây là cách **cắt cơn**, không phải cách chữa — nếu chuyện đó lặp lại nhiều tuần, kèm mất ngủ hoặc mất hứng thú, thì cần gặp người làm chuyên môn ([mục 18](03-dung-lang-phi-suc-luc.md#entry-tam-trang-xuong-thap-thi-lam-5-viec-re-nhat-truoc-van)). Và đừng biến nó thành né tránh: việc gì cần giải quyết thật — nợ, giấy tờ, một cuộc nói chuyện — thì phải giải quyết, chỉ là làm lúc đầu óc đã dịu.",
+      "noteHtml": "<p>&quot;Đổi sang việc tay chân&quot; hiệu quả vì nó chiếm đúng chỗ mà dòng suy nghĩ đang chiếm — rửa bát, lau nhà, sửa cái quạt, đi bộ đếm cây, chơi với con. Ngược lại, nằm xem video ngắn hay lướt điện thoại <strong>không</strong> phải là phân tâm tích cực: tay rảnh, đầu vẫn quay lại chuyện cũ sau vài phút. Điều quan trọng phải nói cho đúng: đây là cách <strong>cắt cơn</strong>, không phải cách chữa — nếu chuyện đó lặp lại nhiều tuần, kèm mất ngủ hoặc mất hứng thú, thì cần gặp người làm chuyên môn (<a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-tam-trang-xuong-thap-thi-lam-5-viec-re-nhat-truoc-van\">mục 18</a>). Và đừng biến nó thành né tránh: việc gì cần giải quyết thật — nợ, giấy tờ, một cuộc nói chuyện — thì phải giải quyết, chỉ là làm lúc đầu óc đã dịu.</p>\n"
+    },
+    {
+      "id": "entry-coi-nhung-y-nhu-moi-chuyen-chac-chan-se-te-hon-la",
+      "legacyId": "3-15",
+      "chapterNum": 3,
+      "chapterSlug": "03-dung-lang-phi-suc-luc",
+      "n": 15,
+      "title": "Coi những ý như \"mọi chuyện chắc chắn sẽ tệ hơn\" là triệu chứng, không phải sự thật",
+      "tags": {
+        "money": "0",
+        "time": "ít",
+        "will": "ít",
+        "benefit": "vừa",
+        "lens": "triệu-chứng"
+      },
+      "grade": "B",
+      "cost": "Không tốn tiền, mỗi ngày vài phút ghi lại. Cái mất là cảm giác chắc chắn — nhiều người thấy nhẹ nhõm hơn khi tin rằng mình đã \"lường trước\" mọi thứ.",
+      "costHtml": "Không tốn tiền, mỗi ngày vài phút ghi lại. Cái mất là cảm giác chắc chắn — nhiều người thấy nhẹ nhõm hơn khi tin rằng mình đã &quot;lường trước&quot; mọi thứ.",
+      "plain": "Ghi lại dự đoán của 29 người bị rối loạn lo âu: 91,4% nỗi lo không thành sự thật. Và người có tỉ lệ đoán sai càng cao thì bớt triệu chứng càng nhiều. Nên khi trong đầu báo \"chắc chắn sẽ tệ\", đó là một dự đoán — không phải bản tin.",
+      "plainHtml": "Ghi lại dự đoán của 29 người bị rối loạn lo âu: 91,4% nỗi lo không thành sự thật. Và người có tỉ lệ đoán sai càng cao thì bớt triệu chứng càng nhiều. Nên khi trong đầu báo &quot;chắc chắn sẽ tệ&quot;, đó là một dự đoán — không phải bản tin.",
+      "benefit": "Nghiên cứu trên **29** người được chẩn đoán rối loạn lo âu lan tỏa: họ ghi lại nỗi lo mỗi khi được nhắc trong **10 ngày**, xem lại mỗi tối, rồi theo dõi kết quả thật trong **30 ngày**; người chấm độc lập phân loại từng nỗi lo. Kết quả: **91,4%** dự đoán lo lắng **không** thành sự thật, và với nhiều người thì tỉ lệ đoán sai là **100%**. Xác suất họ *tin* là sẽ xảy ra cao hơn hẳn xác suất thật xảy ra. Quan trọng hơn: tỉ lệ đoán sai càng cao thì triệu chứng lo âu **càng giảm nhiều** sau điều trị — nghĩa là việc **nhìn thấy bằng chứng mình đã đoán sai** không phải chuyện phụ, nó là một phần của quá trình khỏi bệnh.",
+      "benefitHtml": "Nghiên cứu trên <strong>29</strong> người được chẩn đoán rối loạn lo âu lan tỏa: họ ghi lại nỗi lo mỗi khi được nhắc trong <strong>10 ngày</strong>, xem lại mỗi tối, rồi theo dõi kết quả thật trong <strong>30 ngày</strong>; người chấm độc lập phân loại từng nỗi lo. Kết quả: <strong>91,4%</strong> dự đoán lo lắng <strong>không</strong> thành sự thật, và với nhiều người thì tỉ lệ đoán sai là <strong>100%</strong>. Xác suất họ <em>tin</em> là sẽ xảy ra cao hơn hẳn xác suất thật xảy ra. Quan trọng hơn: tỉ lệ đoán sai càng cao thì triệu chứng lo âu <strong>càng giảm nhiều</strong> sau điều trị — nghĩa là việc <strong>nhìn thấy bằng chứng mình đã đoán sai</strong> không phải chuyện phụ, nó là một phần của quá trình khỏi bệnh.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "LaFreniere & Newman (2020). Exposing Worry's Deceit: Percentage of Untrue Worries in Generalized Anxiety Disorder Treatment. Behavior Therapy 51(3):413–423. <https://doi.org/10.1016/j.beth.2019.07.003> (PMID 32402257; PMC7233480).",
+        "html": "LaFreniere &amp; Newman (2020). Exposing Worry&#39;s Deceit: Percentage of Untrue Worries in Generalized Anxiety Disorder Treatment. Behavior Therapy 51(3):413–423. <a href=\"https://doi.org/10.1016/j.beth.2019.07.003\">https://doi.org/10.1016/j.beth.2019.07.003</a> (PMID 32402257; PMC7233480).",
+        "urls": [
+          "https://doi.org/10.1016/j.beth.2019.07.003"
+        ]
+      },
+      "note": "Điều phải nói rõ: mẫu chỉ **29 người**, ai cũng đã có chẩn đoán lo âu, và đây là nghiên cứu không có nhóm so sánh chứ không phải thử nghiệm có nhóm so sánh — nên đừng biến nó thành \"91,4% nỗi lo của bạn sẽ không xảy ra\", con số đó là của nhóm người này trong 30 ngày. Nhưng hướng thì dùng được ngay: **ghi dự đoán ra, kèm mức tin của mình, rồi đối chiếu với kết quả thật**. Sau một thời gian, có thể bạn sẽ ngạc nhiên vì thấy mình đoán sai nhiều hơn mình tưởng — và đó là bằng chứng của chính mình, mạnh hơn mọi lời trấn an. Đừng cãi nhau với chính mình lúc 2 giờ sáng: ghi lại rồi để sáng mai xử lý ([mục 10](03-dung-lang-phi-suc-luc.md#entry-dem-khuya-khong-quyet-dinh-viec-lon-khong-gui-tin-nhan-quan)). Cũng đừng dùng mục này để phủ nhận rủi ro có thật: nợ, bệnh, mất việc là những chuyện phải xử lý, chỉ khác là làm bằng kế hoạch chứ không bằng nỗi sợ. Nếu lo lắng kèm mất ngủ, tim đập nhanh, né việc quan trọng nhiều tuần thì cần người làm chuyên môn ([mục 18](03-dung-lang-phi-suc-luc.md#entry-tam-trang-xuong-thap-thi-lam-5-viec-re-nhat-truoc-van)), không phải chỉ ghi sổ.",
+      "noteHtml": "<p>Điều phải nói rõ: mẫu chỉ <strong>29 người</strong>, ai cũng đã có chẩn đoán lo âu, và đây là nghiên cứu không có nhóm so sánh chứ không phải thử nghiệm có nhóm so sánh — nên đừng biến nó thành &quot;91,4% nỗi lo của bạn sẽ không xảy ra&quot;, con số đó là của nhóm người này trong 30 ngày. Nhưng hướng thì dùng được ngay: <strong>ghi dự đoán ra, kèm mức tin của mình, rồi đối chiếu với kết quả thật</strong>. Sau một thời gian, có thể bạn sẽ ngạc nhiên vì thấy mình đoán sai nhiều hơn mình tưởng — và đó là bằng chứng của chính mình, mạnh hơn mọi lời trấn an. Đừng cãi nhau với chính mình lúc 2 giờ sáng: ghi lại rồi để sáng mai xử lý (<a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-dem-khuya-khong-quyet-dinh-viec-lon-khong-gui-tin-nhan-quan\">mục 10</a>). Cũng đừng dùng mục này để phủ nhận rủi ro có thật: nợ, bệnh, mất việc là những chuyện phải xử lý, chỉ khác là làm bằng kế hoạch chứ không bằng nỗi sợ. Nếu lo lắng kèm mất ngủ, tim đập nhanh, né việc quan trọng nhiều tuần thì cần người làm chuyên môn (<a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-tam-trang-xuong-thap-thi-lam-5-viec-re-nhat-truoc-van\">mục 18</a>), không phải chỉ ghi sổ.</p>\n"
+    },
+    {
+      "id": "entry-bot-nhung-quan-he-lam-minh-hao-tap-noi-khong-voi-yeu",
+      "legacyId": "3-16",
+      "chapterNum": 3,
+      "chapterSlug": "03-dung-lang-phi-suc-luc",
+      "n": 16,
+      "title": "Bớt những quan hệ làm mình hao, tập nói \"không\" với yêu cầu mình không muốn nhận",
+      "tags": {
+        "money": "0",
+        "time": "ít",
+        "will": "có",
+        "benefit": "lớn",
+        "lens": "thời-gian"
+      },
+      "grade": "B",
+      "cost": "Không tốn tiền nhưng tốn ý chí thật, vì cái mất là sự dễ chịu tức thời và có khi là một mối quan hệ. Mục này cần chuẩn bị trước câu nói, không nên ứng biến lúc đang bị nhờ.",
+      "costHtml": "Không tốn tiền nhưng tốn ý chí thật, vì cái mất là sự dễ chịu tức thời và có khi là một mối quan hệ. Mục này cần chuẩn bị trước câu nói, không nên ứng biến lúc đang bị nhờ.",
+      "plain": "Gộp 148 nghiên cứu trên 308.849 người: người có quan hệ xã hội mạnh hơn có khả năng còn sống cao hơn rõ rệt. Nhưng \"có quan hệ\" không có nghĩa là phải giữ mọi quan hệ — quan hệ làm mình kiệt sức thì bớt được, và tập nói \"không\" là cách rẻ nhất.",
+      "plainHtml": "Gộp 148 nghiên cứu trên 308.849 người: người có quan hệ xã hội mạnh hơn có khả năng còn sống cao hơn rõ rệt. Nhưng &quot;có quan hệ&quot; không có nghĩa là phải giữ mọi quan hệ — quan hệ làm mình kiệt sức thì bớt được, và tập nói &quot;không&quot; là cách rẻ nhất.",
+      "benefit": "Phân tích gộp **148 nghiên cứu, 308.849 người**, theo dõi trung bình 7,5 năm: người có quan hệ xã hội mạnh hơn có khả năng còn sống cao hơn **50%** (OR 1,50; 95% CI 1,42–1,59); kết quả giữ nguyên khi chia theo tuổi, giới, tình trạng sức khỏe ban đầu và nguyên nhân tử vong. Cách đo càng kỹ thì mối liên hệ càng mạnh: đo \"mức hòa nhập xã hội\" nhiều mặt cho OR **1,91**, còn chỉ hỏi \"ở một mình hay ở với người khác\" thì chỉ **1,19** — nghĩa là **chất** của quan hệ quan trọng hơn việc có ai đó bên cạnh. Về chuyện nói \"không\", chuỗi thí nghiệm nhỏ cho thấy cách nói quyết định việc mình có giữ được lời từ chối hay không: nói **\"tôi không làm việc đó\"** giữ được lập trường tốt hơn nói **\"tôi không làm được\"** — vì \"không được\" nghe như bị hoàn cảnh ép, còn \"không\" là tự chọn.",
+      "benefitHtml": "Phân tích gộp <strong>148 nghiên cứu, 308.849 người</strong>, theo dõi trung bình 7,5 năm: người có quan hệ xã hội mạnh hơn có khả năng còn sống cao hơn <strong>50%</strong> (OR 1,50; 95% CI 1,42–1,59); kết quả giữ nguyên khi chia theo tuổi, giới, tình trạng sức khỏe ban đầu và nguyên nhân tử vong. Cách đo càng kỹ thì mối liên hệ càng mạnh: đo &quot;mức hòa nhập xã hội&quot; nhiều mặt cho OR <strong>1,91</strong>, còn chỉ hỏi &quot;ở một mình hay ở với người khác&quot; thì chỉ <strong>1,19</strong> — nghĩa là <strong>chất</strong> của quan hệ quan trọng hơn việc có ai đó bên cạnh. Về chuyện nói &quot;không&quot;, chuỗi thí nghiệm nhỏ cho thấy cách nói quyết định việc mình có giữ được lời từ chối hay không: nói <strong>&quot;tôi không làm việc đó&quot;</strong> giữ được lập trường tốt hơn nói <strong>&quot;tôi không làm được&quot;</strong> — vì &quot;không được&quot; nghe như bị hoàn cảnh ép, còn &quot;không&quot; là tự chọn.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Holt-Lunstad, Smith & Layton (2010). Social relationships and mortality risk: a meta-analytic review. PLoS Medicine 7(7):e1000316. <https://doi.org/10.1371/journal.pmed.1000316> (PMID 20668659; PMC2910600); Patrick & Hagtvedt (2012). \"I Don't\" versus \"I Can't\": When Empowered Refusal Motivates Goal-Directed Behavior. Journal of Consumer Research 39(1):15–26. <https://doi.org/10.1086/663212>.",
+        "html": "Holt-Lunstad, Smith &amp; Layton (2010). Social relationships and mortality risk: a meta-analytic review. PLoS Medicine 7(7):e1000316. <a href=\"https://doi.org/10.1371/journal.pmed.1000316\">https://doi.org/10.1371/journal.pmed.1000316</a> (PMID 20668659; PMC2910600); Patrick &amp; Hagtvedt (2012). &quot;I Don&#39;t&quot; versus &quot;I Can&#39;t&quot;: When Empowered Refusal Motivates Goal-Directed Behavior. Journal of Consumer Research 39(1):15–26. <a href=\"https://doi.org/10.1086/663212\">https://doi.org/10.1086/663212</a>.",
+        "urls": [
+          "https://doi.org/10.1371/journal.pmed.1000316",
+          "https://doi.org/10.1086/663212"
+        ]
+      },
+      "note": "Phần 148 nghiên cứu là **quan sát**, không phải thí nghiệm: người ốm nặng thường thu hẹp quan hệ, nên một phần của con số 50% là **đảo nhân quả** — nhưng hướng lời khuyên vẫn đúng và rẻ. Đừng hiểu mục này thành 'cắt hết' \"cắt hết\". Cô lập một mình là thứ **tệ hơn** quan hệ xấu, nên việc cần làm là **bớt liều** với người làm mình hao, không phải xóa họ khỏi đời. Với quan hệ không cắt được — gia đình, đồng nghiệp cùng phòng, họ hàng trong dịp lễ — thì giảm liều bằng thời gian và chủ đề: về sớm, ngồi cạnh người khác, đổi chủ đề sang chuyện vô hại. Mẫu câu từ chối dùng được ngay, và **không cần giải thích dài** (càng giải thích càng thành cuộc thương lượng): \"Em không nhận thêm việc này tuần này\"; \"Em không kịp trong hạn đó, anh cho em tới thứ Sáu\"; \"Em không tham gia được, mọi người cứ làm\". Cách tự kiểm tra rẻ nhất: sau mỗi lần gặp ai, tự ghi một dấu nặng hay nhẹ — hai tuần sau sẽ thấy rõ ai làm mình hao, và thường không phải người mình đang nghĩ tới.",
+      "noteHtml": "<p>Phần 148 nghiên cứu là <strong>quan sát</strong>, không phải thí nghiệm: người ốm nặng thường thu hẹp quan hệ, nên một phần của con số 50% là <strong>đảo nhân quả</strong> — nhưng hướng lời khuyên vẫn đúng và rẻ. Đừng hiểu mục này thành &#39;cắt hết&#39; &quot;cắt hết&quot;. Cô lập một mình là thứ <strong>tệ hơn</strong> quan hệ xấu, nên việc cần làm là <strong>bớt liều</strong> với người làm mình hao, không phải xóa họ khỏi đời. Với quan hệ không cắt được — gia đình, đồng nghiệp cùng phòng, họ hàng trong dịp lễ — thì giảm liều bằng thời gian và chủ đề: về sớm, ngồi cạnh người khác, đổi chủ đề sang chuyện vô hại. Mẫu câu từ chối dùng được ngay, và <strong>không cần giải thích dài</strong> (càng giải thích càng thành cuộc thương lượng): &quot;Em không nhận thêm việc này tuần này&quot;; &quot;Em không kịp trong hạn đó, anh cho em tới thứ Sáu&quot;; &quot;Em không tham gia được, mọi người cứ làm&quot;. Cách tự kiểm tra rẻ nhất: sau mỗi lần gặp ai, tự ghi một dấu nặng hay nhẹ — hai tuần sau sẽ thấy rõ ai làm mình hao, và thường không phải người mình đang nghĩ tới.</p>\n"
+    },
+    {
+      "id": "entry-dang-gian-thi-roi-cho-truoc-coi-nguoi-kia-nhu-thoi-tiet",
+      "legacyId": "3-17",
+      "chapterNum": 3,
+      "chapterSlug": "03-dung-lang-phi-suc-luc",
+      "n": 17,
+      "title": "Đang giận thì rời chỗ trước, coi người kia như thời tiết chứ không như kẻ thù",
+      "tags": {
+        "money": "0",
+        "time": "ít",
+        "will": "có",
+        "benefit": "vừa",
+        "lens": "triệu-chứng"
+      },
+      "grade": "B",
+      "cost": "Không tốn tiền. Cái mất là cảm giác \"phải nói cho ra\" ngay lúc đó, và đôi khi phải chịu tiếng \"bỏ đi giữa chừng\".",
+      "costHtml": "Không tốn tiền. Cái mất là cảm giác &quot;phải nói cho ra&quot; ngay lúc đó, và đôi khi phải chịu tiếng &quot;bỏ đi giữa chừng&quot;.",
+      "plain": "Nín giận không làm cơn giận nhỏ đi — nó làm trí nhớ kém đi và làm cả người đối diện căng thẳng theo. Đổi cách nhìn về chuyện đang xảy ra thì dịu hơn thật. Nên đang giận thì rời chỗ một lúc, rồi đổi cách hiểu, đừng cố nén.",
+      "plainHtml": "Nín giận không làm cơn giận nhỏ đi — nó làm trí nhớ kém đi và làm cả người đối diện căng thẳng theo. Đổi cách nhìn về chuyện đang xảy ra thì dịu hơn thật. Nên đang giận thì rời chỗ một lúc, rồi đổi cách hiểu, đừng cố nén.",
+      "benefit": "Tổng quan thực nghiệm về hai cách xử lý cảm xúc mạnh cho kết quả rất khác nhau. Cách thứ nhất là **nén** — không cho cảm xúc lộ ra ngoài: nó **giảm biểu hiện bên ngoài nhưng không giảm cảm giác bên trong**, **làm giảm trí nhớ** (nhớ sai và nhớ ít hơn về chính cuộc nói chuyện đang diễn ra), và **làm tăng phản ứng sinh lý ở cả người nén lẫn người đang nói chuyện với họ** — tức là nén giận không những không hết giận mà còn làm đối phương căng lên. Cách thứ hai là **đổi cách hiểu tình huống** để nó bớt sức nặng: cách này **giảm cảm giác khó chịu**, giảm biểu hiện ra ngoài, và **không làm hại trí nhớ**. Đây chính là chỗ \"coi người kia như thời tiết\": không phải giả vờ không giận, mà bỏ phần \"họ đang cố ý làm mình đau\" ra khỏi câu chuyện — vì phần đó mới là phần làm cơn giận kéo dài.",
+      "benefitHtml": "Tổng quan thực nghiệm về hai cách xử lý cảm xúc mạnh cho kết quả rất khác nhau. Cách thứ nhất là <strong>nén</strong> — không cho cảm xúc lộ ra ngoài: nó <strong>giảm biểu hiện bên ngoài nhưng không giảm cảm giác bên trong</strong>, <strong>làm giảm trí nhớ</strong> (nhớ sai và nhớ ít hơn về chính cuộc nói chuyện đang diễn ra), và <strong>làm tăng phản ứng sinh lý ở cả người nén lẫn người đang nói chuyện với họ</strong> — tức là nén giận không những không hết giận mà còn làm đối phương căng lên. Cách thứ hai là <strong>đổi cách hiểu tình huống</strong> để nó bớt sức nặng: cách này <strong>giảm cảm giác khó chịu</strong>, giảm biểu hiện ra ngoài, và <strong>không làm hại trí nhớ</strong>. Đây chính là chỗ &quot;coi người kia như thời tiết&quot;: không phải giả vờ không giận, mà bỏ phần &quot;họ đang cố ý làm mình đau&quot; ra khỏi câu chuyện — vì phần đó mới là phần làm cơn giận kéo dài.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Gross (2002). Emotion regulation: affective, cognitive, and social consequences. Psychophysiology 39(3):281–291. <https://doi.org/10.1017/S0048577201393198> (PMID 12212647).",
+        "html": "Gross (2002). Emotion regulation: affective, cognitive, and social consequences. Psychophysiology 39(3):281–291. <a href=\"https://doi.org/10.1017/S0048577201393198\">https://doi.org/10.1017/S0048577201393198</a> (PMID 12212647).",
+        "urls": [
+          "https://doi.org/10.1017/S0048577201393198"
+        ]
+      },
+      "note": "Phải nói rõ chỗ suy luận: nghiên cứu trên so **nén** với **đổi cách hiểu**, không đo trực tiếp việc \"rời phòng\". Nhưng rời phòng có ích vì nó ngắt đà phản ứng trước khi mình nói câu không rút lại được — và quan trọng là **rời đi để làm gì**: đi uống nước, đi bộ một vòng, rửa mặt, sang phòng khác làm việc tay chân ([mục 14](03-dung-lang-phi-suc-luc.md#entry-thay-minh-cu-nghi-vong-vo-ve-mot-chuyen-kho-chiu-thi)). Rời đi rồi ngồi nghĩ lại chuyện đó thì không khác gì ở lại, vì \"nghĩ vòng vo\" chính là thứ làm cơn giận không nguôi. Ở Việt Nam, chỗ hay xảy ra nhất là họp gia đình, nhóm chat họ hàng, và bình luận trên mạng — trong ba chỗ đó, cách rẻ nhất là **đóng ứng dụng**, không phải cãi cho ra lẽ. Còn một giới hạn: \"coi như thời tiết\" áp dụng cho chuyện tính khí, khác biệt quan điểm, va chạm nhỏ; nếu có đe dọa, bạo lực, xúc phạm lặp lại thì không phải thời tiết — đó là việc phải xử lý, và không phải lỗi của bạn.",
+      "noteHtml": "<p>Phải nói rõ chỗ suy luận: nghiên cứu trên so <strong>nén</strong> với <strong>đổi cách hiểu</strong>, không đo trực tiếp việc &quot;rời phòng&quot;. Nhưng rời phòng có ích vì nó ngắt đà phản ứng trước khi mình nói câu không rút lại được — và quan trọng là <strong>rời đi để làm gì</strong>: đi uống nước, đi bộ một vòng, rửa mặt, sang phòng khác làm việc tay chân (<a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-thay-minh-cu-nghi-vong-vo-ve-mot-chuyen-kho-chiu-thi\">mục 14</a>). Rời đi rồi ngồi nghĩ lại chuyện đó thì không khác gì ở lại, vì &quot;nghĩ vòng vo&quot; chính là thứ làm cơn giận không nguôi. Ở Việt Nam, chỗ hay xảy ra nhất là họp gia đình, nhóm chat họ hàng, và bình luận trên mạng — trong ba chỗ đó, cách rẻ nhất là <strong>đóng ứng dụng</strong>, không phải cãi cho ra lẽ. Còn một giới hạn: &quot;coi như thời tiết&quot; áp dụng cho chuyện tính khí, khác biệt quan điểm, va chạm nhỏ; nếu có đe dọa, bạo lực, xúc phạm lặp lại thì không phải thời tiết — đó là việc phải xử lý, và không phải lỗi của bạn.</p>\n"
+    },
+    {
+      "id": "entry-tam-trang-xuong-thap-thi-lam-5-viec-re-nhat-truoc-van",
+      "legacyId": "3-18",
+      "chapterNum": 3,
+      "chapterSlug": "03-dung-lang-phi-suc-luc",
+      "n": 18,
+      "title": "Tâm trạng xuống thấp: vận động, ra ánh sáng, ngủ đúng giờ, nói với ai đó và đi khám khi cần",
+      "tags": {
+        "money": "ít",
+        "time": "vừa",
+        "will": "có",
+        "benefit": "lớn",
+        "lens": "triệu-chứng"
+      },
+      "grade": "A",
+      "cost": "Gần như bằng 0: đi bộ, ra nắng, đi ngủ đúng giờ, gọi một người. Chỉ khi cần khám chuyên khoa mới tốn tiền, và có bảo hiểm y tế thì phần lớn được chi trả.",
+      "costHtml": "Gần như bằng 0: đi bộ, ra nắng, đi ngủ đúng giờ, gọi một người. Chỉ khi cần khám chuyên khoa mới tốn tiền, và có bảo hiểm y tế thì phần lớn được chi trả.",
+      "plain": "Vận động, ra ánh sáng mỗi sáng, ngủ đúng giờ và nói chuyện với người tin cậy có thể giúp khi tâm trạng xuống thấp. Nếu không khá lên thì đi khám; nếu có ý nghĩ tự làm hại bản thân thì tìm trợ giúp y tế ngay, không chờ các việc khác có tác dụng.",
+      "plainHtml": "Vận động, ra ánh sáng mỗi sáng, ngủ đúng giờ và nói chuyện với người tin cậy có thể giúp khi tâm trạng xuống thấp. Nếu không khá lên thì đi khám; nếu có ý nghĩ tự làm hại bản thân thì tìm trợ giúp y tế ngay, không chờ các việc khác có tác dụng.",
+      "benefit": "**Vận động**: phân tích gộp **25 thử nghiệm ngẫu nhiên** (9 thử nghiệm trên người được chẩn đoán trầm cảm nặng) cho cỡ hiệu ứng **SMD 1,11** (95% CI 0,79–1,43) sau khi đã điều chỉnh thiên lệch công bố — mức lớn; hiệu quả mạnh hơn khi là bài tập thể lực (aerobic), cường độ vừa đến mạnh, và có người hướng dẫn. **Ánh sáng**: thử nghiệm mù đôi 8 tuần trên **122** người trầm cảm nặng không theo mùa, so 4 nhóm: đèn sáng, thuốc fluoxetine, cả hai, và giả dược. Điểm trầm cảm (MADRS) giảm **13,4** với đèn sáng, **16,9** với kết hợp, **8,8** với thuốc, **6,5** với giả dược; tỉ lệ đáp ứng **50,0%** với đèn sáng và **75,9%** với kết hợp, so với **33,3%** ở giả dược. Đáng chú ý: thuốc đơn thuần trong thử nghiệm này **không hơn giả dược** (d = 0,24; khoảng tin cậy vắt qua 0). **Ngủ đúng giờ** và **nói với ai đó** là hai việc đã có bằng chứng riêng ở [mục 2](03-dung-lang-phi-suc-luc.md#entry-giu-gio-thuc-co-dinh-cuoi-tuan-cung-vay), [3](03-dung-lang-phi-suc-luc.md#entry-ngu-du-7-den-8-tieng-dung-coi-6-tieng-la-du) và [16](03-dung-lang-phi-suc-luc.md#entry-bot-nhung-quan-he-lam-minh-hao-tap-noi-khong-voi-yeu).",
+      "benefitHtml": "<strong>Vận động</strong>: phân tích gộp <strong>25 thử nghiệm ngẫu nhiên</strong> (9 thử nghiệm trên người được chẩn đoán trầm cảm nặng) cho cỡ hiệu ứng <strong>SMD 1,11</strong> (95% CI 0,79–1,43) sau khi đã điều chỉnh thiên lệch công bố — mức lớn; hiệu quả mạnh hơn khi là bài tập thể lực (aerobic), cường độ vừa đến mạnh, và có người hướng dẫn. <strong>Ánh sáng</strong>: thử nghiệm mù đôi 8 tuần trên <strong>122</strong> người trầm cảm nặng không theo mùa, so 4 nhóm: đèn sáng, thuốc fluoxetine, cả hai, và giả dược. Điểm trầm cảm (MADRS) giảm <strong>13,4</strong> với đèn sáng, <strong>16,9</strong> với kết hợp, <strong>8,8</strong> với thuốc, <strong>6,5</strong> với giả dược; tỉ lệ đáp ứng <strong>50,0%</strong> với đèn sáng và <strong>75,9%</strong> với kết hợp, so với <strong>33,3%</strong> ở giả dược. Đáng chú ý: thuốc đơn thuần trong thử nghiệm này <strong>không hơn giả dược</strong> (d = 0,24; khoảng tin cậy vắt qua 0). <strong>Ngủ đúng giờ</strong> và <strong>nói với ai đó</strong> là hai việc đã có bằng chứng riêng ở <a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-giu-gio-thuc-co-dinh-cuoi-tuan-cung-vay\">mục 2</a>, <a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-ngu-du-7-den-8-tieng-dung-coi-6-tieng-la-du\">3</a> và <a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-bot-nhung-quan-he-lam-minh-hao-tap-noi-khong-voi-yeu\">16</a>.",
+      "vnLaw": "Ở Việt Nam: gọi **115** khi có nguy hiểm tức thời về sức khỏe, gọi **111** khi trẻ em bị bạo hành hoặc bị bỏ mặc — **111** là tổng đài quốc gia bảo vệ trẻ em: số ngắn 3 số, hoạt động **24 giờ** tất cả các ngày, không thu phí viễn thông và không thu phí tư vấn (Nghị định 56/2017/NĐ-CP, Điều 23).",
+      "vnLawHtml": "Ở Việt Nam: gọi <strong>115</strong> khi có nguy hiểm tức thời về sức khỏe, gọi <strong>111</strong> khi trẻ em bị bạo hành hoặc bị bỏ mặc — <strong>111</strong> là tổng đài quốc gia bảo vệ trẻ em: số ngắn 3 số, hoạt động <strong>24 giờ</strong> tất cả các ngày, không thu phí viễn thông và không thu phí tư vấn (Nghị định 56/2017/NĐ-CP, Điều 23).",
+      "sources": {
+        "raw": "Nghị định 56/2017/NĐ-CP ngày 9/5/2017, Điều 23 — <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-56-2017-nd-cp-23704.htm>; Schuch et al. (2016). Exercise as a treatment for depression: A meta-analysis adjusting for publication bias. Journal of Psychiatric Research 77:42–51. <https://doi.org/10.1016/j.jpsychires.2016.02.023> (PMID 26978184); Lam et al. (2016). Efficacy of Bright Light Treatment, Fluoxetine, and the Combination in Patients With Nonseasonal Major Depressive Disorder: A Randomized Clinical Trial. JAMA Psychiatry 73(1):56–63. <https://doi.org/10.1001/jamapsychiatry.2015.2235> (PMID 26580307).",
+        "html": "Nghị định 56/2017/NĐ-CP ngày 9/5/2017, Điều 23 — <a href=\"https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-56-2017-nd-cp-23704.htm\">https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-56-2017-nd-cp-23704.htm</a>; Schuch et al. (2016). Exercise as a treatment for depression: A meta-analysis adjusting for publication bias. Journal of Psychiatric Research 77:42–51. <a href=\"https://doi.org/10.1016/j.jpsychires.2016.02.023\">https://doi.org/10.1016/j.jpsychires.2016.02.023</a> (PMID 26978184); Lam et al. (2016). Efficacy of Bright Light Treatment, Fluoxetine, and the Combination in Patients With Nonseasonal Major Depressive Disorder: A Randomized Clinical Trial. JAMA Psychiatry 73(1):56–63. <a href=\"https://doi.org/10.1001/jamapsychiatry.2015.2235\">https://doi.org/10.1001/jamapsychiatry.2015.2235</a> (PMID 26580307).",
+        "urls": [
+          "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-56-2017-nd-cp-23704.htm",
+          "https://doi.org/10.1016/j.jpsychires.2016.02.023",
+          "https://doi.org/10.1001/jamapsychiatry.2015.2235"
+        ]
+      },
+      "note": "**Số 12356 hay được nhắc trên các bài viết nước ngoài là đường dây tâm lý ở nước đó, không dùng được ở Việt Nam.** Việt Nam **chưa có** đường dây phòng chống tự sát dùng chung cho mọi lứa tuổi được công bố bằng văn bản chính thức, nên đừng ngồi chờ có số đó: với người lớn đang có ý nghĩ tự làm hại bản thân, đường đi đúng là **115** hoặc thẳng tới khoa tâm thần. Còn với tâm trạng xuống thấp kéo dài thì đi khám ở khoa tâm thần của bệnh viện tỉnh, Bệnh viện Tâm thần Trung ương 1 (Hà Nội) hoặc Bệnh viện Tâm thần TP.HCM — có bảo hiểm y tế thì giảm được phần lớn chi phí. **Đi khám ngay, đừng chờ**, nếu có ý nghĩ tự làm hại bản thân, hoặc đã hai tuần không ngủ được, không ăn được, không đi làm nổi. Về ánh sáng: ra ngoài 20 đến 30 phút vào buổi sáng sớm hiệu quả hơn ngồi trong nhà cả ngày; nếu mua đèn thì loại 10.000 lux, đặt cách mặt khoảng nửa mét, dùng buổi sáng chứ không phải buổi tối (buổi tối thì ngược lại, xem [mục 8](03-dung-lang-phi-suc-luc.md#entry-mot-gio-truoc-khi-ngu-khong-nhin-man-hinh-phat-sang)). Về vận động: không cần phòng gym, đi bộ nhanh 20 đến 30 phút, 3 đến 5 lần một tuần là đủ mức đã dùng trong các thử nghiệm. Và cảnh báo cuối: những việc này là **làm trước**, không phải **thay cho** điều trị — trầm cảm nặng cần người có chuyên môn, tự chữa bằng đi bộ có thể làm mất thời gian quý.",
+      "noteHtml": "<p><strong>Số 12356 hay được nhắc trên các bài viết nước ngoài là đường dây tâm lý ở nước đó, không dùng được ở Việt Nam.</strong> Việt Nam <strong>chưa có</strong> đường dây phòng chống tự sát dùng chung cho mọi lứa tuổi được công bố bằng văn bản chính thức, nên đừng ngồi chờ có số đó: với người lớn đang có ý nghĩ tự làm hại bản thân, đường đi đúng là <strong>115</strong> hoặc thẳng tới khoa tâm thần. Còn với tâm trạng xuống thấp kéo dài thì đi khám ở khoa tâm thần của bệnh viện tỉnh, Bệnh viện Tâm thần Trung ương 1 (Hà Nội) hoặc Bệnh viện Tâm thần TP.HCM — có bảo hiểm y tế thì giảm được phần lớn chi phí. <strong>Đi khám ngay, đừng chờ</strong>, nếu có ý nghĩ tự làm hại bản thân, hoặc đã hai tuần không ngủ được, không ăn được, không đi làm nổi. Về ánh sáng: ra ngoài 20 đến 30 phút vào buổi sáng sớm hiệu quả hơn ngồi trong nhà cả ngày; nếu mua đèn thì loại 10.000 lux, đặt cách mặt khoảng nửa mét, dùng buổi sáng chứ không phải buổi tối (buổi tối thì ngược lại, xem <a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-mot-gio-truoc-khi-ngu-khong-nhin-man-hinh-phat-sang\">mục 8</a>). Về vận động: không cần phòng gym, đi bộ nhanh 20 đến 30 phút, 3 đến 5 lần một tuần là đủ mức đã dùng trong các thử nghiệm. Và cảnh báo cuối: những việc này là <strong>làm trước</strong>, không phải <strong>thay cho</strong> điều trị — trầm cảm nặng cần người có chuyên môn, tự chữa bằng đi bộ có thể làm mất thời gian quý.</p>\n"
+    },
+    {
+      "id": "entry-coi-cong-an-bac-si-giao-dich-vien-la-nguoi-di-lam",
+      "legacyId": "3-19",
+      "chapterNum": 3,
+      "chapterSlug": "03-dung-lang-phi-suc-luc",
+      "n": 19,
+      "title": "Coi công an, bác sĩ, giao dịch viên là người đi làm theo quy định, không phải \"nhân vật\"",
+      "tags": {
+        "money": "0",
+        "time": "vừa",
+        "will": "có",
+        "benefit": "lớn",
+        "lens": "thời-gian"
+      },
+      "grade": "C",
+      "cost": "Không tốn tiền, tốn công chuẩn bị: đọc danh mục giấy tờ trước khi đi, photo dư một bộ, lưu số hồ sơ. Cái mất là cảm giác \"nói khéo là xong\" — phần lớn trường hợp không phải vậy.",
+      "costHtml": "Không tốn tiền, tốn công chuẩn bị: đọc danh mục giấy tờ trước khi đi, photo dư một bộ, lưu số hồ sơ. Cái mất là cảm giác &quot;nói khéo là xong&quot; — phần lớn trường hợp không phải vậy.",
+      "plain": "Người ngồi sau quầy bị ràng buộc bởi giấy tờ và hạn chót, không bởi thái độ của bạn. Nên câu hỏi hiệu quả nhất không phải \"sao chậm thế\" mà là \"cần thêm giấy gì, hạn bao lâu, ai ký\".",
+      "plainHtml": "Người ngồi sau quầy bị ràng buộc bởi giấy tờ và hạn chót, không bởi thái độ của bạn. Nên câu hỏi hiệu quả nhất không phải &quot;sao chậm thế&quot; mà là &quot;cần thêm giấy gì, hạn bao lâu, ai ký&quot;.",
+      "benefit": "Việc hành chính chạy theo bốn thứ, và cả bốn đều là thứ bạn kiểm soát được: **đúng cơ quan có thẩm quyền**, **đủ giấy tờ theo danh mục**, **có giấy biên nhận ghi ngày hẹn trả**, và **có văn bản** — đơn có số, nộp qua cổng dịch vụ công, lưu mã hồ sơ. Cảm xúc không nằm trong danh sách đó: cáu, năn nỉ hay dọa đều không đổi được một quy trình đã được quy định bằng văn bản, còn thiếu một tờ giấy thì về lý vẫn là thiếu. Ở Việt Nam, ba cửa hay gặp nhất là **công an** (căn cước, tạm trú, hộ tịch), **y tế** (bảo hiểm y tế, giấy chuyển tuyến, hẹn khám) và **ngân hàng** (giao dịch, khiếu nại phí). Với cả ba, cách nói hiệu quả là hỏi ba câu: *cần những giấy gì*, *hạn giải quyết bao lâu*, *ai là người ký*. Khi bị từ chối miệng, việc cần làm là **xin trả lời bằng văn bản hoặc thông báo trên cổng dịch vụ công** — vì từ chối bằng lời thì không có gì để khiếu nại, còn văn bản thì có. Hai công cụ để đòi quyền, khi cần: **Luật Khiếu nại số 02/2011/QH13** (khiếu nại quyết định hành chính, hành vi hành chính) và **Luật Tố tụng hành chính số 93/2015/QH13** (khởi kiện ra tòa).",
+      "benefitHtml": "Việc hành chính chạy theo bốn thứ, và cả bốn đều là thứ bạn kiểm soát được: <strong>đúng cơ quan có thẩm quyền</strong>, <strong>đủ giấy tờ theo danh mục</strong>, <strong>có giấy biên nhận ghi ngày hẹn trả</strong>, và <strong>có văn bản</strong> — đơn có số, nộp qua cổng dịch vụ công, lưu mã hồ sơ. Cảm xúc không nằm trong danh sách đó: cáu, năn nỉ hay dọa đều không đổi được một quy trình đã được quy định bằng văn bản, còn thiếu một tờ giấy thì về lý vẫn là thiếu. Ở Việt Nam, ba cửa hay gặp nhất là <strong>công an</strong> (căn cước, tạm trú, hộ tịch), <strong>y tế</strong> (bảo hiểm y tế, giấy chuyển tuyến, hẹn khám) và <strong>ngân hàng</strong> (giao dịch, khiếu nại phí). Với cả ba, cách nói hiệu quả là hỏi ba câu: <em>cần những giấy gì</em>, <em>hạn giải quyết bao lâu</em>, <em>ai là người ký</em>. Khi bị từ chối miệng, việc cần làm là <strong>xin trả lời bằng văn bản hoặc thông báo trên cổng dịch vụ công</strong> — vì từ chối bằng lời thì không có gì để khiếu nại, còn văn bản thì có. Hai công cụ để đòi quyền, khi cần: <strong>Luật Khiếu nại số 02/2011/QH13</strong> (khiếu nại quyết định hành chính, hành vi hành chính) và <strong>Luật Tố tụng hành chính số 93/2015/QH13</strong> (khởi kiện ra tòa).",
+      "vnLaw": "Ba mốc thời gian nên biết trước khi bước vào cửa: khiếu nại lần đầu **30 ngày**, việc phức tạp **45 ngày** — ở vùng sâu, vùng xa đi lại khó khăn là **45** và **60 ngày**; khiếu nại lần hai **45 ngày**, phức tạp **60 ngày** — vùng sâu, vùng xa là **60** và **70 ngày**; tất cả tính từ ngày thụ lý. Khởi kiện ra tòa thì thời hiệu **1 năm** kể từ ngày nhận được hoặc biết được quyết định. Và Tờ giấy bạn cần đòi có tên rõ trong văn bản pháp luật: khi hồ sơ đầy đủ, chính xác, người tiếp nhận **phải lập Giấy tiếp nhận hồ sơ và hẹn trả kết quả** (Nghị định 118/2025/NĐ-CP, Điều 17 khoản 1).",
+      "vnLawHtml": "Ba mốc thời gian nên biết trước khi bước vào cửa: khiếu nại lần đầu <strong>30 ngày</strong>, việc phức tạp <strong>45 ngày</strong> — ở vùng sâu, vùng xa đi lại khó khăn là <strong>45</strong> và <strong>60 ngày</strong>; khiếu nại lần hai <strong>45 ngày</strong>, phức tạp <strong>60 ngày</strong> — vùng sâu, vùng xa là <strong>60</strong> và <strong>70 ngày</strong>; tất cả tính từ ngày thụ lý. Khởi kiện ra tòa thì thời hiệu <strong>1 năm</strong> kể từ ngày nhận được hoặc biết được quyết định. Và Tờ giấy bạn cần đòi có tên rõ trong văn bản pháp luật: khi hồ sơ đầy đủ, chính xác, người tiếp nhận <strong>phải lập Giấy tiếp nhận hồ sơ và hẹn trả kết quả</strong> (Nghị định 118/2025/NĐ-CP, Điều 17 khoản 1).",
+      "sources": {
+        "raw": "Luật Khiếu nại số 02/2011/QH13, bản hợp nhất 28/VBHN-VPQH ngày 13/3/2026, Điều 28 và Điều 37 — <https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/28-vbhn-vpqh.pdf>; Luật Tố tụng hành chính số 93/2015/QH13, Điều 116 khoản 2 — <https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/109-vbhn-vpqh.pdf>; Nghị định 118/2025/NĐ-CP ngày 9/6/2025, Điều 17 khoản 1 — <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-118-2025-nd-cp-45037/56684.htm>; Cổng Dịch vụ công quốc gia <https://dichvucong.gov.vn>.",
+        "html": "Luật Khiếu nại số 02/2011/QH13, bản hợp nhất 28/VBHN-VPQH ngày 13/3/2026, Điều 28 và Điều 37 — <a href=\"https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/28-vbhn-vpqh.pdf\">https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/28-vbhn-vpqh.pdf</a>; Luật Tố tụng hành chính số 93/2015/QH13, Điều 116 khoản 2 — <a href=\"https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/109-vbhn-vpqh.pdf\">https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/109-vbhn-vpqh.pdf</a>; Nghị định 118/2025/NĐ-CP ngày 9/6/2025, Điều 17 khoản 1 — <a href=\"https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-118-2025-nd-cp-45037/56684.htm\">https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-118-2025-nd-cp-45037/56684.htm</a>; Cổng Dịch vụ công quốc gia <a href=\"https://dichvucong.gov.vn\">https://dichvucong.gov.vn</a>.",
+        "urls": [
+          "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/28-vbhn-vpqh.pdf",
+          "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/109-vbhn-vpqh.pdf",
+          "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-118-2025-nd-cp-45037/56684.htm",
+          "https://dichvucong.gov.vn"
+        ]
+      },
+      "note": "Xếp **C** vì đây không phải câu hỏi nghiên cứu mà là kinh nghiệm đối chiếu văn bản — không có thử nghiệm nào để trích. Ba mốc thời gian ở trên là hạn **chung của luật**, còn hạn của từng thủ tục thì ghi trên giấy biên nhận — khi hai con số lệch nhau, con số trên giấy của bạn mới là con số đúng, và cái cần đòi là văn bản ghi đúng hạn đó. Nói rõ để khỏi mừng hụt: hạn 30 ngày là hạn **giải quyết**, không phải hạn trả lời cho bạn biết đã giải quyết xong. Bài học lớn nhất, và là thứ phân biệt người đi làm thủ tục giỏi: **luôn lấy giấy biên nhận**, chụp ảnh lại, ghi ngày hẹn vào điện thoại. Không có biên nhận thì hồ sơ của bạn không tồn tại trên hệ thống, và mọi lần quay lại đều bắt đầu từ số 0. Điều thứ hai: **đừng đưa tiền cho nhanh** — vừa là việc phạm pháp, vừa làm mất luôn vị thế đòi hỏi của mình về sau. Điều thứ ba: nộp qua cổng dịch vụ công khi được, vì mã hồ sơ là bằng chứng tự động. Và một điều về thái độ: người sau quầy cũng đang bị chấm bằng số hồ sơ đúng hạn, nên hỏi đúng câu \"cần gì để hồ sơ này về đúng hạn\" thường được giúp nhiều hơn là tranh luận về việc ai đúng.",
+      "noteHtml": "<p>Xếp <strong>C</strong> vì đây không phải câu hỏi nghiên cứu mà là kinh nghiệm đối chiếu văn bản — không có thử nghiệm nào để trích. Ba mốc thời gian ở trên là hạn <strong>chung của luật</strong>, còn hạn của từng thủ tục thì ghi trên giấy biên nhận — khi hai con số lệch nhau, con số trên giấy của bạn mới là con số đúng, và cái cần đòi là văn bản ghi đúng hạn đó. Nói rõ để khỏi mừng hụt: hạn 30 ngày là hạn <strong>giải quyết</strong>, không phải hạn trả lời cho bạn biết đã giải quyết xong. Bài học lớn nhất, và là thứ phân biệt người đi làm thủ tục giỏi: <strong>luôn lấy giấy biên nhận</strong>, chụp ảnh lại, ghi ngày hẹn vào điện thoại. Không có biên nhận thì hồ sơ của bạn không tồn tại trên hệ thống, và mọi lần quay lại đều bắt đầu từ số 0. Điều thứ hai: <strong>đừng đưa tiền cho nhanh</strong> — vừa là việc phạm pháp, vừa làm mất luôn vị thế đòi hỏi của mình về sau. Điều thứ ba: nộp qua cổng dịch vụ công khi được, vì mã hồ sơ là bằng chứng tự động. Và một điều về thái độ: người sau quầy cũng đang bị chấm bằng số hồ sơ đúng hạn, nên hỏi đúng câu &quot;cần gì để hồ sơ này về đúng hạn&quot; thường được giúp nhiều hơn là tranh luận về việc ai đúng.</p>\n"
+    },
+    {
+      "id": "entry-dung-coi-nguoi-khac-dang-song-the-nao-la-mon-doc-hang",
+      "legacyId": "3-20",
+      "chapterNum": 3,
+      "chapterSlug": "03-dung-lang-phi-suc-luc",
+      "n": 20,
+      "title": "Đừng coi \"người khác đang sống thế nào\" là món đọc hằng ngày",
+      "tags": {
+        "money": "0",
+        "time": "ít",
+        "will": "có",
+        "benefit": "vừa",
+        "lens": "triệu-chứng"
+      },
+      "grade": "A",
+      "cost": "Không tốn tiền. Cái mất là thói quen mở app lúc rảnh — và với nhiều người, đó là chỗ giải trí duy nhất trong ngày, nên cần thay bằng thứ khác chứ không chỉ bỏ.",
+      "costHtml": "Không tốn tiền. Cái mất là thói quen mở app lúc rảnh — và với nhiều người, đó là chỗ giải trí duy nhất trong ngày, nên cần thay bằng thứ khác chứ không chỉ bỏ.",
+      "plain": "Thí nghiệm trên 143 sinh viên: giới hạn mạng xã hội còn khoảng 30 phút mỗi ngày, trong 3 tuần, thì cô đơn và trầm cảm giảm rõ so với nhóm dùng như thường. Cơ chế chính là so sánh với người khác — nên bớt **xem**, không chỉ bớt đăng.",
+      "plainHtml": "Thí nghiệm trên 143 sinh viên: giới hạn mạng xã hội còn khoảng 30 phút mỗi ngày, trong 3 tuần, thì cô đơn và trầm cảm giảm rõ so với nhóm dùng như thường. Cơ chế chính là so sánh với người khác — nên bớt <strong>xem</strong>, không chỉ bớt đăng.",
+      "benefit": "Thử nghiệm ngẫu nhiên trên **143** sinh viên đại học: sau một tuần đo mức nền, một nửa được yêu cầu giới hạn Facebook, Instagram và Snapchat xuống **10 phút mỗi nền tảng mỗi ngày** (khoảng **30 phút** tổng cộng), nửa còn lại dùng như bình thường, trong **3 tuần**. Nhóm giới hạn **giảm cô đơn và giảm triệu chứng trầm cảm** rõ rệt so với nhóm đối chứng; cả hai nhóm đều giảm lo âu và giảm nỗi sợ bỏ lỡ so với mức nền — tức là chỉ riêng việc **tự theo dõi mình dùng bao nhiêu** đã có ích. Ở quy mô lớn hơn, xét về quan hệ nhân quả, một nghiên cứu khai thác việc Facebook mở rộng dần ra các trường đại học Mỹ cho thấy nó **làm sức khỏe tâm thần sinh viên xấu đi** và khiến việc học dễ bị ảnh hưởng hơn; nhóm tác giả chỉ ra cơ chế chính là **so sánh xã hội theo hướng bất lợi cho mình**.",
+      "benefitHtml": "Thử nghiệm ngẫu nhiên trên <strong>143</strong> sinh viên đại học: sau một tuần đo mức nền, một nửa được yêu cầu giới hạn Facebook, Instagram và Snapchat xuống <strong>10 phút mỗi nền tảng mỗi ngày</strong> (khoảng <strong>30 phút</strong> tổng cộng), nửa còn lại dùng như bình thường, trong <strong>3 tuần</strong>. Nhóm giới hạn <strong>giảm cô đơn và giảm triệu chứng trầm cảm</strong> rõ rệt so với nhóm đối chứng; cả hai nhóm đều giảm lo âu và giảm nỗi sợ bỏ lỡ so với mức nền — tức là chỉ riêng việc <strong>tự theo dõi mình dùng bao nhiêu</strong> đã có ích. Ở quy mô lớn hơn, xét về quan hệ nhân quả, một nghiên cứu khai thác việc Facebook mở rộng dần ra các trường đại học Mỹ cho thấy nó <strong>làm sức khỏe tâm thần sinh viên xấu đi</strong> và khiến việc học dễ bị ảnh hưởng hơn; nhóm tác giả chỉ ra cơ chế chính là <strong>so sánh xã hội theo hướng bất lợi cho mình</strong>.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Hunt, Marx, Lipson & Young (2018). No More FOMO: Limiting Social Media Decreases Loneliness and Depression. Journal of Social and Clinical Psychology 37(10):751–768. <https://doi.org/10.1521/jscp.2018.37.10.751>; Braghieri, Levy & Makarin (2022). Social Media and Mental Health. American Economic Review 112(11):3660–3693. <https://doi.org/10.1257/aer.20211218>.",
+        "html": "Hunt, Marx, Lipson &amp; Young (2018). No More FOMO: Limiting Social Media Decreases Loneliness and Depression. Journal of Social and Clinical Psychology 37(10):751–768. <a href=\"https://doi.org/10.1521/jscp.2018.37.10.751\">https://doi.org/10.1521/jscp.2018.37.10.751</a>; Braghieri, Levy &amp; Makarin (2022). Social Media and Mental Health. American Economic Review 112(11):3660–3693. <a href=\"https://doi.org/10.1257/aer.20211218\">https://doi.org/10.1257/aer.20211218</a>.",
+        "urls": [
+          "https://doi.org/10.1521/jscp.2018.37.10.751",
+          "https://doi.org/10.1257/aer.20211218"
+        ]
+      },
+      "note": "Chỗ cần nói chính xác: thứ gây hại không phải \"đăng ảnh\" mà là **xem cuộc sống của người khác** — nên chiến lược \"bớt đăng bài\" không giải quyết gì, còn \"bớt lướt\" thì có. Cũng đừng đọc thành \"phải cai\": nhóm trong thí nghiệm vẫn dùng **30 phút mỗi ngày**, và đó là mức có lợi. Cách làm cụ thể trên máy: đặt giới hạn thời gian cho từng app (iPhone: Thời gian sử dụng; Android: Sức khỏe kỹ thuật số), tắt thông báo ([mục 1](03-dung-lang-phi-suc-luc.md#entry-tat-thong-bao-khong-can-thiet-de-dien-thoai-ra-ngoai-tam)), **bỏ app khỏi màn hình chính** — chỉ riêng việc phải mở qua ô tìm kiếm đã giảm số lần mở, và với TikTok thì tắt tự động phát. Ở Việt Nam, TikTok là nơi so sánh mạnh nhất vì thuật toán đẩy đúng người \"giống mình\" — cùng tuổi, cùng quê, cùng nghề — nên cảm giác \"ai cũng hơn mình\" là do cách chọn nội dung, không phải do sự thật. Nếu công việc cần app (bán hàng, chăm khách), giữ phần tin nhắn và cắt phần bảng tin: hai phần đó tách biệt trong cùng một app.",
+      "noteHtml": "<p>Chỗ cần nói chính xác: thứ gây hại không phải &quot;đăng ảnh&quot; mà là <strong>xem cuộc sống của người khác</strong> — nên chiến lược &quot;bớt đăng bài&quot; không giải quyết gì, còn &quot;bớt lướt&quot; thì có. Cũng đừng đọc thành &quot;phải cai&quot;: nhóm trong thí nghiệm vẫn dùng <strong>30 phút mỗi ngày</strong>, và đó là mức có lợi. Cách làm cụ thể trên máy: đặt giới hạn thời gian cho từng app (iPhone: Thời gian sử dụng; Android: Sức khỏe kỹ thuật số), tắt thông báo (<a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-tat-thong-bao-khong-can-thiet-de-dien-thoai-ra-ngoai-tam\">mục 1</a>), <strong>bỏ app khỏi màn hình chính</strong> — chỉ riêng việc phải mở qua ô tìm kiếm đã giảm số lần mở, và với TikTok thì tắt tự động phát. Ở Việt Nam, TikTok là nơi so sánh mạnh nhất vì thuật toán đẩy đúng người &quot;giống mình&quot; — cùng tuổi, cùng quê, cùng nghề — nên cảm giác &quot;ai cũng hơn mình&quot; là do cách chọn nội dung, không phải do sự thật. Nếu công việc cần app (bán hàng, chăm khách), giữ phần tin nhắn và cắt phần bảng tin: hai phần đó tách biệt trong cùng một app.</p>\n"
+    },
+    {
+      "id": "entry-thay-moi-nguoi-deu-thay-minh-bi-be-mat-thi-them-chia",
+      "legacyId": "3-21",
+      "chapterNum": 3,
+      "chapterSlug": "03-dung-lang-phi-suc-luc",
+      "n": 21,
+      "title": "Khi thấy mình bị bẽ mặt, nhớ rằng người khác thường ít để ý hơn bạn nghĩ",
+      "tags": {
+        "money": "0",
+        "time": "ít",
+        "will": "ít",
+        "benefit": "vừa",
+        "lens": "triệu-chứng"
+      },
+      "grade": "A",
+      "cost": "Không tốn gì. Cái mất chỉ là cảm giác \"chắc chắn cả phòng đang nhớ chuyện đó\" — nhiều người thấy an toàn hơn khi tin như vậy.",
+      "costHtml": "Không tốn gì. Cái mất chỉ là cảm giác &quot;chắc chắn cả phòng đang nhớ chuyện đó&quot; — nhiều người thấy an toàn hơn khi tin như vậy.",
+      "plain": "Sau một lần mặc chiếc áo gây ngượng hoặc nói vụng, bạn có thể nghĩ ai cũng để ý. Nghiên cứu cho thấy người ta thường đoán số người chú ý cao hơn thực tế. Hãy nhắc mình điều đó, thay vì coi cảm giác xấu hổ là bằng chứng mọi người đang nhìn mình.",
+      "plainHtml": "Sau một lần mặc chiếc áo gây ngượng hoặc nói vụng, bạn có thể nghĩ ai cũng để ý. Nghiên cứu cho thấy người ta thường đoán số người chú ý cao hơn thực tế. Hãy nhắc mình điều đó, thay vì coi cảm giác xấu hổ là bằng chứng mọi người đang nhìn mình.",
+      "benefit": "**5** thí nghiệm cho cùng một kết quả: người ta **ước lượng quá mức** mức độ người khác để ý tới ngoại hình và lời nói của mình. Ở hai thí nghiệm đầu, người tham gia được cho mặc áo có hình đẹp hoặc hình dễ xấu hổ, rồi được hỏi **bao nhiêu người trong phòng sẽ nhớ hình trên áo** — con số họ đoán luôn **cao hơn** số người thật sự nhớ. Ở thí nghiệm thứ ba, trong một cuộc thảo luận nhóm, người tham gia **phóng đại mức nổi bật** của cả câu nói hay lẫn câu nói vụng của mình trong mắt người khác. Hai thí nghiệm cuối giải thích cơ chế: người ta **lấy trải nghiệm của chính mình làm mốc** (mình thì thấy rõ mồn một) rồi **điều chỉnh xuống nhưng không đủ** để nhìn từ phía người kia. Đây là lý do cảm giác \"ai cũng thấy\" rất thật mà vẫn sai.",
+      "benefitHtml": "<strong>5</strong> thí nghiệm cho cùng một kết quả: người ta <strong>ước lượng quá mức</strong> mức độ người khác để ý tới ngoại hình và lời nói của mình. Ở hai thí nghiệm đầu, người tham gia được cho mặc áo có hình đẹp hoặc hình dễ xấu hổ, rồi được hỏi <strong>bao nhiêu người trong phòng sẽ nhớ hình trên áo</strong> — con số họ đoán luôn <strong>cao hơn</strong> số người thật sự nhớ. Ở thí nghiệm thứ ba, trong một cuộc thảo luận nhóm, người tham gia <strong>phóng đại mức nổi bật</strong> của cả câu nói hay lẫn câu nói vụng của mình trong mắt người khác. Hai thí nghiệm cuối giải thích cơ chế: người ta <strong>lấy trải nghiệm của chính mình làm mốc</strong> (mình thì thấy rõ mồn một) rồi <strong>điều chỉnh xuống nhưng không đủ</strong> để nhìn từ phía người kia. Đây là lý do cảm giác &quot;ai cũng thấy&quot; rất thật mà vẫn sai.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Gilovich, Medvec & Savitsky (2000). The spotlight effect in social judgment: an egocentric bias in estimates of the salience of one's own actions and appearance. Journal of Personality and Social Psychology 78(2):211–222. <https://doi.org/10.1037/0022-3514.78.2.211> (PMID 10707330).",
+        "html": "Gilovich, Medvec &amp; Savitsky (2000). The spotlight effect in social judgment: an egocentric bias in estimates of the salience of one&#39;s own actions and appearance. Journal of Personality and Social Psychology 78(2):211–222. <a href=\"https://doi.org/10.1037/0022-3514.78.2.211\">https://doi.org/10.1037/0022-3514.78.2.211</a> (PMID 10707330).",
+        "urls": [
+          "https://doi.org/10.1037/0022-3514.78.2.211"
+        ]
+      },
+      "note": "Quy tắc \"chia đôi\" là **cách dùng thực tế**, không phải con số mà nghiên cứu công bố — trong bài, người ta chỉ nêu chênh lệch chứ không nói đúng gấp đôi, nên đừng trích \"khoa học bảo gấp đôi\". Cách kiểm chứng rẻ nhất và mạnh nhất: **hai ngày sau hỏi thật một người có mặt** — \"hôm đó mày có để ý không?\" — phần lớn sẽ không nhớ, và câu trả lời đó có sức nặng hơn mọi lời động viên. Một biến thể liên quan hay gặp ở Việt Nam: tin rằng người khác **đọc được** mình đang lo, đang giận, đang thất vọng (mặt mình thấy nóng ran nhưng người đối diện chỉ thấy bình thường) — nên trong công việc và gia đình, **nói ra** vẫn cần thiết, đừng chờ người khác tự hiểu. Và một giới hạn: mục này nói về **ước lượng**, không phải về hậu quả thật. Nếu lỗi của mình có người ghi lại, chụp màn hình, đăng lên mạng, hoặc ảnh hưởng tới công việc và uy tín nghề nghiệp, thì sự chú ý là **có thật** — khi đó cần xử lý bằng lời xin lỗi và cách khắc phục, không phải bằng cách tự trấn an rằng \"không ai để ý\".",
+      "noteHtml": "<p>Quy tắc &quot;chia đôi&quot; là <strong>cách dùng thực tế</strong>, không phải con số mà nghiên cứu công bố — trong bài, người ta chỉ nêu chênh lệch chứ không nói đúng gấp đôi, nên đừng trích &quot;khoa học bảo gấp đôi&quot;. Cách kiểm chứng rẻ nhất và mạnh nhất: <strong>hai ngày sau hỏi thật một người có mặt</strong> — &quot;hôm đó mày có để ý không?&quot; — phần lớn sẽ không nhớ, và câu trả lời đó có sức nặng hơn mọi lời động viên. Một biến thể liên quan hay gặp ở Việt Nam: tin rằng người khác <strong>đọc được</strong> mình đang lo, đang giận, đang thất vọng (mặt mình thấy nóng ran nhưng người đối diện chỉ thấy bình thường) — nên trong công việc và gia đình, <strong>nói ra</strong> vẫn cần thiết, đừng chờ người khác tự hiểu. Và một giới hạn: mục này nói về <strong>ước lượng</strong>, không phải về hậu quả thật. Nếu lỗi của mình có người ghi lại, chụp màn hình, đăng lên mạng, hoặc ảnh hưởng tới công việc và uy tín nghề nghiệp, thì sự chú ý là <strong>có thật</strong> — khi đó cần xử lý bằng lời xin lỗi và cách khắc phục, không phải bằng cách tự trấn an rằng &quot;không ai để ý&quot;.</p>\n"
+    },
+    {
+      "id": "entry-coi-nguoi-khac-doi-minh-phai-hoan-hao-la-trieu-chung-khong",
+      "legacyId": "3-22",
+      "chapterNum": 3,
+      "chapterSlug": "03-dung-lang-phi-suc-luc",
+      "n": 22,
+      "title": "Coi \"người khác đòi mình phải hoàn hảo\" là triệu chứng, không phải sự thật",
+      "tags": {
+        "money": "0",
+        "time": "ít",
+        "will": "có",
+        "benefit": "vừa",
+        "lens": "triệu-chứng"
+      },
+      "grade": "B",
+      "cost": "Không tốn tiền. Cái mất là cảm giác an toàn mà \"cố cho thật hoàn hảo\" mang lại — ai cũng tin rằng làm đúng mọi thứ thì sẽ không bị chê, nên bỏ niềm tin đó rất khó chịu.",
+      "costHtml": "Không tốn tiền. Cái mất là cảm giác an toàn mà &quot;cố cho thật hoàn hảo&quot; mang lại — ai cũng tin rằng làm đúng mọi thứ thì sẽ không bị chê, nên bỏ niềm tin đó rất khó chịu.",
+      "plain": "Gộp 164 mẫu với 41.641 sinh viên trong 27 năm: cảm giác \"người khác đòi mình phải hoàn hảo\" cảm giác đó tăng dần theo thời gian; trong ba kiểu cầu toàn, kiểu này tăng mạnh nhất. Cảm giác đó còn dự báo tăng ý nghĩ tự sát về sau (45 nghiên cứu, 11.747 người).",
+      "plainHtml": "Gộp 164 mẫu với 41.641 sinh viên trong 27 năm: cảm giác &quot;người khác đòi mình phải hoàn hảo&quot; cảm giác đó tăng dần theo thời gian; trong ba kiểu cầu toàn, kiểu này tăng mạnh nhất. Cảm giác đó còn dự báo tăng ý nghĩ tự sát về sau (45 nghiên cứu, 11.747 người).",
+      "benefit": "Phân tích gộp **164 mẫu** với **41.641** sinh viên Mỹ, Canada và Anh, làm bảng hỏi chuẩn từ 1989 đến 2016: cả ba kiểu cầu toàn đều **tăng theo thời gian**, và thứ tăng **mạnh nhất** là \"cầu toàn do xã hội áp đặt\" — đúng cái cảm giác *người khác đòi mình phải hoàn hảo*. Nghĩa là cảm giác bị đòi hỏi không phải bạn không phải chỉ do bạn tự nghĩ ra: nó là xu hướng chung của cả một thế hệ trong **27** năm. Về hậu quả, phân tích gộp **45** nghiên cứu với **11.747** người (sinh viên, sinh viên y, người trưởng thành trong cộng đồng và bệnh nhân tâm thần) cho thấy nhóm \"cầu toàn do xã hội áp đặt\" có liên hệ **dương, mức nhỏ đến vừa** với ý nghĩ tự sát, và quan trọng hơn: nó **dự báo tăng ý nghĩ tự sát theo thời gian**, không chỉ đi kèm ở một thời điểm. Cha mẹ hay chê trách và cha mẹ đặt kỳ vọng cao cũng có liên hệ dương với ý nghĩ tự sát.",
+      "benefitHtml": "Phân tích gộp <strong>164 mẫu</strong> với <strong>41.641</strong> sinh viên Mỹ, Canada và Anh, làm bảng hỏi chuẩn từ 1989 đến 2016: cả ba kiểu cầu toàn đều <strong>tăng theo thời gian</strong>, và thứ tăng <strong>mạnh nhất</strong> là &quot;cầu toàn do xã hội áp đặt&quot; — đúng cái cảm giác <em>người khác đòi mình phải hoàn hảo</em>. Nghĩa là cảm giác bị đòi hỏi không phải bạn không phải chỉ do bạn tự nghĩ ra: nó là xu hướng chung của cả một thế hệ trong <strong>27</strong> năm. Về hậu quả, phân tích gộp <strong>45</strong> nghiên cứu với <strong>11.747</strong> người (sinh viên, sinh viên y, người trưởng thành trong cộng đồng và bệnh nhân tâm thần) cho thấy nhóm &quot;cầu toàn do xã hội áp đặt&quot; có liên hệ <strong>dương, mức nhỏ đến vừa</strong> với ý nghĩ tự sát, và quan trọng hơn: nó <strong>dự báo tăng ý nghĩ tự sát theo thời gian</strong>, không chỉ đi kèm ở một thời điểm. Cha mẹ hay chê trách và cha mẹ đặt kỳ vọng cao cũng có liên hệ dương với ý nghĩ tự sát.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Curran & Hill (2019). Perfectionism is increasing over time: A meta-analysis of birth cohort differences from 1989 to 2016. Psychological Bulletin 145(4):410–429. <https://doi.org/10.1037/bul0000138> (PMID 29283599); Smith et al. (2018). The perniciousness of perfectionism: A meta-analytic review of the perfectionism–suicide relationship. Journal of Personality 86(3):522–542. <https://doi.org/10.1111/jopy.12333> (PMID 28734118).",
+        "html": "Curran &amp; Hill (2019). Perfectionism is increasing over time: A meta-analysis of birth cohort differences from 1989 to 2016. Psychological Bulletin 145(4):410–429. <a href=\"https://doi.org/10.1037/bul0000138\">https://doi.org/10.1037/bul0000138</a> (PMID 29283599); Smith et al. (2018). The perniciousness of perfectionism: A meta-analytic review of the perfectionism–suicide relationship. Journal of Personality 86(3):522–542. <a href=\"https://doi.org/10.1111/jopy.12333\">https://doi.org/10.1111/jopy.12333</a> (PMID 28734118).",
+        "urls": [
+          "https://doi.org/10.1037/bul0000138",
+          "https://doi.org/10.1111/jopy.12333"
+        ]
+      },
+      "note": "Thước đo ở đây là **ý nghĩ tự sát**, không phải số ca tử vong — nên đừng so mục này với các mục về sức lực hay thời gian trong chương. Điều cần nói cho đúng: nghiên cứu **không** chứng minh \"ai đó đang thật sự đòi bạn hoàn hảo\" là sai trong mọi trường hợp — có môi trường thật sự độc hại. Nhưng có một dấu hiệu phân biệt rất thực dụng: nếu tiêu chuẩn **không ai nói ra được thành lời** (\"phải tốt hơn nữa\", \"không được sai\"), và nếu đạt được rồi vẫn không thấy nhẹ, thì phần lớn áp lực đến từ bên trong mình, không phải từ câu chữ của người kia. Cách kiểm tra: hỏi thẳng người đó \"theo anh/chị thế nào là đủ?\" — nếu họ nói được một mức cụ thể, đó là kỳ vọng thật và có thể đàm phán; nếu không nói được, đó là cảm giác của mình. Ở Việt Nam, áp lực này hay đi kèm câu \"cả nhà trông vào con\" và chuyện so sánh với con nhà khác — hữu ích khi nhận ra đó là **cách nói quen miệng của người lớn**, không phải bản án về năng lực của mình. Và nếu đã có ý nghĩ tự làm hại bản thân, đừng tự xử lý bằng mục này: đi khám ([mục 18](03-dung-lang-phi-suc-luc.md#entry-tam-trang-xuong-thap-thi-lam-5-viec-re-nhat-truoc-van)).",
+      "noteHtml": "<p>Thước đo ở đây là <strong>ý nghĩ tự sát</strong>, không phải số ca tử vong — nên đừng so mục này với các mục về sức lực hay thời gian trong chương. Điều cần nói cho đúng: nghiên cứu <strong>không</strong> chứng minh &quot;ai đó đang thật sự đòi bạn hoàn hảo&quot; là sai trong mọi trường hợp — có môi trường thật sự độc hại. Nhưng có một dấu hiệu phân biệt rất thực dụng: nếu tiêu chuẩn <strong>không ai nói ra được thành lời</strong> (&quot;phải tốt hơn nữa&quot;, &quot;không được sai&quot;), và nếu đạt được rồi vẫn không thấy nhẹ, thì phần lớn áp lực đến từ bên trong mình, không phải từ câu chữ của người kia. Cách kiểm tra: hỏi thẳng người đó &quot;theo anh/chị thế nào là đủ?&quot; — nếu họ nói được một mức cụ thể, đó là kỳ vọng thật và có thể đàm phán; nếu không nói được, đó là cảm giác của mình. Ở Việt Nam, áp lực này hay đi kèm câu &quot;cả nhà trông vào con&quot; và chuyện so sánh với con nhà khác — hữu ích khi nhận ra đó là <strong>cách nói quen miệng của người lớn</strong>, không phải bản án về năng lực của mình. Và nếu đã có ý nghĩ tự làm hại bản thân, đừng tự xử lý bằng mục này: đi khám (<a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-tam-trang-xuong-thap-thi-lam-5-viec-re-nhat-truoc-van\">mục 18</a>).</p>\n"
+    },
+    {
+      "id": "entry-dang-gian-thi-dung-dam-bao-cat-hay-chay-mot-vong-de",
+      "legacyId": "3-23",
+      "chapterNum": 3,
+      "chapterSlug": "03-dung-lang-phi-suc-luc",
+      "n": 23,
+      "title": "Đang giận thì đừng đấm bao cát hay chạy một vòng để xả — làm chậm cơ thể trước",
+      "tags": {
+        "money": "0",
+        "time": "ít",
+        "will": "có",
+        "benefit": "vừa",
+        "lens": "triệu-chứng"
+      },
+      "grade": "A",
+      "cost": "Không tốn tiền, tốn 2 đến 3 phút. Cái mất là cảm giác \"xả ra cho nhẹ\" — thứ mà hầu như ai cũng thấy có tác dụng ngay lúc đó.",
+      "costHtml": "Không tốn tiền, tốn 2 đến 3 phút. Cái mất là cảm giác &quot;xả ra cho nhẹ&quot; — thứ mà hầu như ai cũng thấy có tác dụng ngay lúc đó.",
+      "plain": "Khi đang giận, thử thở chậm và làm dịu cơ thể. Nghiên cứu thấy những cách hạ kích động giúp giảm giận, còn cố xả bằng đấm bao cát hay vận động làm mình kích động hơn thì không cho thấy lợi ích tương tự.",
+      "plainHtml": "Khi đang giận, thử thở chậm và làm dịu cơ thể. Nghiên cứu thấy những cách hạ kích động giúp giảm giận, còn cố xả bằng đấm bao cát hay vận động làm mình kích động hơn thì không cho thấy lợi ích tương tự.",
+      "benefit": "Phân tích gộp **154 nghiên cứu**, **184 mẫu độc lập**, **10.189** người, chia hoạt động làm hai loại. Loại **làm cơ thể dịu xuống** — thở sâu, chánh niệm, thiền, thư giãn — **giảm cả cơn giận lẫn hành vi hung hăng** với cỡ hiệu ứng **g = −0,63** (95% CI −0,82 đến −0,43; dấu âm là chiều giảm cơn giận), và kết quả **bền** qua giới tính, chủng tộc, tuổi, văn hóa, qua cả sinh viên lẫn người đi làm, người phạm tội, người khuyết tật trí tuệ; hiệu quả như nhau dù làm một mình hay theo nhóm, dù qua app hay qua người hướng dẫn. Loại **làm tăng kích thích** — đấm bao cát, chạy bộ, đạp xe — **không có tác dụng** (g = 0,02; 95% CI −0,13 đến 0,09), tức là quanh số 0. Kết luận của nhóm tác giả rất thẳng: dữ liệu **không ủng hộ** hai lời khuyên quen thuộc là \"xả giận\" và \"đi chạy một vòng cho nguôi\".",
+      "benefitHtml": "Phân tích gộp <strong>154 nghiên cứu</strong>, <strong>184 mẫu độc lập</strong>, <strong>10.189</strong> người, chia hoạt động làm hai loại. Loại <strong>làm cơ thể dịu xuống</strong> — thở sâu, chánh niệm, thiền, thư giãn — <strong>giảm cả cơn giận lẫn hành vi hung hăng</strong> với cỡ hiệu ứng <strong>g = −0,63</strong> (95% CI −0,82 đến −0,43; dấu âm là chiều giảm cơn giận), và kết quả <strong>bền</strong> qua giới tính, chủng tộc, tuổi, văn hóa, qua cả sinh viên lẫn người đi làm, người phạm tội, người khuyết tật trí tuệ; hiệu quả như nhau dù làm một mình hay theo nhóm, dù qua app hay qua người hướng dẫn. Loại <strong>làm tăng kích thích</strong> — đấm bao cát, chạy bộ, đạp xe — <strong>không có tác dụng</strong> (g = 0,02; 95% CI −0,13 đến 0,09), tức là quanh số 0. Kết luận của nhóm tác giả rất thẳng: dữ liệu <strong>không ủng hộ</strong> hai lời khuyên quen thuộc là &quot;xả giận&quot; và &quot;đi chạy một vòng cho nguôi&quot;.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Kjærvik & Bushman (2024). A meta-analytic review of anger management activities that increase or decrease arousal: What fuels or douses rage? Clinical Psychology Review 109:102414. <https://doi.org/10.1016/j.cpr.2024.102414> (PMID 38518585).",
+        "html": "Kjærvik &amp; Bushman (2024). A meta-analytic review of anger management activities that increase or decrease arousal: What fuels or douses rage? Clinical Psychology Review 109:102414. <a href=\"https://doi.org/10.1016/j.cpr.2024.102414\">https://doi.org/10.1016/j.cpr.2024.102414</a> (PMID 38518585).",
+        "urls": [
+          "https://doi.org/10.1016/j.cpr.2024.102414"
+        ]
+      },
+      "note": "Đây là chỗ dễ hiểu sai nhất trong cả chương, nên nói cho rõ: **chạy bộ vẫn tốt cho sức khỏe** — chỉ là nó không phải cách hạ giận ngay lúc đang giận, vì nó làm cơ thể nóng thêm trong khi cơ thể đang nóng. Còn \"đấm gối cho hả\" thì tệ hơn: nó dạy cơ thể rằng giận thì đấm, và trong nhà có trẻ con thì đó là bài học trẻ sẽ bắt chước. Việc cần làm lúc đang giận, theo thứ tự rẻ nhất: **thở ra dài hơn hít vào** (ví dụ hít 4 giây, thở 6 giây) trong 2 đến 3 phút; uống nước mát; rời chỗ ([mục 17](03-dung-lang-phi-suc-luc.md#entry-dang-gian-thi-roi-cho-truoc-coi-nguoi-kia-nhu-thoi-tiet)); rửa mặt hoặc rửa bát — việc tay chân nhưng không làm tăng nhịp tim. Chạy bộ và tập nặng thì để **sau**, khi cơn đã hạ: lúc đó nó là cách tốt để giữ sức khỏe, không phải để dập lửa. Một cái bẫy văn hóa ở Việt Nam: đàn ông hay được dạy \"giận thì đi làm việc nặng cho quên\", và nhiều người chọn cách đó vì nó không cần nói ra cảm xúc — nhưng nếu việc nặng là bê, vác, đập thì nhịp tim vẫn tăng, nên chọn việc **chậm** thay vì việc **mạnh**.",
+      "noteHtml": "<p>Đây là chỗ dễ hiểu sai nhất trong cả chương, nên nói cho rõ: <strong>chạy bộ vẫn tốt cho sức khỏe</strong> — chỉ là nó không phải cách hạ giận ngay lúc đang giận, vì nó làm cơ thể nóng thêm trong khi cơ thể đang nóng. Còn &quot;đấm gối cho hả&quot; thì tệ hơn: nó dạy cơ thể rằng giận thì đấm, và trong nhà có trẻ con thì đó là bài học trẻ sẽ bắt chước. Việc cần làm lúc đang giận, theo thứ tự rẻ nhất: <strong>thở ra dài hơn hít vào</strong> (ví dụ hít 4 giây, thở 6 giây) trong 2 đến 3 phút; uống nước mát; rời chỗ (<a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-dang-gian-thi-roi-cho-truoc-coi-nguoi-kia-nhu-thoi-tiet\">mục 17</a>); rửa mặt hoặc rửa bát — việc tay chân nhưng không làm tăng nhịp tim. Chạy bộ và tập nặng thì để <strong>sau</strong>, khi cơn đã hạ: lúc đó nó là cách tốt để giữ sức khỏe, không phải để dập lửa. Một cái bẫy văn hóa ở Việt Nam: đàn ông hay được dạy &quot;giận thì đi làm việc nặng cho quên&quot;, và nhiều người chọn cách đó vì nó không cần nói ra cảm xúc — nhưng nếu việc nặng là bê, vác, đập thì nhịp tim vẫn tăng, nên chọn việc <strong>chậm</strong> thay vì việc <strong>mạnh</strong>.</p>\n"
+    },
+    {
+      "id": "entry-trong-long-dang-nang-mot-chuyen-thi-viet-ra-vai-ngay-lien",
+      "legacyId": "3-24",
+      "chapterNum": 3,
+      "chapterSlug": "03-dung-lang-phi-suc-luc",
+      "n": 24,
+      "title": "Trong lòng đang nặng một chuyện thì viết ra vài ngày liền — nhưng đừng trông vào nó để chữa bệnh",
+      "tags": {
+        "money": "0",
+        "time": "ít",
+        "will": "ít",
+        "benefit": "vừa",
+        "lens": "triệu-chứng"
+      },
+      "grade": "A",
+      "cost": "Không tốn tiền, mỗi ngày 15 đến 20 phút trong 3 đến 4 ngày. Cái khó là tìm được một chỗ riêng để viết — với nhiều người ở Việt Nam, đó mới là phần khó.",
+      "costHtml": "Không tốn tiền, mỗi ngày 15 đến 20 phút trong 3 đến 4 ngày. Cái khó là tìm được một chỗ riêng để viết — với nhiều người ở Việt Nam, đó mới là phần khó.",
+      "plain": "Gộp 146 thử nghiệm ngẫu nhiên, viết ra cảm xúc có tác dụng thật nhưng rất nhỏ, không đủ để thay điều trị. Viết 3 đến 4 ngày liền, mỗi ngày 15 đến 20 phút, và không cần cho ai đọc.",
+      "plainHtml": "Gộp 146 thử nghiệm ngẫu nhiên, viết ra cảm xúc có tác dụng thật nhưng rất nhỏ, không đủ để thay điều trị. Viết 3 đến 4 ngày liền, mỗi ngày 15 đến 20 phút, và không cần cho ai đọc.",
+      "benefit": "Phân tích gộp **146 thử nghiệm ngẫu nhiên** về việc viết ra suy nghĩ và cảm xúc về một chuyện có ý nghĩa với mình (cách làm quen gọi là \"viết biểu đạt\"): hiệu ứng trung bình **có thật và có ý nghĩa thống kê, nhưng rất nhỏ — r = 0,075**. Con số này quan trọng ở chỗ nó **chặn cả hai cực**: nó bác bỏ chuyện \"viết vài trang là khỏi\", nhưng cũng bác bỏ chuyện \"viết chẳng có ích gì\" — có, chỉ là mức nhỏ, kiểu như một việc nên làm chứ không phải một liệu pháp. Nghiên cứu cũng cho thấy hiệu quả **không giống nhau cho mọi người và mọi cách viết** (có yếu tố điều chỉnh làm kết quả mạnh hơn hoặc yếu đi), nên cách làm đúng quan trọng hơn số lần viết. Liều đã dùng trong các thử nghiệm: **15 đến 20 phút** mỗi lần, **3 đến 4 ngày** liền.",
+      "benefitHtml": "Phân tích gộp <strong>146 thử nghiệm ngẫu nhiên</strong> về việc viết ra suy nghĩ và cảm xúc về một chuyện có ý nghĩa với mình (cách làm quen gọi là &quot;viết biểu đạt&quot;): hiệu ứng trung bình <strong>có thật và có ý nghĩa thống kê, nhưng rất nhỏ — r = 0,075</strong>. Con số này quan trọng ở chỗ nó <strong>chặn cả hai cực</strong>: nó bác bỏ chuyện &quot;viết vài trang là khỏi&quot;, nhưng cũng bác bỏ chuyện &quot;viết chẳng có ích gì&quot; — có, chỉ là mức nhỏ, kiểu như một việc nên làm chứ không phải một liệu pháp. Nghiên cứu cũng cho thấy hiệu quả <strong>không giống nhau cho mọi người và mọi cách viết</strong> (có yếu tố điều chỉnh làm kết quả mạnh hơn hoặc yếu đi), nên cách làm đúng quan trọng hơn số lần viết. Liều đã dùng trong các thử nghiệm: <strong>15 đến 20 phút</strong> mỗi lần, <strong>3 đến 4 ngày</strong> liền.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Frattaroli (2006). Experimental disclosure and its moderators: A meta-analysis. Psychological Bulletin 132(6):823–865. <https://doi.org/10.1037/0033-2909.132.6.823> (PMID 17073523).",
+        "html": "Frattaroli (2006). Experimental disclosure and its moderators: A meta-analysis. Psychological Bulletin 132(6):823–865. <a href=\"https://doi.org/10.1037/0033-2909.132.6.823\">https://doi.org/10.1037/0033-2909.132.6.823</a> (PMID 17073523).",
+        "urls": [
+          "https://doi.org/10.1037/0033-2909.132.6.823"
+        ]
+      },
+      "note": "Cách làm đã dùng trong các thử nghiệm: **15 đến 20 phút mỗi lần, 3 đến 4 ngày liền**, viết **liên tục không sửa lại**, về **cảm xúc và suy nghĩ sâu nhất** của mình về chuyện đó — không phải kể lại sự việc, không phải viết cho ai đọc, không cần văn hay. Cảnh báo cần nói trước: **ngay sau khi viết có thể thấy nặng hơn**, đó là chuyện thường và không có nghĩa là làm sai; nhưng nếu thấy nặng hơn kéo dài, hoặc xuất hiện ý nghĩ tự làm hại bản thân, thì **dừng lại và đi khám** ([mục 18](03-dung-lang-phi-suc-luc.md#entry-tam-trang-xuong-thap-thi-lam-5-viec-re-nhat-truoc-van)), đừng cố viết tiếp. Ở Việt Nam, chỗ khó thường không phải nội dung mà là **sự riêng tư**: nhà đông người, điện thoại dùng chung, sổ tay có người mở. Cách xử lý thực dụng: viết trên máy tính trong một file có mật khẩu, hoặc viết giấy rồi **chụp lại rồi xé** — điều quan trọng là lúc viết phải tin rằng không ai đọc, vì nếu sợ bị đọc thì người ta sẽ viết một bản đã tự kiểm duyệt và mất luôn phần có ích. Và đừng thay việc viết riêng bằng việc **đăng lên mạng**: đăng là diễn cho người khác xem, khác hẳn về cơ chế, và có thể thành chuyện phải gánh thêm.",
+      "noteHtml": "<p>Cách làm đã dùng trong các thử nghiệm: <strong>15 đến 20 phút mỗi lần, 3 đến 4 ngày liền</strong>, viết <strong>liên tục không sửa lại</strong>, về <strong>cảm xúc và suy nghĩ sâu nhất</strong> của mình về chuyện đó — không phải kể lại sự việc, không phải viết cho ai đọc, không cần văn hay. Cảnh báo cần nói trước: <strong>ngay sau khi viết có thể thấy nặng hơn</strong>, đó là chuyện thường và không có nghĩa là làm sai; nhưng nếu thấy nặng hơn kéo dài, hoặc xuất hiện ý nghĩ tự làm hại bản thân, thì <strong>dừng lại và đi khám</strong> (<a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-tam-trang-xuong-thap-thi-lam-5-viec-re-nhat-truoc-van\">mục 18</a>), đừng cố viết tiếp. Ở Việt Nam, chỗ khó thường không phải nội dung mà là <strong>sự riêng tư</strong>: nhà đông người, điện thoại dùng chung, sổ tay có người mở. Cách xử lý thực dụng: viết trên máy tính trong một file có mật khẩu, hoặc viết giấy rồi <strong>chụp lại rồi xé</strong> — điều quan trọng là lúc viết phải tin rằng không ai đọc, vì nếu sợ bị đọc thì người ta sẽ viết một bản đã tự kiểm duyệt và mất luôn phần có ích. Và đừng thay việc viết riêng bằng việc <strong>đăng lên mạng</strong>: đăng là diễn cho người khác xem, khác hẳn về cơ chế, và có thể thành chuyện phải gánh thêm.</p>\n"
+    },
+    {
+      "id": "entry-dau-bung-kinh-thi-uong-thuoc-giam-dau-dung-chiu-dung-dau",
+      "legacyId": "3-25",
+      "chapterNum": 3,
+      "chapterSlug": "03-dung-lang-phi-suc-luc",
+      "n": 25,
+      "title": "Đau bụng kinh thì uống thuốc giảm đau, đừng chịu đựng — đau tới mức nghỉ làm nghỉ học thì đi khám",
+      "tags": {
+        "money": "ít",
+        "time": "ít",
+        "will": "ít",
+        "benefit": "lớn",
+        "lens": "triệu-chứng"
+      },
+      "grade": "A",
+      "cost": "Rất ít — một vỉ thuốc giảm đau nhóm NSAID như ibuprofen bán sẵn ở hiệu thuốc, dùng vài viên mỗi kỳ. Khám phụ khoa có bảo hiểm y tế thì phần lớn được chi trả.",
+      "costHtml": "Rất ít — một vỉ thuốc giảm đau nhóm NSAID như ibuprofen bán sẵn ở hiệu thuốc, dùng vài viên mỗi kỳ. Khám phụ khoa có bảo hiểm y tế thì phần lớn được chi trả.",
+      "plain": "Gộp 80 thử nghiệm trên 5.820 phụ nữ: thuốc giảm đau như ibuprofen rõ hơn giả dược — 18% người dùng giả dược thấy đỡ đau nhiều, so với 45% đến 53% người dùng NSAID. Và 10% phụ nữ tuổi sinh sản có lạc nội mạc tử cung, nguyên nhân hay bị bỏ sót.",
+      "plainHtml": "Gộp 80 thử nghiệm trên 5.820 phụ nữ: thuốc giảm đau như ibuprofen rõ hơn giả dược — 18% người dùng giả dược thấy đỡ đau nhiều, so với 45% đến 53% người dùng NSAID. Và 10% phụ nữ tuổi sinh sản có lạc nội mạc tử cung, nguyên nhân hay bị bỏ sót.",
+      "benefit": "Tổng quan Cochrane gộp **80 thử nghiệm ngẫu nhiên** với **5.820** phụ nữ, so 20 loại thuốc giảm đau nhóm NSAID với giả dược, với paracetamol và với nhau: so với giả dược, NSAID **có hiệu quả rõ** trong giảm đau kinh (**OR 4,37**; 95% CI 3,76–5,09; 35 thử nghiệm) — nghĩa là nếu 18% người dùng giả dược thấy đỡ đau nhiều thì **45% đến 53%** người dùng NSAID sẽ thấy vậy. Cái giá phải biết: tác dụng phụ cũng nhiều hơn (OR 1,29 cho mọi tác dụng phụ; 1,58 cho tác dụng phụ tiêu hóa; 2,74 cho tác dụng phụ thần kinh như buồn ngủ, chóng mặt) — nếu 10% người dùng giả dược có tác dụng phụ thì khoảng 11% đến 14% người dùng NSAID sẽ có. Về phía chẩn đoán: lạc nội mạc tử cung ảnh hưởng khoảng **10%** phụ nữ và trẻ em gái trong độ tuổi sinh sản trên toàn cầu (khoảng 190 triệu người), với triệu chứng đau dữ dội khi hành kinh, rong kinh, đau vùng chậu mạn tính và đau khi giao hợp — tức là trong số người đau kinh nặng có một nhóm không phải \"đau kinh bình thường\" mà là bệnh cần điều trị.",
+      "benefitHtml": "Tổng quan Cochrane gộp <strong>80 thử nghiệm ngẫu nhiên</strong> với <strong>5.820</strong> phụ nữ, so 20 loại thuốc giảm đau nhóm NSAID với giả dược, với paracetamol và với nhau: so với giả dược, NSAID <strong>có hiệu quả rõ</strong> trong giảm đau kinh (<strong>OR 4,37</strong>; 95% CI 3,76–5,09; 35 thử nghiệm) — nghĩa là nếu 18% người dùng giả dược thấy đỡ đau nhiều thì <strong>45% đến 53%</strong> người dùng NSAID sẽ thấy vậy. Cái giá phải biết: tác dụng phụ cũng nhiều hơn (OR 1,29 cho mọi tác dụng phụ; 1,58 cho tác dụng phụ tiêu hóa; 2,74 cho tác dụng phụ thần kinh như buồn ngủ, chóng mặt) — nếu 10% người dùng giả dược có tác dụng phụ thì khoảng 11% đến 14% người dùng NSAID sẽ có. Về phía chẩn đoán: lạc nội mạc tử cung ảnh hưởng khoảng <strong>10%</strong> phụ nữ và trẻ em gái trong độ tuổi sinh sản trên toàn cầu (khoảng 190 triệu người), với triệu chứng đau dữ dội khi hành kinh, rong kinh, đau vùng chậu mạn tính và đau khi giao hợp — tức là trong số người đau kinh nặng có một nhóm không phải &quot;đau kinh bình thường&quot; mà là bệnh cần điều trị.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Marjoribanks, Ayeleke, Farquhar & Proctor (2015). Nonsteroidal anti-inflammatory drugs for dysmenorrhoea. Cochrane Database of Systematic Reviews 2015(7):CD001751. <https://doi.org/10.1002/14651858.CD001751.pub3> (PMID 26224322; PMC6953236); WHO (2023). Endometriosis fact sheet <https://www.who.int/news-room/fact-sheets/detail/endometriosis>.",
+        "html": "Marjoribanks, Ayeleke, Farquhar &amp; Proctor (2015). Nonsteroidal anti-inflammatory drugs for dysmenorrhoea. Cochrane Database of Systematic Reviews 2015(7):CD001751. <a href=\"https://doi.org/10.1002/14651858.CD001751.pub3\">https://doi.org/10.1002/14651858.CD001751.pub3</a> (PMID 26224322; PMC6953236); WHO (2023). Endometriosis fact sheet <a href=\"https://www.who.int/news-room/fact-sheets/detail/endometriosis\">https://www.who.int/news-room/fact-sheets/detail/endometriosis</a>.",
+        "urls": [
+          "https://doi.org/10.1002/14651858.CD001751.pub3",
+          "https://www.who.int/news-room/fact-sheets/detail/endometriosis"
+        ]
+      },
+      "note": "Chính tổng quan Cochrane tự xếp **chất lượng bằng chứng ở mức thấp** (phần lớn vì báo cáo phương pháp kém), nên đừng đọc A thành \"chắc chắn tuyệt đối\" — nhưng hướng thì rất ổn định qua 35 thử nghiệm, và đau kinh là chuyện mà **uống thuốc đúng lúc** quan trọng hơn chọn thuốc nào: uống **ngay khi bắt đầu đau** (hoặc trước 1 đến 2 ngày nếu chu kỳ đều), đừng chờ đau lắm mới uống, vì thuốc này chặn việc sản sinh chất gây co bóp chứ không xóa cơn đau đã hình thành. Uống sau ăn để đỡ cồn cào. **Không dùng** nếu có loét hay đau dạ dày, hen nặng lên khi uống aspirin, suy thận, đang mang thai ba tháng cuối; và **không uống hai loại NSAID cùng lúc**. Niềm tin cần bỏ ở Việt Nam là \"đau kinh là chuyện đương nhiên phải chịu\" — chính vì câu đó mà nhiều người đau 10 năm mới được chẩn đoán lạc nội mạc. Bốn dấu hiệu phải đi khám phụ khoa: đau tới mức **nghỉ học, nghỉ làm**; đau **không đỡ** dù đã dùng thuốc đúng cách qua ba kỳ; đau **ngoài kỳ kinh** hoặc đau khi giao hợp, khi đi tiểu; và đang mong con mà không có thai sau một năm. Đi khám ở khoa phụ khoa bệnh viện tỉnh hoặc bệnh viện sản trung ương; chẩn đoán lạc nội mạc đôi khi cần thời gian và có khi phải nội soi, nên đừng bỏ cuộc sau một lần siêu âm bình thường.",
+      "noteHtml": "<p>Chính tổng quan Cochrane tự xếp <strong>chất lượng bằng chứng ở mức thấp</strong> (phần lớn vì báo cáo phương pháp kém), nên đừng đọc A thành &quot;chắc chắn tuyệt đối&quot; — nhưng hướng thì rất ổn định qua 35 thử nghiệm, và đau kinh là chuyện mà <strong>uống thuốc đúng lúc</strong> quan trọng hơn chọn thuốc nào: uống <strong>ngay khi bắt đầu đau</strong> (hoặc trước 1 đến 2 ngày nếu chu kỳ đều), đừng chờ đau lắm mới uống, vì thuốc này chặn việc sản sinh chất gây co bóp chứ không xóa cơn đau đã hình thành. Uống sau ăn để đỡ cồn cào. <strong>Không dùng</strong> nếu có loét hay đau dạ dày, hen nặng lên khi uống aspirin, suy thận, đang mang thai ba tháng cuối; và <strong>không uống hai loại NSAID cùng lúc</strong>. Niềm tin cần bỏ ở Việt Nam là &quot;đau kinh là chuyện đương nhiên phải chịu&quot; — chính vì câu đó mà nhiều người đau 10 năm mới được chẩn đoán lạc nội mạc. Bốn dấu hiệu phải đi khám phụ khoa: đau tới mức <strong>nghỉ học, nghỉ làm</strong>; đau <strong>không đỡ</strong> dù đã dùng thuốc đúng cách qua ba kỳ; đau <strong>ngoài kỳ kinh</strong> hoặc đau khi giao hợp, khi đi tiểu; và đang mong con mà không có thai sau một năm. Đi khám ở khoa phụ khoa bệnh viện tỉnh hoặc bệnh viện sản trung ương; chẩn đoán lạc nội mạc đôi khi cần thời gian và có khi phải nội soi, nên đừng bỏ cuộc sau một lần siêu âm bình thường.</p>\n"
+    },
+    {
+      "id": "entry-mat-ngu-keo-dai-thi-lam-tri-lieu-hanh-vi-cho-giac",
+      "legacyId": "3-26",
+      "chapterNum": 3,
+      "chapterSlug": "03-dung-lang-phi-suc-luc",
+      "n": 26,
+      "title": "Mất ngủ kéo dài thì làm trị liệu hành vi cho giấc ngủ trước, đừng uống thuốc ngủ dài hạn",
+      "tags": {
+        "money": "ít",
+        "time": "nhiều",
+        "will": "có",
+        "benefit": "lớn",
+        "lens": "thời-gian"
+      },
+      "grade": "A",
+      "cost": "Không tốn tiền thuốc, nhưng tốn công: khoảng 4 đến 8 tuần, mỗi ngày ghi nhật ký giấc ngủ và chịu cảm giác mệt trong hai tuần đầu. Đây là mục mà cái giá là **công sức**, không phải tiền.",
+      "costHtml": "Không tốn tiền thuốc, nhưng tốn công: khoảng 4 đến 8 tuần, mỗi ngày ghi nhật ký giấc ngủ và chịu cảm giác mệt trong hai tuần đầu. Đây là mục mà cái giá là <strong>công sức</strong>, không phải tiền.",
+      "plain": "Thử nghiệm trên 46 người: trị liệu hành vi đưa hiệu suất giấc ngủ từ 81,4% lên 90,1% sau 6 tháng, còn thuốc ngủ thì không khác giả dược ở phần lớn chỉ số đo. Nên nếu mất ngủ ít nhất 3 đêm mỗi tuần, kéo dài từ 3 tháng trở lên, thì làm trị liệu hành vi trước.",
+      "plainHtml": "Thử nghiệm trên 46 người: trị liệu hành vi đưa hiệu suất giấc ngủ từ 81,4% lên 90,1% sau 6 tháng, còn thuốc ngủ thì không khác giả dược ở phần lớn chỉ số đo. Nên nếu mất ngủ ít nhất 3 đêm mỗi tuần, kéo dài từ 3 tháng trở lên, thì làm trị liệu hành vi trước.",
+      "benefit": "Thử nghiệm ngẫu nhiên mù đôi có giả dược trên **46** người lớn (tuổi trung bình 60,8) bị mất ngủ mạn tính, so ba nhóm: trị liệu hành vi - nhận thức cho giấc ngủ (CBT-I), thuốc ngủ zopiclone, và giả dược. CBT-I tốt hơn zopiclone ở **3 trong 4** kết cục, cả ngắn hạn lẫn dài hạn; còn zopiclone **không khác giả dược** ở phần lớn kết cục. Hiệu suất giấc ngủ của nhóm CBT-I tăng từ **81,4%** lên **90,1%** sau **6 tháng**, trong khi nhóm thuốc đi từ 82,3% xuống 81,9%. Nhóm CBT-I còn có nhiều giấc ngủ sâu hơn và ít thức giữa đêm hơn. Định nghĩa mất ngủ mạn tính dùng trong y văn: khó vào giấc hoặc khó duy trì giấc ngủ **ít nhất 3 đêm mỗi tuần**, kéo dài **từ 3 tháng** trở lên, kèm mệt mỏi ban ngày. Hướng dẫn thực hành của Hội Y học Giấc ngủ Hoa Kỳ (2021) khuyến cáo **CBT-I là điều trị hàng đầu** cho mất ngủ mạn tính ở người lớn.",
+      "benefitHtml": "Thử nghiệm ngẫu nhiên mù đôi có giả dược trên <strong>46</strong> người lớn (tuổi trung bình 60,8) bị mất ngủ mạn tính, so ba nhóm: trị liệu hành vi - nhận thức cho giấc ngủ (CBT-I), thuốc ngủ zopiclone, và giả dược. CBT-I tốt hơn zopiclone ở <strong>3 trong 4</strong> kết cục, cả ngắn hạn lẫn dài hạn; còn zopiclone <strong>không khác giả dược</strong> ở phần lớn kết cục. Hiệu suất giấc ngủ của nhóm CBT-I tăng từ <strong>81,4%</strong> lên <strong>90,1%</strong> sau <strong>6 tháng</strong>, trong khi nhóm thuốc đi từ 82,3% xuống 81,9%. Nhóm CBT-I còn có nhiều giấc ngủ sâu hơn và ít thức giữa đêm hơn. Định nghĩa mất ngủ mạn tính dùng trong y văn: khó vào giấc hoặc khó duy trì giấc ngủ <strong>ít nhất 3 đêm mỗi tuần</strong>, kéo dài <strong>từ 3 tháng</strong> trở lên, kèm mệt mỏi ban ngày. Hướng dẫn thực hành của Hội Y học Giấc ngủ Hoa Kỳ (2021) khuyến cáo <strong>CBT-I là điều trị hàng đầu</strong> cho mất ngủ mạn tính ở người lớn.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Sivertsen et al. (2006). Cognitive behavioral therapy vs zopiclone for treatment of chronic primary insomnia in older adults: a randomized controlled trial. JAMA 295(24):2851–2858. <https://doi.org/10.1001/jama.295.24.2851> (PMID 16804151); Edinger et al. (2021). Behavioral and psychological treatments for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline. Journal of Clinical Sleep Medicine 17(2):255–262. <https://doi.org/10.5664/jcsm.8986> (PMID 33164742).",
+        "html": "Sivertsen et al. (2006). Cognitive behavioral therapy vs zopiclone for treatment of chronic primary insomnia in older adults: a randomized controlled trial. JAMA 295(24):2851–2858. <a href=\"https://doi.org/10.1001/jama.295.24.2851\">https://doi.org/10.1001/jama.295.24.2851</a> (PMID 16804151); Edinger et al. (2021). Behavioral and psychological treatments for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline. Journal of Clinical Sleep Medicine 17(2):255–262. <a href=\"https://doi.org/10.5664/jcsm.8986\">https://doi.org/10.5664/jcsm.8986</a> (PMID 33164742).",
+        "urls": [
+          "https://doi.org/10.1001/jama.295.24.2851",
+          "https://doi.org/10.5664/jcsm.8986"
+        ]
+      },
+      "note": "CBT-I không phải \"ngủ nhiều hơn\" mà là **sửa lại quan hệ giữa mình và cái giường**, gồm bốn việc chính: (1) **giữ giờ thức cố định** kể cả cuối tuần ([mục 2](03-dung-lang-phi-suc-luc.md#entry-giu-gio-thuc-co-dinh-cuoi-tuan-cung-vay)); (2) **chỉ lên giường khi buồn ngủ** và ra khỏi giường nếu nằm 20 phút không ngủ được; (3) **hạn chế thời gian trên giường** đúng bằng thời gian ngủ thật — hai tuần đầu thường mệt hơn, đây là phần khó nhất và cũng là phần hiệu quả nhất; (4) **không xem giờ** trong đêm. Điều phải nói rõ: cách làm này **ngược** với trực giác \"nằm nghỉ cho khỏe\" — nằm chờ trên giường chính là thứ làm não học rằng giường là nơi lo lắng. Ở Việt Nam, khó khăn là **ít nơi làm CBT-I bài bản**; có thể tự làm theo sách hoặc ứng dụng có hướng dẫn chuẩn, hoặc khám ở chuyên khoa tâm thần/giấc ngủ của bệnh viện lớn. Thuốc ngủ vẫn có vai trò: dùng **ngắn hạn** trong giai đoạn cấp tính, có bác sĩ kê, không tự mua dùng kéo dài — vì nhóm benzodiazepine gây lệ thuộc và làm giấc ngủ kém sâu hơn về lâu dài. Và nhớ: rượu không phải thuốc ngủ, dù nó làm dễ vào giấc; nó phá giấc ngủ nửa đêm.",
+      "noteHtml": "<p>CBT-I không phải &quot;ngủ nhiều hơn&quot; mà là <strong>sửa lại quan hệ giữa mình và cái giường</strong>, gồm bốn việc chính: (1) <strong>giữ giờ thức cố định</strong> kể cả cuối tuần (<a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-giu-gio-thuc-co-dinh-cuoi-tuan-cung-vay\">mục 2</a>); (2) <strong>chỉ lên giường khi buồn ngủ</strong> và ra khỏi giường nếu nằm 20 phút không ngủ được; (3) <strong>hạn chế thời gian trên giường</strong> đúng bằng thời gian ngủ thật — hai tuần đầu thường mệt hơn, đây là phần khó nhất và cũng là phần hiệu quả nhất; (4) <strong>không xem giờ</strong> trong đêm. Điều phải nói rõ: cách làm này <strong>ngược</strong> với trực giác &quot;nằm nghỉ cho khỏe&quot; — nằm chờ trên giường chính là thứ làm não học rằng giường là nơi lo lắng. Ở Việt Nam, khó khăn là <strong>ít nơi làm CBT-I bài bản</strong>; có thể tự làm theo sách hoặc ứng dụng có hướng dẫn chuẩn, hoặc khám ở chuyên khoa tâm thần/giấc ngủ của bệnh viện lớn. Thuốc ngủ vẫn có vai trò: dùng <strong>ngắn hạn</strong> trong giai đoạn cấp tính, có bác sĩ kê, không tự mua dùng kéo dài — vì nhóm benzodiazepine gây lệ thuộc và làm giấc ngủ kém sâu hơn về lâu dài. Và nhớ: rượu không phải thuốc ngủ, dù nó làm dễ vào giấc; nó phá giấc ngủ nửa đêm.</p>\n"
+    },
+    {
+      "id": "entry-ngay-to-co-nguoi-thay-ban-ngung-tho-khi-ngu-ban-ngay",
+      "legacyId": "3-27",
+      "chapterNum": 3,
+      "chapterSlug": "03-dung-lang-phi-suc-luc",
+      "n": 27,
+      "title": "Ngáy to, có người thấy bạn ngưng thở khi ngủ, ban ngày buồn ngủ tới mức lái xe cũng muốn ngủ — đi đo giấc ngủ",
+      "tags": {
+        "money": "nhiều",
+        "time": "nhiều",
+        "will": "có",
+        "benefit": "lớn",
+        "lens": "triệu-chứng"
+      },
+      "grade": "A",
+      "cost": "Đây là mục tốn tiền nhất chương: đo giấc ngủ ở bệnh viện là một khoản, và máy thở CPAP còn tốn hơn nhiều. Có bảo hiểm y tế thì phần khám và đo được giảm, nhưng máy thường phải tự mua.",
+      "costHtml": "Đây là mục tốn tiền nhất chương: đo giấc ngủ ở bệnh viện là một khoản, và máy thở CPAP còn tốn hơn nhiều. Có bảo hiểm y tế thì phần khám và đo được giảm, nhưng máy thường phải tự mua.",
+      "plain": "Trên thế giới có 936 triệu người 30 đến 69 tuổi bị ngưng thở khi ngủ từ nhẹ đến nặng, 425 triệu người ở mức trung bình đến nặng. Đeo máy CPAP giảm ngáy và giảm buồn ngủ rõ, nhưng thử nghiệm lớn cho thấy nó không giảm biến cố tim mạch; trung bình người ta chỉ đeo 3,3 giờ mỗi đêm.",
+      "plainHtml": "Trên thế giới có 936 triệu người 30 đến 69 tuổi bị ngưng thở khi ngủ từ nhẹ đến nặng, 425 triệu người ở mức trung bình đến nặng. Đeo máy CPAP giảm ngáy và giảm buồn ngủ rõ, nhưng thử nghiệm lớn cho thấy nó không giảm biến cố tim mạch; trung bình người ta chỉ đeo 3,3 giờ mỗi đêm.",
+      "benefit": "Ước tính toàn cầu: **936 triệu** người **30 đến 69** tuổi có ngưng thở khi ngủ mức nhẹ đến nặng, và **425 triệu** người ở mức trung bình đến nặng — phần lớn **không được chẩn đoán**. Thử nghiệm lớn nhất về đeo máy CPAP ở người ngưng thở mức trung bình đến nặng **đã có bệnh tim mạch**: chỉ số ngưng thở giảm từ **29,0** xuống **3,7** cơn mỗi giờ (tức là máy hoạt động rất tốt về mặt cơ học), nhưng sau **3,7 năm**, biến cố tim mạch xảy ra ở **17,0%** nhóm đeo máy và **15,4%** nhóm không đeo — **không khác biệt có ý nghĩa** (HR 1,10; P = 0,34). Đổi lại, đeo máy **giảm ngáy và giảm buồn ngủ ban ngày rõ rệt**, cải thiện chất lượng sống và tâm trạng. Chi tiết quan trọng nằm ở chỗ khác: thời gian đeo trung bình chỉ **3,3 giờ mỗi đêm**, dưới ngưỡng mà giới chuyên môn coi là dùng đủ.",
+      "benefitHtml": "Ước tính toàn cầu: <strong>936 triệu</strong> người <strong>30 đến 69</strong> tuổi có ngưng thở khi ngủ mức nhẹ đến nặng, và <strong>425 triệu</strong> người ở mức trung bình đến nặng — phần lớn <strong>không được chẩn đoán</strong>. Thử nghiệm lớn nhất về đeo máy CPAP ở người ngưng thở mức trung bình đến nặng <strong>đã có bệnh tim mạch</strong>: chỉ số ngưng thở giảm từ <strong>29,0</strong> xuống <strong>3,7</strong> cơn mỗi giờ (tức là máy hoạt động rất tốt về mặt cơ học), nhưng sau <strong>3,7 năm</strong>, biến cố tim mạch xảy ra ở <strong>17,0%</strong> nhóm đeo máy và <strong>15,4%</strong> nhóm không đeo — <strong>không khác biệt có ý nghĩa</strong> (HR 1,10; P = 0,34). Đổi lại, đeo máy <strong>giảm ngáy và giảm buồn ngủ ban ngày rõ rệt</strong>, cải thiện chất lượng sống và tâm trạng. Chi tiết quan trọng nằm ở chỗ khác: thời gian đeo trung bình chỉ <strong>3,3 giờ mỗi đêm</strong>, dưới ngưỡng mà giới chuyên môn coi là dùng đủ.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Benjafield et al. (2019). Estimation of the global prevalence and burden of obstructive sleep apnoea: a literature-based analysis. The Lancet Respiratory Medicine 7(8):687–698. <https://doi.org/10.1016/S2213-2600(19)30198-5> (PMID 31300334); McEvoy et al. (2016). CPAP for Prevention of Cardiovascular Events in Obstructive Sleep Apnea. New England Journal of Medicine 375(10):919–931. <https://doi.org/10.1056/NEJMoa1606599> (PMID 27571048).",
+        "html": "Benjafield et al. (2019). Estimation of the global prevalence and burden of obstructive sleep apnoea: a literature-based analysis. The Lancet Respiratory Medicine 7(8):687–698. <a href=\"https://doi.org/10.1016/S2213-2600(19)30198-5\">https://doi.org/10.1016/S2213-2600(19)30198-5</a> (PMID 31300334); McEvoy et al. (2016). CPAP for Prevention of Cardiovascular Events in Obstructive Sleep Apnea. New England Journal of Medicine 375(10):919–931. <a href=\"https://doi.org/10.1056/NEJMoa1606599\">https://doi.org/10.1056/NEJMoa1606599</a> (PMID 27571048).",
+        "urls": [
+          "https://doi.org/10.1016/S2213-2600(19)30198-5",
+          "https://doi.org/10.1056/NEJMoa1606599"
+        ]
+      },
+      "note": "Phải nói cho đúng cả hai chiều, vì mục này dễ bị thổi phồng lẫn bị xem nhẹ. Chiều thứ nhất: **CPAP không phải thuốc trường sinh** — trong thử nghiệm trên, nó không giảm biến cố tim mạch ở người đã có bệnh tim. Chiều thứ hai: thử nghiệm đó chủ yếu gồm **người ít buồn ngủ ban ngày** và **chỉ đeo 3,3 giờ mỗi đêm**, nên nó không nói gì về người buồn ngủ nhiều, và không nói gì về tác dụng của việc đeo đủ giờ. Lý do rõ ràng nhất để đi khám không phải \"sợ tim\" mà là **buồn ngủ ban ngày** — thứ làm tăng nguy cơ tai nạn giao thông và làm hỏng cả ngày làm việc. Bốn dấu hiệu nên đi đo giấc ngủ: **ngáy to** tới mức người khác phải sang phòng khác; **có người thấy bạn ngưng thở** rồi thở lại giật mình; **thức dậy khô miệng, đau đầu**, đi tiểu đêm nhiều lần; và **buồn ngủ ban ngày** tới mức ngồi họp, xem phim hay **lái xe** cũng ngủ gật. Ở Việt Nam, đa ký giấc ngủ làm được ở một số bệnh viện hô hấp, tâm thần và bệnh viện đại học y; chỉ số cần nhớ là **AHI** (số cơn ngưng thở mỗi giờ): từ 5 là nhẹ, từ 15 là trung bình, từ 30 là nặng. Nếu chưa đeo được CPAP: **giảm cân** là việc có hiệu quả thật, **không uống rượu buổi tối**, **không dùng thuốc an thần, thuốc ngủ trước giờ đi ngủ**, và ngủ **nằm nghiêng** (có thể may một túi nhỏ gắn quả bóng sau lưng áo để không nằm ngửa). Và một điều không chờ được: nếu đang **buồn ngủ khi lái xe**, hãy ngừng lái đường dài cho tới khi được điều trị — đó là việc nguy hiểm nhất trong mục này, nguy hiểm hơn cả chuyện ngưng thở.",
+      "noteHtml": "<p>Phải nói cho đúng cả hai chiều, vì mục này dễ bị thổi phồng lẫn bị xem nhẹ. Chiều thứ nhất: <strong>CPAP không phải thuốc trường sinh</strong> — trong thử nghiệm trên, nó không giảm biến cố tim mạch ở người đã có bệnh tim. Chiều thứ hai: thử nghiệm đó chủ yếu gồm <strong>người ít buồn ngủ ban ngày</strong> và <strong>chỉ đeo 3,3 giờ mỗi đêm</strong>, nên nó không nói gì về người buồn ngủ nhiều, và không nói gì về tác dụng của việc đeo đủ giờ. Lý do rõ ràng nhất để đi khám không phải &quot;sợ tim&quot; mà là <strong>buồn ngủ ban ngày</strong> — thứ làm tăng nguy cơ tai nạn giao thông và làm hỏng cả ngày làm việc. Bốn dấu hiệu nên đi đo giấc ngủ: <strong>ngáy to</strong> tới mức người khác phải sang phòng khác; <strong>có người thấy bạn ngưng thở</strong> rồi thở lại giật mình; <strong>thức dậy khô miệng, đau đầu</strong>, đi tiểu đêm nhiều lần; và <strong>buồn ngủ ban ngày</strong> tới mức ngồi họp, xem phim hay <strong>lái xe</strong> cũng ngủ gật. Ở Việt Nam, đa ký giấc ngủ làm được ở một số bệnh viện hô hấp, tâm thần và bệnh viện đại học y; chỉ số cần nhớ là <strong>AHI</strong> (số cơn ngưng thở mỗi giờ): từ 5 là nhẹ, từ 15 là trung bình, từ 30 là nặng. Nếu chưa đeo được CPAP: <strong>giảm cân</strong> là việc có hiệu quả thật, <strong>không uống rượu buổi tối</strong>, <strong>không dùng thuốc an thần, thuốc ngủ trước giờ đi ngủ</strong>, và ngủ <strong>nằm nghiêng</strong> (có thể may một túi nhỏ gắn quả bóng sau lưng áo để không nằm ngửa). Và một điều không chờ được: nếu đang <strong>buồn ngủ khi lái xe</strong>, hãy ngừng lái đường dài cho tới khi được điều trị — đó là việc nguy hiểm nhất trong mục này, nguy hiểm hơn cả chuyện ngưng thở.</p>\n"
+    }
+  ]
+}

@@ -1,0 +1,377 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import EntryArticle from '@/components/EntryArticle.astro';
+import chapters from '@/data/chapters.json';
+import pillars from '@/data/pillars.json';
+import editorial from '@/data/editorial.json';
+import { withBase } from '@/lib/paths';
+import { prepareHtml } from '@/lib/render';
+
+export function getStaticPaths() {
+  return chapters.map((chapter, idx) => ({
+    params: { slug: chapter.slug },
+    props: {
+      chapter,
+      prevChapter: idx > 0 ? chapters[idx - 1] : null,
+      nextChapter: idx < chapters.length - 1 ? chapters[idx + 1] : null,
+    },
+  }));
+}
+
+const { chapter, prevChapter, nextChapter } = Astro.props;
+const chapterEd = (editorial.chapters as Record<string, { pillarId: string; deck: string; highlights: string[]; quickWinIds: string[] }>)[chapter.slug];
+const pillar = pillars.find((p) => p.id === chapterEd?.pillarId) || pillars[0];
+---
+
+<BaseLayout
+  title={`Chương ${chapter.num}: ${chapter.title} · Sống Đáng Giá`}
+  description={chapterEd?.deck || `${chapter.title} — ${chapter.entriesCount} lời khuyên có dẫn chứng khoa học.`}
+  showProgressBar={true}
+>
+  <div class="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-12">
+    <nav aria-label="Breadcrumb" class="mb-6 flex flex-wrap items-center gap-2 text-xs text-[var(--ink-muted)]">
+      <a href={withBase('/')} class="hover:text-[var(--ink)] no-underline">Trang chủ</a>
+      <span aria-hidden="true">/</span>
+      <a href={withBase(`/#${pillar.id}`)} class="hover:text-[var(--ink)] no-underline">{pillar.name}</a>
+      <span aria-hidden="true">/</span>
+      <span class="text-[var(--ink-secondary)]">Chương {chapter.num}</span>
+    </nav>
+
+    <div class="grid gap-10 lg:grid-cols-12 items-start">
+      <!-- Sticky Desktop TOC -->
+      <aside class="hidden lg:block lg:col-span-3 lg:sticky lg:top-20 space-y-4">
+        <div class="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4">
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span class="text-xs font-semibold text-[var(--ink)]">Mục lục chương {chapter.num}</span>
+            <span id="ch-progress-badge" class="font-mono-num text-[11px] text-[var(--accent)]">0/{chapter.entriesCount}</span>
+          </div>
+          <ul class="space-y-1.5 text-xs text-[var(--ink-secondary)] max-h-[64vh] overflow-y-auto pr-1">
+            {chapter.entries.map((e) => (
+              <li>
+                <a
+                  href={`#${e.id}`}
+                  data-toc-entry={e.id}
+                  class="flex items-baseline gap-1.5 rounded px-1.5 py-1 leading-snug no-underline hover:bg-[var(--surface-muted)] hover:text-[var(--ink)] transition-colors"
+                >
+                  <span class="font-mono-num text-[10px] text-[var(--ink-muted)] shrink-0">{e.n}.</span>
+                  <span class="line-clamp-2">{e.title}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </aside>
+
+      <!-- Main Reading Column -->
+      <div class="lg:col-span-9 min-w-0">
+        <header class="max-w-[66ch] border-b border-[var(--border)] pb-8">
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
+            <div class="flex flex-wrap items-center gap-2 text-xs font-mono-num text-[var(--ink-muted)]">
+              <span class="rounded bg-[var(--accent-soft)] px-2 py-0.5 font-semibold text-[var(--accent)]">
+                Chương {String(chapter.num).padStart(2, '0')}
+              </span>
+              <span>{chapter.entriesCount} mục</span>
+              <span>·</span>
+              <span>~{chapter.readingMinutes} phút đọc</span>
+              <span>·</span>
+              <span>Hạng A: {chapter.gradeCounts.A}</span>
+            </div>
+
+            <div class="flex items-center gap-1 rounded-lg border border-[var(--border)] bg-[var(--surface)] p-0.5 text-xs" role="group" aria-label="Cỡ chữ đọc">
+              <button type="button" data-font-btn="sm" class="rounded px-2 py-1 text-[var(--ink-secondary)] hover:text-[var(--ink)] cursor-pointer">A-</button>
+              <button type="button" data-font-btn="md" class="rounded px-2 py-1 text-[var(--ink-secondary)] hover:text-[var(--ink)] cursor-pointer">A</button>
+              <button type="button" data-font-btn="lg" class="rounded px-2 py-1 text-[var(--ink-secondary)] hover:text-[var(--ink)] cursor-pointer">A+</button>
+            </div>
+          </div>
+
+          <h1 class="font-display text-3xl sm:text-5xl font-semibold tracking-tight text-[var(--ink)] leading-[1.12] text-balance">
+            {chapter.title}
+          </h1>
+
+          {chapterEd?.deck && (
+            <p class="mt-4 text-lg text-[var(--ink-secondary)] leading-relaxed">
+              {chapterEd.deck}
+            </p>
+          )}
+
+          {chapterEd?.highlights && chapterEd.highlights.length > 0 && (
+            <div class="mt-6 rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 sm:p-5">
+              <p class="text-xs font-semibold text-[var(--ink)] mb-2.5">Ba điểm đáng nhớ trong chương</p>
+              <ul class="space-y-1.5 text-sm text-[var(--ink-secondary)] list-disc pl-4">
+                {chapterEd.highlights.map((item) => (
+                  <li>{item}</li>
+                ))}
+              </ul>
+            </div>
+          )}
+
+          {chapter.introHtml && (
+            <div class="reading-prose mt-6 text-[var(--ink-secondary)] space-y-3 text-[0.96em]" set:html={prepareHtml(chapter.introHtml)} />
+          )}
+
+          {chapter.groupsHtml && chapter.groupsHtml.length > 0 && (
+            <details class="mt-5 rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4">
+              <summary class="cursor-pointer text-xs font-semibold text-[var(--ink)]">
+                Tóm tắt các nhóm chủ đề trong chương ({chapter.entriesCount} mục)
+              </summary>
+              <div class="mt-3 space-y-2 border-t border-[var(--border)] pt-3 text-xs leading-relaxed text-[var(--ink-secondary)]">
+                {chapter.groupsHtml.map((gHtml) => (
+                  <p set:html={prepareHtml(gHtml)} />
+                ))}
+              </div>
+            </details>
+          )}
+        </header>
+
+        <!-- Mobile TOC + Filter Toolbar -->
+        <div class="sticky top-14 z-30 -mx-4 px-4 py-3 sm:mx-0 sm:px-0 bg-[color-mix(in_srgb,var(--bg)_94%,transparent)] backdrop-blur-md border-b border-[var(--border)] max-w-[66ch]">
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" data-filter-btn="all" class="ch-filter-btn rounded-lg px-3 py-1.5 text-xs font-medium bg-[var(--accent)] text-[var(--accent-ink)] cursor-pointer">
+              Tất cả ({chapter.entriesCount})
+            </button>
+            <button type="button" data-filter-btn="gradeA" class="ch-filter-btn rounded-lg px-3 py-1.5 text-xs font-medium border border-[var(--border-strong)] bg-[var(--surface)] text-[var(--ink-secondary)] hover:border-[var(--accent)] cursor-pointer">
+              Hạng A ({chapter.gradeCounts.A})
+            </button>
+            <button type="button" data-filter-btn="free" class="ch-filter-btn rounded-lg px-3 py-1.5 text-xs font-medium border border-[var(--border-strong)] bg-[var(--surface)] text-[var(--ink-secondary)] hover:border-[var(--accent)] cursor-pointer">
+              0 đồng ({chapter.freeCount})
+            </button>
+            <button type="button" data-filter-btn="easy" class="ch-filter-btn rounded-lg px-3 py-1.5 text-xs font-medium border border-[var(--border-strong)] bg-[var(--surface)] text-[var(--ink-secondary)] hover:border-[var(--accent)] cursor-pointer">
+              Ít cần ý chí
+            </button>
+            <button type="button" data-filter-btn="todo" class="ch-filter-btn rounded-lg px-3 py-1.5 text-xs font-medium border border-[var(--border-strong)] bg-[var(--surface)] text-[var(--ink-secondary)] hover:border-[var(--accent)] cursor-pointer">
+              Chưa áp dụng
+            </button>
+
+            <button
+              type="button"
+              id="mobile-toc-toggle"
+              class="lg:hidden ml-auto rounded-lg border border-[var(--border-strong)] bg-[var(--surface)] px-2.5 py-1.5 text-xs font-medium text-[var(--ink)] cursor-pointer"
+            >
+              Mục lục ({chapter.entriesCount})
+            </button>
+          </div>
+          <p id="filter-status-line" class="mt-1.5 font-mono-num text-[11px] text-[var(--ink-muted)] hidden"></p>
+        </div>
+
+        <!-- Mobile TOC Drawer -->
+        <div id="mobile-toc-drawer" hidden class="lg:hidden mt-3 max-w-[66ch] rounded-xl border border-[var(--border-strong)] bg-[var(--surface)] p-4">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-semibold text-[var(--ink)]">Chuyển nhanh đến mục</span>
+            <button type="button" id="mobile-toc-close" class="text-xs text-[var(--ink-muted)] underline cursor-pointer">Đóng</button>
+          </div>
+          <ul class="max-h-64 overflow-y-auto space-y-1 text-xs text-[var(--ink-secondary)]">
+            {chapter.entries.map((e) => (
+              <li>
+                <a href={`#${e.id}`} data-mobile-toc-link class="block py-1 no-underline hover:text-[var(--accent)]">
+                  <span class="font-mono-num text-[var(--ink-muted)] mr-1">{e.n}.</span> {e.title}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <!-- Entries -->
+        <div id="chapter-entries-list" class="max-w-[66ch]">
+          {chapter.entries.map((entry) => (
+            <EntryArticle entry={entry} />
+          ))}
+        </div>
+
+        <div id="filter-empty-state" hidden class="max-w-[66ch] py-12 text-center border-b border-[var(--border)]">
+          <p class="text-sm text-[var(--ink-secondary)]">Không có mục nào khớp với bộ lọc hiện tại trong chương này.</p>
+          <button type="button" id="reset-filter-btn" class="mt-3 rounded-lg bg-[var(--accent)] px-3.5 py-2 text-xs font-medium text-[var(--accent-ink)] cursor-pointer">
+            Hiện lại toàn bộ chương
+          </button>
+        </div>
+
+        <!-- Prev / Next Chapter -->
+        <nav aria-label="Chuyển chương" class="mt-12 max-w-[66ch] grid gap-4 sm:grid-cols-2">
+          {prevChapter ? (
+            <a
+              href={withBase(`/chuong/${prevChapter.slug}`)}
+              class="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 no-underline hover:border-[var(--accent)] transition-colors"
+            >
+              <span class="font-mono-num text-xs text-[var(--ink-muted)]">Chương trước · {prevChapter.num}</span>
+              <p class="mt-1 font-medium text-sm text-[var(--ink)]">{prevChapter.title}</p>
+            </a>
+          ) : (
+            <div></div>
+          )}
+
+          {nextChapter && (
+            <a
+              href={withBase(`/chuong/${nextChapter.slug}`)}
+              class="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 text-right no-underline hover:border-[var(--accent)] transition-colors"
+            >
+              <span class="font-mono-num text-xs text-[var(--ink-muted)]">Chương tiếp theo · {nextChapter.num}</span>
+              <p class="mt-1 font-medium text-sm text-[var(--ink)]">{nextChapter.title}</p>
+            </a>
+          )}
+        </nav>
+      </div>
+    </div>
+  </div>
+</BaseLayout>
+
+<script>
+  import { FONT_KEY, getStoredProgress, toggleEntryProgress, type FontSizeMode } from '@/lib/storage';
+
+  function initChapterPage() {
+    const cards = Array.from(document.querySelectorAll<HTMLElement>('[data-entry-card]'));
+    if (cards.length === 0) return;
+
+    let activeFilter = 'all';
+
+    function syncFontButtons() {
+      const cur = (document.documentElement.getAttribute('data-font-size') as FontSizeMode) || 'md';
+      document.querySelectorAll<HTMLButtonElement>('[data-font-btn]').forEach((btn) => {
+        const act = btn.dataset.fontBtn === cur;
+        btn.className = `rounded px-2 py-1 cursor-pointer transition-colors ${
+          act ? 'bg-[var(--accent)] text-[var(--accent-ink)] font-semibold' : 'text-[var(--ink-secondary)] hover:text-[var(--ink)]'
+        }`;
+      });
+    }
+
+    syncFontButtons();
+    document.querySelectorAll<HTMLButtonElement>('[data-font-btn]').forEach((btn) => {
+      btn.onclick = () => {
+        const size = btn.dataset.fontBtn as FontSizeMode;
+        if (!size) return;
+        document.documentElement.setAttribute('data-font-size', size);
+        try {
+          localStorage.setItem(FONT_KEY, size);
+        } catch {}
+        syncFontButtons();
+      };
+    });
+
+    function syncProgressUI() {
+      const progress = getStoredProgress();
+      let doneInChapter = 0;
+
+      cards.forEach((card) => {
+        const id = card.dataset.entryId || '';
+        const isDone = Boolean(progress[id]);
+        if (isDone) doneInChapter += 1;
+
+        const btn = card.querySelector<HTMLButtonElement>('[data-toggle-done]');
+        const label = card.querySelector<HTMLElement>('[data-done-label]');
+        if (btn && label) {
+          btn.setAttribute('aria-pressed', String(isDone));
+          if (isDone) {
+            btn.className =
+              'inline-flex items-center gap-1.5 rounded-lg border border-[var(--grade-a)] bg-[var(--grade-a-bg)] px-2.5 py-1 text-xs font-semibold text-[var(--grade-a)] cursor-pointer transition-colors';
+            label.textContent = 'Đã làm';
+          } else {
+            btn.className =
+              'inline-flex items-center gap-1.5 rounded-lg border border-[var(--border-strong)] bg-[var(--surface)] px-2.5 py-1 text-xs font-medium text-[var(--ink-secondary)] hover:border-[var(--accent)] hover:text-[var(--accent)] cursor-pointer transition-colors';
+            label.textContent = 'Đã áp dụng';
+          }
+        }
+      });
+
+      const badge = document.getElementById('ch-progress-badge');
+      if (badge) badge.textContent = `${doneInChapter}/${cards.length}`;
+    }
+
+    function applyFilter(filterName: string) {
+      activeFilter = filterName;
+      const progress = getStoredProgress();
+      let visibleCount = 0;
+
+      cards.forEach((card) => {
+        const id = card.dataset.entryId || '';
+        const grade = card.dataset.grade || '';
+        const money = card.dataset.money || '';
+        const will = card.dataset.will || '';
+
+        let show = true;
+        if (filterName === 'gradeA') show = grade === 'A';
+        else if (filterName === 'free') show = money === '0';
+        else if (filterName === 'easy') show = will === 'không';
+        else if (filterName === 'todo') show = !progress[id];
+
+        card.hidden = !show;
+        if (show) visibleCount += 1;
+      });
+
+      document.querySelectorAll<HTMLButtonElement>('[data-filter-btn]').forEach((btn) => {
+        const isAct = btn.dataset.filterBtn === filterName;
+        btn.className = `ch-filter-btn rounded-lg px-3 py-1.5 text-xs font-medium cursor-pointer transition-colors ${
+          isAct
+            ? 'bg-[var(--accent)] text-[var(--accent-ink)]'
+            : 'border border-[var(--border-strong)] bg-[var(--surface)] text-[var(--ink-secondary)] hover:border-[var(--accent)]'
+        }`;
+      });
+
+      const statusLine = document.getElementById('filter-status-line');
+      if (statusLine) {
+        if (filterName === 'all') {
+          statusLine.classList.add('hidden');
+        } else {
+          statusLine.classList.remove('hidden');
+          statusLine.textContent = `Đang hiển thị ${visibleCount} / ${cards.length} mục`;
+        }
+      }
+
+      const emptyEl = document.getElementById('filter-empty-state');
+      if (emptyEl) emptyEl.hidden = visibleCount > 0;
+    }
+
+    document.querySelectorAll<HTMLButtonElement>('[data-toggle-done]').forEach((btn) => {
+      btn.onclick = () => {
+        const id = btn.dataset.toggleDone;
+        if (!id) return;
+        toggleEntryProgress(id);
+        syncProgressUI();
+        if (activeFilter === 'todo') applyFilter('todo');
+      };
+    });
+
+    document.querySelectorAll<HTMLButtonElement>('[data-copy-link]').forEach((btn) => {
+      btn.onclick = async () => {
+        const id = btn.dataset.copyLink;
+        if (!id) return;
+        const url = `${window.location.origin}${window.location.pathname}#${id}`;
+        try {
+          await navigator.clipboard.writeText(url);
+          btn.title = 'Đã sao chép liên kết!';
+          btn.classList.add('text-[var(--accent)]');
+          setTimeout(() => {
+            btn.title = 'Sao chép liên kết mục này';
+            btn.classList.remove('text-[var(--accent)]');
+          }, 1600);
+        } catch {}
+      };
+    });
+
+    document.querySelectorAll<HTMLButtonElement>('[data-filter-btn]').forEach((btn) => {
+      btn.onclick = () => applyFilter(btn.dataset.filterBtn || 'all');
+    });
+
+    const resetBtn = document.getElementById('reset-filter-btn');
+    if (resetBtn) resetBtn.onclick = () => applyFilter('all');
+
+    const drawer = document.getElementById('mobile-toc-drawer');
+    const toggleDrawer = document.getElementById('mobile-toc-toggle');
+    const closeDrawer = document.getElementById('mobile-toc-close');
+    if (drawer && toggleDrawer && closeDrawer) {
+      toggleDrawer.onclick = () => {
+        drawer.hidden = !drawer.hidden;
+      };
+      closeDrawer.onclick = () => {
+        drawer.hidden = true;
+      };
+      drawer.querySelectorAll('[data-mobile-toc-link]').forEach((a) => {
+        a.addEventListener('click', () => {
+          drawer.hidden = true;
+        });
+      });
+    }
+
+    syncProgressUI();
+    applyFilter('all');
+  }
+
+  document.addEventListener('astro:page-load', initChapterPage);
+</script>

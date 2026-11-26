@@ -1,0 +1,140 @@
+{
+  "chapters": [
+    {
+      "num": 31,
+      "pillarId": "nang-luong-thoi-gian",
+      "deck": "Nắm rõ ngưỡng tuổi, thủ tục và quyền lợi theo văn bản luật Việt Nam cho những ngã rẽ quan trọng sau tuổi 18.",
+      "highlights": [
+        "Tuổi đăng ký nghĩa vụ quân sự là 17, gọi nhập ngũ từ 18 đến hết 25.",
+        "Vào biên chế nhà nước qua thi, xét tuyển; không có suất chờ đủ năm tự vào.",
+        "Bằng tại chức do cơ sở được phép cấp có giá trị pháp lý ngang bằng chính quy."
+      ],
+      "quickWinIds": [
+        "entry-bay-con-duong-sau-tuoi-18-moi-duong-co-mot-nguong-tuoi",
+        "entry-vao-khu-vuc-nha-nuoc-co-bon-cua-va-khong-co-cua"
+      ]
+    },
+    {
+      "num": 32,
+      "pillarId": "phap-luat-an-toan",
+      "deck": "Những quy định then chốt cần kiểm trước khi đóng tiền du học và trong thời gian giữ tư cách cư trú tại nước ngoài.",
+      "highlights": [
+        "Hỏi số giấy phép tư vấn du học và giữ chứng từ chuyển tiền qua ngân hàng.",
+        "Làm thêm quá giờ quy định ở Mỹ, Canada, Anh hay Úc đều vi phạm điều kiện visa.",
+        "Ở Mỹ, đổi chỗ ở phải báo cơ quan di trú trong vòng 10 ngày."
+      ],
+      "quickWinIds": [
+        "entry-my-doi-cho-o-thi-bao-co-quan-di-tru-trong-10",
+        "entry-truoc-khi-dong-tien-hoi-so-giay-phep-tu-van-du-hoc"
+      ]
+    },
+    {
+      "num": 33,
+      "pillarId": "khan-cap-bien-co",
+      "deck": "Hướng dẫn cấp cứu, bảo vệ người chăm sóc và thủ tục giấy tờ quyền lợi cho người sau khi bị khuyết tật.",
+      "highlights": [
+        "Tổn thương tủy sống đột ngột đau đầu, vã mồ hôi: cho ngồi dậy, gọi 115 ngay.",
+        "Theo dõi sát nguy cơ tự tử trong mười năm đầu sau tổn thương tủy sống.",
+        "Giấy xác nhận khuyết tật do xã cấp, nhưng từng quyền lợi trợ cấp phải xin riêng."
+      ],
+      "quickWinIds": [
+        "entry-nhung-nam-dau-sau-ton-thuong-tuy-song-la-quang-nguy-hiem",
+        "entry-ton-thuong-tuy-song-ma-dot-ngot-dau-dau-du-doi-va"
+      ]
+    },
+    {
+      "num": 34,
+      "pillarId": "suc-khoe-tuoi-tho",
+      "deck": "Cách nhận diện hoạt chất trùng lặp, dùng thuốc hạ sốt an toàn và tránh tai biến thuốc không cần đơn ngay tại nhà.",
+      "highlights": [
+        "Đọc kỹ thành phần trước khi uống để tránh cộng dồn hai hộp thuốc cùng chứa paracetamol.",
+        "Không dùng aspirin, nimesulide hay metamizole hạ sốt cho trẻ; đong sirô bằng ống có trong hộp.",
+        "Cảm thường không cần kháng sinh, và kháng sinh chỉ được bán lẻ khi có đơn thuốc."
+      ],
+      "quickWinIds": [
+        "entry-nguoi-tren-60-tuoi-tung-xuat-huyet-da-day-dang-uong-thuoc",
+        "entry-cam-thuong-khong-can-khang-sinh-va-khang-sinh-chi-duoc-ban"
+      ]
+    },
+    {
+      "num": 35,
+      "pillarId": "khan-cap-bien-co",
+      "deck": "Việc cần làm trong vài phút quyết định khi đối mặt bão, ngập điện, sạt lở, sốt xuất huyết và cúm gia cầm.",
+      "highlights": [
+        "Khi nước sắp vào nhà, rút phích cắm và cúp cầu dao tổng, tránh xa cột điện.",
+        "Sốt xuất huyết hết sốt ở ngày 3 đến 7 vẫn có thể vào giai đoạn nguy kịch.",
+        "Mỗi tuần thau rửa, đậy kín vật chứa nước đọng để muỗi vằn không có chỗ đẻ."
+      ],
+      "quickWinIds": [
+        "entry-sot-xuat-huyet-het-sot-o-ngay-3-den-7-chua-phai",
+        "entry-nha-hoac-duong-ngap-nuoc-rut-phich-cup-cau-dao-tong-tranh"
+      ]
+    },
+    {
+      "num": 36,
+      "pillarId": "khan-cap-bien-co",
+      "deck": "Những quy định mới về hạng bằng lái, trừ 12 điểm, chở người và mức phạt tiền người đi xe máy hay nhầm.",
+      "highlights": [
+        "Bằng lái có 12 điểm và không bị xóa điểm trừ khi đổi hoặc cấp lại.",
+        "Chạy lên vỉa hè, đi ngược chiều, vượt đèn đỏ bị phạt 4 đến 6 triệu đồng.",
+        "Bằng A1 mới và A1 cấp trước 01/01/2025 có giới hạn dung tích xe khác nhau."
+      ],
+      "quickWinIds": [
+        "entry-chay-len-via-he-di-nguoc-chieu-duong-mot-chieu-vuot-den",
+        "entry-xe-may-chi-duoc-cho-mot-nguoi-cho-hai-nguoi-khi-do"
+      ]
+    }
+  ],
+  "essays": [
+    {
+      "slug": "phap-luat-viet-nam",
+      "deck": "Hướng dẫn cách tra cứu quy định pháp luật Việt Nam theo tình huống thực tế và đối chiếu văn bản còn hiệu lực.",
+      "tag": "Pháp luật VN"
+    },
+    {
+      "slug": "bi-sa-thai-lam-gi-truoc",
+      "deck": "Danh sách việc cần làm theo từng mốc thời gian khi bị sa thải, kèm đối chiếu Bộ luật Lao động Việt Nam.",
+      "tag": "Tài chính & Việc làm"
+    },
+    {
+      "slug": "do-khan-cap-trong-nha",
+      "deck": "Danh mục vật tư khẩn cấp cần dự trữ trong nhà, cách bố trí bộ phòng cháy, túi sơ cứu và lịch kiểm tra.",
+      "tag": "An toàn khẩn cấp"
+    },
+    {
+      "slug": "dong-ho-sinh-hoc-va-ca-dem",
+      "deck": "Giải thích cơ chế đồng hồ sinh học trong não, lý do làm ca đêm gây lệch nhịp và cách dời bữa ăn giảm hại.",
+      "tag": "Sức khỏe"
+    },
+    {
+      "slug": "gap-nguoi-la-gap-nan-co-nen-dung",
+      "deck": "Phân tích các chi phí, rủi ro pháp lý và những việc cần làm để tự bảo vệ khi dừng lại giúp người gặp nạn.",
+      "tag": "An toàn khẩn cấp"
+    },
+    {
+      "slug": "ket-hon-co-dang-khong",
+      "deck": "Tách câu hỏi kết hôn thành năm khoản rõ ràng về sức khỏe, thời gian, tiền bạc, pháp lý và chất lượng quan hệ.",
+      "tag": "Gia đình"
+    },
+    {
+      "slug": "lam-nen-tang-can-giay-phep-gi",
+      "deck": "Bảng đối chiếu loại hình dịch vụ, giấy phép bắt buộc, nghĩa vụ vận hành và cách chọn máy chủ khi xây dựng nền tảng.",
+      "tag": "Kinh doanh số"
+    },
+    {
+      "slug": "moi-chan-doan-benh-man-tinh",
+      "deck": "Lộ trình hành động theo từng giai đoạn cho người mới chẩn đoán tăng huyết áp, tiểu đường, mỡ máu cao hay gút.",
+      "tag": "Sức khỏe"
+    },
+    {
+      "slug": "truoc-khi-doi-viec-doi-thanh-pho",
+      "deck": "Bốn bài toán sức khỏe, quan hệ, thời gian, tiền bạc và trình tự thủ tục bảo hiểm cần tính trước khi chuyển chỗ làm.",
+      "tag": "Tài chính & Việc làm"
+    },
+    {
+      "slug": "viec-can-lam-truoc-sau-khi-sinh",
+      "deck": "Danh sách việc cần làm theo trình tự thời gian từ lúc chuẩn bị mang thai, đi sinh cho đến khi con tròn một tuổi.",
+      "tag": "Gia đình"
+    }
+  ]
+}

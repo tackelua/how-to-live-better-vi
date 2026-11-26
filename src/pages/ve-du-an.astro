@@ -1,0 +1,119 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { withBase } from '@/lib/paths';
+import meta from '@/data/meta.json';
+---
+
+<BaseLayout
+  title="Về dự án & Giấy phép CC BY 4.0 · Sống Đáng Giá"
+  description="Thông tin nguồn nguyên tác, các bản biên soạn tiếng Việt, thang đo bằng chứng A/B/C và giấy phép CC BY 4.0."
+>
+  <div class="mx-auto max-w-3xl px-4 py-12 sm:px-6 sm:py-16">
+    <header class="border-b border-[var(--border)] pb-8">
+      <h1 class="font-display text-3xl sm:text-5xl font-semibold tracking-tight text-[var(--ink)] leading-tight text-balance">
+        Về dự án Sống Đáng Giá
+      </h1>
+      <p class="mt-4 text-lg text-[var(--ink-secondary)] leading-relaxed">
+        Một ấn phẩm đọc trực tuyến phi lợi nhuận, không quảng cáo, giúp độc giả Việt Nam tiếp cận bộ cẩm nang sống thực chứng <em>«高性价比人生指南» (HowToLiveBetter)</em> một cách mạch lạc, dễ đọc và dễ áp dụng từng bước.
+      </p>
+    </header>
+
+    <div class="essay-prose mt-10">
+      <h2>1. Cách đọc các nhãn chi phí và bằng chứng</h2>
+      <p>
+        Mỗi lời khuyên trong cẩm nang đều đi kèm ba câu hỏi thực tế: bạn cần bỏ ra bao nhiêu <strong>tiền</strong>, <strong>thời gian</strong> và <strong>ý chí</strong> — đổi lại bạn nhận được lợi ích gì và mức độ tin cậy của bằng chứng đến đâu.
+      </p>
+      <ul>
+        <li>
+          <span class="grade-pill mr-1.5" data-grade="A">Hạng A</span>
+          Có thử nghiệm ngẫu nhiên có đối chứng (RCT), phân tích gộp nhiều nghiên cứu lớn hoặc hướng dẫn đồng thuận cấp cao.
+        </li>
+        <li>
+          <span class="grade-pill mr-1.5" data-grade="B">Hạng B</span>
+          Nghiên cứu quan sát theo dõi dài hạn, so sánh nhóm có kiểm soát hoặc quy định rõ trong luật/nghị định hiện hành.
+        </li>
+        <li>
+          <span class="grade-pill mr-1.5" data-grade="C">Hạng C</span>
+          Thống kê mô tả, hướng dẫn thực hành hợp lý hoặc tổng hợp từ nguồn báo chí chính thống/khuyến cáo tổ chức uy tín.
+        </li>
+      </ul>
+
+      <h2>2. Nguồn gốc &amp; Ghi công (CC BY 4.0)</h2>
+      <p>
+        Dự án này tuân thủ đầy đủ giấy phép <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">Creative Commons Ghi công 4.0 Quốc tế (CC BY 4.0)</a> đối với toàn bộ phần nội dung, và giấy phép MIT đối với mã nguồn giao diện web.
+      </p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Thành phần</th>
+            <th>Nguồn gốc</th>
+            <th>Giấy phép</th>
+            <th>Mốc đồng bộ</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Nguyên tác sách</td>
+            <td>
+              <a href={meta.sources.upstream.url} target="_blank" rel="noopener noreferrer">eternity4719/HowToLiveBetter</a>
+              <div class="text-xs text-[var(--ink-muted)]">«高性价比人生指南»</div>
+            </td>
+            <td>CC BY 4.0</td>
+            <td class="font-mono-num text-xs">Theo bản Việt hóa</td>
+          </tr>
+          <tr>
+            <td>36 chương Việt hóa, Pháp luật VN &amp; Tự kiểm tra</td>
+            <td>
+              <a href={meta.sources.quangpao.url} target="_blank" rel="noopener noreferrer">quangpao/HowToLiveBetter</a>
+              <div class="text-xs text-[var(--ink-muted)]">Biên soạn lại theo luật &amp; giá Việt Nam</div>
+            </td>
+            <td>CC BY 4.0</td>
+            <td class="font-mono-num text-xs">
+              {meta.sources.quangpao.date.slice(0, 10)} ({meta.sources.quangpao.sha.slice(0, 7)})
+            </td>
+          </tr>
+          <tr>
+            <td>9 bài chuyên đề dài</td>
+            <td>
+              <a href={meta.sources.luonglb.url} target="_blank" rel="noopener noreferrer">luonglb/song-dang-tien</a>
+              <div class="text-xs text-[var(--ink-muted)]">Chuyển ngữ &amp; đối chiếu Việt Nam</div>
+            </td>
+            <td>CC BY 4.0</td>
+            <td class="font-mono-num text-xs">
+              {meta.sources.luonglb.date.slice(0, 10)} ({meta.sources.luonglb.sha.slice(0, 7)})
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>3. Những điều chỉnh trong phiên bản web này</h2>
+      <ul>
+        <li>Tổ chức 36 chương thành 6 trụ cột cuộc sống và bổ sung mô tả dẫn nhập giúp người mới dễ định hướng.</li>
+        <li>Tích hợp bộ lọc tức thì theo hạng bằng chứng (A/B/C), chi phí (0 đồng), mức độ đòi hỏi ý chí và trạng thái đã áp dụng (lưu cục bộ trên trình duyệt của bạn, không gửi về máy chủ).</li>
+        <li>Bổ sung tìm kiếm không dấu toàn văn và bộ tự kiểm tra tương tác liên kết thẳng về từng mục gốc.</li>
+        <li>Giữ nguyên 100% nội dung lời khuyên, số liệu, trích dẫn khoa học và điều luật từ các bản biên soạn gốc.</li>
+      </ul>
+
+      <h2>4. Miễn trừ trách nhiệm</h2>
+      <p>
+        Dù mọi mục đều dẫn nguồn tài liệu khoa học và văn bản pháp quy tại thời điểm kiểm chứng, chính sách, mức phạt và hướng dẫn y khoa có thể thay đổi theo thời gian. Khi điều trị bệnh, xử lý thủ tục hành chính hay tranh chấp pháp lý, vui lòng tham vấn bác sĩ, luật sư hoặc cơ quan chức năng có thẩm quyền.
+      </p>
+    </div>
+
+    <div class="mt-10 flex flex-wrap gap-3">
+      <a
+        href={withBase('/chuong/01-dung-chet-som')}
+        class="inline-flex items-center rounded-lg bg-[var(--accent)] px-4 py-2.5 text-sm font-medium text-[var(--accent-ink)] no-underline hover:bg-[var(--accent-hover)] transition-colors"
+      >
+        Đọc từ Chương 1
+      </a>
+      <a
+        href={withBase('/tu-kiem-tra')}
+        class="inline-flex items-center rounded-lg border border-[var(--border-strong)] bg-[var(--surface)] px-4 py-2.5 text-sm font-medium text-[var(--ink)] no-underline hover:border-[var(--accent)] transition-colors"
+      >
+        Làm bài Tự kiểm tra 3 phút
+      </a>
+    </div>
+  </div>
+</BaseLayout>

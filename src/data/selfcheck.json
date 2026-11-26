@@ -1,0 +1,1503 @@
+{
+  "profile": [
+    {
+      "id": "ageYears",
+      "text": "Tuổi của bạn",
+      "type": "number"
+    },
+    {
+      "id": "sex",
+      "text": "Giới tính",
+      "opts": [
+        [
+          "m",
+          "Nam"
+        ],
+        [
+          "f",
+          "Nữ"
+        ]
+      ]
+    },
+    {
+      "id": "kid10",
+      "text": "Nhà có trẻ dưới 10 tuổi không",
+      "opts": [
+        [
+          "y",
+          "Có"
+        ],
+        [
+          "n",
+          "Không"
+        ]
+      ]
+    }
+  ],
+  "mods": [
+    "thân thể",
+    "ăn uống",
+    "sức chú ý",
+    "an toàn",
+    "tầm soát"
+  ],
+  "groups": [
+    {
+      "name": "Thuốc lá và rượu",
+      "mod": "thân thể",
+      "qs": [
+        {
+          "id": "entry:cai-thuoc-la-cang-som-cang-tot",
+          "entryId": "entry-cai-thuoc-la-cang-som-cang-tot",
+          "sec": 2,
+          "text": "Không hút thuốc lá, hoặc đã cai",
+          "hint": "",
+          "when": null,
+          "entryTitle": "Cai thuốc lá, càng sớm càng tốt",
+          "chapterSlug": "02-dung-chet-dan",
+          "chapterNum": 2,
+          "grade": "A",
+          "tags": {
+            "money": "0",
+            "time": "ít",
+            "will": "có",
+            "benefit": "lớn",
+            "lens": "tử-vong"
+          },
+          "plain": "Người đang hút chết sớm hơn người chưa từng hút trung bình hơn 10 năm. Cai trước 40 tuổi xóa được khoảng 90% phần nguy cơ tăng thêm; cai ở 25–34 tuổi lấy lại gần 10 năm, 35–44 tuổi khoảng 9 năm, 45–54 tuổi khoảng 6 năm.",
+          "cost": "Không tốn tiền, còn bớt được một khoản. Giá thuốc lá ở Việt Nam phổ biến 6.000–20.000 đồng một bao (khảo sát của cơ quan phòng, chống tác hại thuốc lá); người hút loại 20.000 đồng, ngày một bao là khoảng 600.000 đồng một tháng, hơn 7 triệu một năm. Cái khó nằm ở mấy tuần đầu: thèm, bứt rứt, dễ cáu, ngủ kém.",
+          "also": [
+            {
+              "entryId": "entry-cai-thuoc-dung-chi-dua-vao-y-chi-uong-thuoc-truoc-da",
+              "title": "Cai thuốc đừng chỉ dựa vào ý chí: uống thuốc trước đã",
+              "chapterSlug": "02-dung-chet-dan"
+            },
+            {
+              "entryId": "entry-goi-tong-dai-tu-van-cai-thuoc-hoac-di-phong-tu-van",
+              "title": "Gọi tổng đài tư vấn cai thuốc, hoặc đi phòng tư vấn cai thuốc lá",
+              "chapterSlug": "02-dung-chet-dan"
+            }
+          ]
+        },
+        {
+          "id": "entry:khong-hut-trong-nha-va-tren-xe-cung-dung-de-khach-hut",
+          "entryId": "entry-khong-hut-trong-nha-va-tren-xe-cung-dung-de-khach-hut",
+          "sec": 2,
+          "text": "Trong nhà và trên xe không ai hút thuốc",
+          "hint": "",
+          "when": null,
+          "entryTitle": "Không hút trong nhà và trên xe, cũng đừng để khách hút trong nhà",
+          "chapterSlug": "02-dung-chet-dan",
+          "chapterNum": 2,
+          "grade": "A",
+          "tags": {
+            "money": "0",
+            "time": "ít",
+            "will": "có",
+            "benefit": "lớn",
+            "lens": "tử-vong"
+          },
+          "plain": "Năm 2004, khói thuốc của người khác giết 603.000 người trên toàn cầu, 28% trong số đó là trẻ em. Mở cửa sổ, bật quạt hay máy lọc không loại hết khói thuốc: phải cấm hút trong nhà để trẻ không hít phải.",
+          "cost": "Không tốn tiền, không tốn thời gian. Cái khó là phải nói ra: với bố mẹ, với khách, với người thuê nhà. Nói một lần, sau đó nhắc lại mỗi khi có người mới vào nhà.",
+          "also": []
+        },
+        {
+          "id": "entry:ruou-bia-uong-it-nhat-co-the-va-biet-rang-muc-an",
+          "entryId": "entry-ruou-bia-uong-it-nhat-co-the-va-biet-rang-muc-an",
+          "sec": 2,
+          "text": "Không uống rượu bia, hoặc uống rất ít",
+          "hint": "",
+          "when": null,
+          "entryTitle": "Rượu bia: uống ít nhất có thể, và biết rằng mức an toàn là không uống",
+          "chapterSlug": "02-dung-chet-dan",
+          "chapterNum": 2,
+          "grade": "A",
+          "tags": {
+            "money": "0",
+            "time": "0",
+            "will": "có",
+            "benefit": "lớn",
+            "lens": "tử-vong"
+          },
+          "plain": "Không có mức uống nào là an toàn cho sức khỏe — mức uống làm hại ít nhất là 0 đơn vị mỗi tuần. Ở Việt Nam, 28,5% nam giới uống rượu bia ở mức nguy hại.",
+          "cost": "Bớt rượu bia là bớt tiền — một bữa nhậu ở Việt Nam thường tốn hơn một ngày ăn của cả nhà. Không tốn gì để bắt đầu: đổi ly bia đầu tiên thành nước lọc, và bớt một bữa nhậu mỗi tuần.",
+          "also": [
+            {
+              "entryId": "entry-dem-xem-mot-tuan-ban-uong-bao-nhieu-don-vi-con-truoc",
+              "title": "Đếm xem một tuần bạn uống bao nhiêu đơn vị cồn — trước khi tự nói \"tôi uống ít\"",
+              "chapterSlug": "02-dung-chet-dan"
+            },
+            {
+              "entryId": "entry-run-tay-va-mo-hoi-khi-thieu-ruou-thi-dung-tu-cai",
+              "title": "Run tay, vã mồ hôi khi thiếu rượu thì đừng tự cai — đi cơ sở y tế",
+              "chapterSlug": "02-dung-chet-dan"
+            }
+          ]
+        },
+        {
+          "id": "entry:khong-an-trau-ke-ca-trau-khong-co-thuoc-la",
+          "entryId": "entry-khong-an-trau-ke-ca-trau-khong-co-thuoc-la",
+          "sec": 2,
+          "text": "Không ăn trầu",
+          "hint": "",
+          "when": null,
+          "entryTitle": "Không ăn trầu — kể cả trầu không có thuốc lá",
+          "chapterSlug": "02-dung-chet-dan",
+          "chapterNum": 2,
+          "grade": "A",
+          "tags": {
+            "money": "ít",
+            "time": "0",
+            "will": "có",
+            "benefit": "lớn",
+            "lens": "tử-vong"
+          },
+          "plain": "Trầu ăn **không kèm thuốc lá** cũng gây ung thư ở người. Nhóm 1 của IARC nói về độ chắc chắn của bằng chứng, không xếp mức nguy hiểm cao thấp. Ở Việt Nam, ăn trầu là yếu tố nguy cơ quan trọng của ung thư khoang miệng ở phụ nữ.",
+          "cost": "Rẻ, một buổi trầu vài nghìn đồng — nhưng không phải chỗ để tiết kiệm: điều trị ung thư khoang miệng tốn hàng chục đến hàng trăm triệu, chưa kể phẫu thuật vùng mặt. Cái khó là bỏ một thói quen gắn với tuổi già và với đám cưới, đám giỗ.",
+          "also": []
+        }
+      ]
+    },
+    {
+      "name": "Ăn uống",
+      "mod": "ăn uống",
+      "qs": [
+        {
+          "id": "entry:khong-uong-do-uong-co-duong-doi-sang-loai-khong-duong-cung",
+          "entryId": "entry-khong-uong-do-uong-co-duong-doi-sang-loai-khong-duong-cung",
+          "sec": 2,
+          "text": "Gần như không uống nước ngọt, trà sữa, nước ép trái cây",
+          "hint": "",
+          "when": null,
+          "entryTitle": "Không uống đồ uống có đường — đổi sang loại \"không đường\" cũng không phải là giải pháp",
+          "chapterSlug": "02-dung-chet-dan",
+          "chapterNum": 2,
+          "grade": "B",
+          "tags": {
+            "money": "0",
+            "time": "ít",
+            "will": "có",
+            "benefit": "vừa",
+            "lens": "mắc-bệnh"
+          },
+          "plain": "Mỗi ngày thêm một phần nước ngọt, nguy cơ đái tháo đường típ 2 tăng 18%; trừ phần do béo phì gây ra vẫn còn 13%. Đổi sang loại \"không đường\" không phải là cách giải quyết: nghiên cứu cho thấy chúng cũng không phải lựa chọn tốt hơn.",
+          "cost": "Tiết kiệm được tiền: một lon nước ngọt giá 10.000–20.000 đồng, mỗi ngày một lon là 300.000–600.000 đồng một tháng. Thay bằng nước lọc hoặc trà không đường là rẻ nhất trong các thay đổi ở chương này.",
+          "also": []
+        },
+        {
+          "id": "entry:bot-thit-che-bien-gio-cha-lap-xuong-xuc-xich-kho-bo",
+          "entryId": "entry-bot-thit-che-bien-gio-cha-lap-xuong-xuc-xich-kho-bo",
+          "sec": 2,
+          "text": "Ít ăn giò chả, lạp xưởng, xúc xích, khô bò",
+          "hint": "",
+          "when": null,
+          "entryTitle": "Bớt thịt chế biến — giò chả, lạp xưởng, xúc xích, khô bò",
+          "chapterSlug": "02-dung-chet-dan",
+          "chapterNum": 2,
+          "grade": "A",
+          "tags": {
+            "money": "0",
+            "time": "0",
+            "will": "có",
+            "benefit": "vừa",
+            "lens": "mắc-bệnh"
+          },
+          "plain": "Mỗi 50 g thịt chế biến ăn mỗi ngày — khoảng 2 lát giăm bông hoặc một cây xúc xích nhỏ — làm nguy cơ ung thư đại trực tràng tăng 18%. Cơ quan Nghiên cứu Ung thư Quốc tế xếp thịt chế biến vào nhóm 1, gây ung thư ở người, dù nguy cơ tăng thêm ở mỗi người là nhỏ.",
+          "cost": "Không tốn thêm, thường còn rẻ đi: thay một phần thịt chế biến bằng đậu phụ, trứng, cá hoặc thịt tươi nấu ở nhà. Cái khó không phải tiền mà là thói quen — giò chả trong đĩa cúng, lạp xưởng trong mâm cơm Tết, xúc xích trong cặp lồng của con.",
+          "also": []
+        },
+        {
+          "id": "entry:bot-thuc-pham-sieu-che-bien-mi-goi-xuc-xich-banh-ngot",
+          "entryId": "entry-bot-thuc-pham-sieu-che-bien-mi-goi-xuc-xich-banh-ngot",
+          "sec": 2,
+          "text": "Ít ăn mì gói, bánh ngọt công nghiệp, đồ ăn vặt đóng gói",
+          "hint": "",
+          "when": null,
+          "entryTitle": "Bớt thực phẩm siêu chế biến — mì gói, xúc xích, bánh ngọt công nghiệp, nước ngọt",
+          "chapterSlug": "02-dung-chet-dan",
+          "chapterNum": 2,
+          "grade": "B",
+          "tags": {
+            "money": "0",
+            "time": "0",
+            "will": "có",
+            "benefit": "lớn",
+            "lens": "tử-vong"
+          },
+          "plain": "Ăn nhiều thực phẩm siêu chế biến gắn với tử vong cao hơn 21%, tử vong do bệnh tim cao hơn 66% và béo phì cao hơn 55%. Đây là tương quan, chưa chứng minh nhân quả, nhưng kết quả nhất quán trên gần 10 triệu người là lý do để ăn bớt.",
+          "cost": "Bớt đi thì rẻ hơn: một gói mì, một ổ bánh ngọt công nghiệp, một lon nước ngọt mỗi ngày cộng lại thường tốn hơn một bữa cơm nhà. Không cần mua \"thực phẩm hữu cơ\" để thay — rau chợ, đậu phụ, trứng, cá đồng là đủ.",
+          "also": []
+        },
+        {
+          "id": "entry:doi-bot-gao-trang-sang-ngu-coc-nguyen-hat-gao-lut-yen",
+          "entryId": "entry-doi-bot-gao-trang-sang-ngu-coc-nguyen-hat-gao-lut-yen",
+          "sec": 2,
+          "text": "Trong bữa chính có phần gạo lứt, yến mạch hoặc bắp",
+          "hint": "",
+          "when": null,
+          "entryTitle": "Đổi bớt gạo trắng sang ngũ cốc nguyên hạt — gạo lứt, yến mạch, bắp",
+          "chapterSlug": "02-dung-chet-dan",
+          "chapterNum": 2,
+          "grade": "B",
+          "tags": {
+            "money": "ít",
+            "time": "ít",
+            "will": "có",
+            "benefit": "vừa",
+            "lens": "tử-vong"
+          },
+          "plain": "Ăn 90 g ngũ cốc nguyên hạt mỗi ngày — khoảng ba nắm gạo lứt hoặc một bát yến mạch — gắn với nguy cơ tử vong thấp hơn 17% và bệnh tim mạch thấp hơn 22% so với người ăn ít.",
+          "cost": "Gạo lứt nguyên cám khoảng **25.000 đồng/kg** (loại có thương hiệu 20.000–40.000 đồng/kg) so với gạo trắng phổ thông **16.500–17.500 đồng/kg** — chênh khoảng 8.000–10.000 đồng một kg. Ăn 90 g/ngày thì cả năm chỉ tốn thêm khoảng 250.000–300.000 đồng. Yến mạch cán mỏng và bắp khô rẻ hơn, mua theo gói lớn.",
+          "also": []
+        },
+        {
+          "id": "entry:an-du-rau-va-trai-cay-khoang-400-g-chia-thanh-5",
+          "entryId": "entry-an-du-rau-va-trai-cay-khoang-400-g-chia-thanh-5",
+          "sec": 2,
+          "text": "Mỗi ngày khoảng 400 g rau và trái cây (5 phần)",
+          "hint": "",
+          "when": null,
+          "entryTitle": "Ăn đủ rau và trái cây — khoảng 400 g, chia thành 5 phần",
+          "chapterSlug": "02-dung-chet-dan",
+          "chapterNum": 2,
+          "grade": "B",
+          "tags": {
+            "money": "ít",
+            "time": "ít",
+            "will": "có",
+            "benefit": "lớn",
+            "lens": "tử-vong"
+          },
+          "plain": "Mỗi 200 g rau quả ăn thêm mỗi ngày gắn với nguy cơ tử vong thấp hơn 10%. Nên ăn khoảng 400–500 g một ngày, chia thành 5 phần; mức tiêu thụ ở Việt Nam mới đạt hơn 60% khuyến nghị.",
+          "cost": "Rẻ nhất trong cả chương nếu mua theo mùa và mua ở chợ: rau muống, cải, bí, cà rốt, chuối, ổi, cam theo mùa đều vài nghìn đến vài chục nghìn một kg. Đắt là trái cây nhập và rau \"sạch\" đóng gói — không cần thiết, rau chợ rửa kỹ và nấu chín đã đủ.",
+          "also": []
+        },
+        {
+          "id": "entry:moi-ngay-mot-nam-hat-nho-hat-dieu-dau-phong-hat-huong",
+          "entryId": "entry-moi-ngay-mot-nam-hat-nho-hat-dieu-dau-phong-hat-huong",
+          "sec": 2,
+          "text": "Mỗi ngày một nắm hạt nhỏ",
+          "hint": "",
+          "when": null,
+          "entryTitle": "Mỗi ngày một nắm hạt nhỏ — hạt điều, đậu phộng, hạt hướng dương đều được",
+          "chapterSlug": "02-dung-chet-dan",
+          "chapterNum": 2,
+          "grade": "B",
+          "tags": {
+            "money": "ít",
+            "time": "0",
+            "will": "ít",
+            "benefit": "vừa",
+            "lens": "tử-vong"
+          },
+          "plain": "Ăn 28 g hạt mỗi ngày — một nắm nhỏ vừa lòng bàn tay — gắn với nguy cơ tử vong thấp hơn 22% và bệnh mạch vành thấp hơn 29%. Đậu phộng cũng được tính như hạt đắt tiền, nên đừng nghĩ phải mua hạt nhập.",
+          "cost": "Hạt điều rang muối ở Việt Nam khoảng 250.000–450.000 đồng một kg (loại hạt to, đều: 320.000–400.000 đồng), nên một nắm 28 g tốn khoảng 7.000–12.600 đồng — ngày nào cũng ăn thì khoảng 200.000–380.000 đồng một tháng. Đậu phộng rang và hạt hướng dương rẻ hơn nhiều lần mà nghiên cứu không phân biệt loại hạt.",
+          "also": []
+        },
+        {
+          "id": "entry:doi-sang-muoi-giam-natri-nhung-nguoi-benh-than-phai-hoi-bac",
+          "entryId": "entry-doi-sang-muoi-giam-natri-nhung-nguoi-benh-than-phai-hoi-bac",
+          "sec": 2,
+          "text": "Nấu ăn bằng muối giảm natri",
+          "hint": "Người có bệnh thận mạn hoặc đang dùng thuốc giữ kali như spironolactone thì hỏi bác sĩ trước; không áp dụng được thì bỏ qua",
+          "when": null,
+          "entryTitle": "Đổi sang muối giảm natri — nhưng người bệnh thận phải hỏi bác sĩ trước",
+          "chapterSlug": "02-dung-chet-dan",
+          "chapterNum": 2,
+          "grade": "A",
+          "tags": {
+            "money": "ít",
+            "time": "ít",
+            "will": "có",
+            "benefit": "lớn",
+            "lens": "tử-vong"
+          },
+          "plain": "Với người đã bị tăng huyết áp hoặc từng đột quỵ, đổi muối thường sang muối giảm natri (có kali) làm đột quỵ giảm 14% và tử vong giảm 12%. Ở Việt Nam, người lớn ăn trung bình 9,4 g muối mỗi ngày, gần gấp đôi mức dưới 5 g mà WHO khuyến cáo.",
+          "cost": "Đắt hơn muối thường chút ít, chênh lệch tính bằng nghìn đồng một gói — không đáng kể so với tiền thuốc huyết áp. Việc phải làm chỉ là đổi gói muối trong bếp, không phải học cách nấu mới.",
+          "also": []
+        },
+        {
+          "id": "entry:dung-uong-tra-nuoc-dung-ca-phe-khi-con-qua-nong-cho",
+          "entryId": "entry-dung-uong-tra-nuoc-dung-ca-phe-khi-con-qua-nong-cho",
+          "sec": 2,
+          "text": "Trà, canh, cà phê để nguội vài phút rồi mới uống",
+          "hint": "",
+          "when": null,
+          "entryTitle": "Đừng uống trà, nước dùng, cà phê khi còn quá nóng — chờ vài phút",
+          "chapterSlug": "02-dung-chet-dan",
+          "chapterNum": 2,
+          "grade": "A",
+          "tags": {
+            "money": "0",
+            "time": "0",
+            "will": "ít",
+            "benefit": "vừa",
+            "lens": "mắc-bệnh"
+          },
+          "plain": "Uống trà ở 65°C trở lên làm nguy cơ ung thư thực quản tăng gấp 8 lần so với uống trà ấm, và uống trong vòng 2 phút sau khi rót tăng gấp 5 lần. Chờ 4 phút là đủ để nhiệt độ xuống dưới ngưỡng nguy hiểm.",
+          "cost": "Không tốn gì, chỉ tốn khoảng 4 phút chờ. Nếu hay uống ngoài quán, xin thêm một cái chén nhỏ để rót ra cho nguội nhanh hơn.",
+          "also": []
+        },
+        {
+          "id": "entry:bat-may-hut-mui-tu-luc-bat-dau-nau-tat-sau-khi",
+          "entryId": "entry-bat-may-hut-mui-tu-luc-bat-dau-nau-tat-sau-khi",
+          "sec": 2,
+          "text": "Bật máy hút mùi từ lúc bắt đầu nấu và tắt sau khi dọn xong",
+          "hint": "Không nấu ăn thì bỏ qua",
+          "when": null,
+          "entryTitle": "Bật máy hút mùi từ lúc bắt đầu nấu, tắt sau khi dọn xong",
+          "chapterSlug": "02-dung-chet-dan",
+          "chapterNum": 2,
+          "grade": "C",
+          "tags": {
+            "money": "ít",
+            "time": "0",
+            "will": "ít",
+            "benefit": "vừa",
+            "lens": "mắc-bệnh"
+          },
+          "plain": "Khói dầu ăn làm nguy cơ ung thư phổi ở người không hút thuốc tăng 3,68 lần. Bật máy hút mùi từ lúc bắt đầu nấu và tắt sau khi dọn xong 10 phút là cách rẻ nhất để giảm phần đó.",
+          "cost": "Nếu nhà có máy rồi thì 0 đồng, chỉ tốn thêm chút điện. Nếu chưa có, máy hút mùi phổ thông ở Việt Nam khoảng 1,5–4 triệu đồng, và **quan trọng hơn giá là phải có ống xả ra ngoài** — máy không ống xả chỉ lọc mùi, không giảm được khí độc.",
+          "also": []
+        },
+        {
+          "id": "entry:dung-mua-dau-lac-ep-thu-cong-ban-roi-chien-khong-pha",
+          "entryId": "entry-dung-mua-dau-lac-ep-thu-cong-ban-roi-chien-khong-pha",
+          "sec": 2,
+          "text": "Không mua dầu lạc ép thủ công bán rời",
+          "hint": "",
+          "when": null,
+          "entryTitle": "Đừng mua dầu lạc ép thủ công bán rời — chiên không phá hủy được aflatoxin",
+          "chapterSlug": "02-dung-chet-dan",
+          "chapterNum": 2,
+          "grade": "A",
+          "tags": {
+            "money": "0",
+            "time": "0",
+            "will": "ít",
+            "benefit": "vừa",
+            "lens": "mắc-bệnh"
+          },
+          "plain": "Aflatoxin là chất gây ung thư gan nhóm 1 và không bị phá hủy khi nấu. Giới hạn cho lạc ăn trực tiếp là B1 2 µg/kg, nhưng lạc dùng để ép dầu lại được loại ra khỏi quy định đó — nên dầu ép thủ công bán rời không có ai kiểm.",
+          "cost": "Không tốn thêm. Dầu ăn đóng chai có nhãn, có hạn dùng ở siêu thị thường **không đắt hơn** dầu ép thủ công đóng can bán ở chợ, và với dầu tinh luyện thì rẻ hơn. Cái mất duy nhất là cảm giác \"dầu nhà ép cho chắc\".",
+          "also": []
+        },
+        {
+          "id": "entry:dung-dau-thuc-vat-thay-mo-lon-va-bo-nhung-dung-chien",
+          "entryId": "entry-dung-dau-thuc-vat-thay-mo-lon-va-bo-nhung-dung-chien",
+          "sec": 2,
+          "text": "Không chiên lại một chảo dầu nhiều lần",
+          "hint": "",
+          "when": null,
+          "entryTitle": "Dùng dầu thực vật thay mỡ lợn và bơ — nhưng đừng chiên lại dầu nhiều lần",
+          "chapterSlug": "02-dung-chet-dan",
+          "chapterNum": 2,
+          "grade": "A",
+          "tags": {
+            "money": "0",
+            "time": "0",
+            "will": "ít",
+            "benefit": "vừa",
+            "lens": "mắc-bệnh"
+          },
+          "plain": "Giảm chất béo bão hòa (mỡ heo, bơ, mỡ bò) và thay bằng dầu thực vật làm biến cố tim mạch giảm 17%. Nhưng phải giảm khoảng 4 năm mới tránh được một biến cố cho mỗi 56 người, và tử vong thì không giảm.",
+          "cost": "Không tốn thêm, thường rẻ hơn: dầu thực vật đóng chai ở Việt Nam rẻ hơn bơ và ngang hoặc rẻ hơn mỡ heo. Cái cần đầu tư không phải tiền mà là thói quen **không dùng lại chảo dầu đã chiên**.",
+          "also": []
+        },
+        {
+          "id": "entry:thay-moc-la-bo-ca-goi-cat-phan-moc-di-khong-cuu",
+          "entryId": "entry-thay-moc-la-bo-ca-goi-cat-phan-moc-di-khong-cuu",
+          "sec": 2,
+          "text": "Thấy mốc là bỏ cả gói, không cắt phần mốc ăn phần còn lại",
+          "hint": "",
+          "when": null,
+          "entryTitle": "Thấy mốc là bỏ cả gói — cắt phần mốc đi không cứu được",
+          "chapterSlug": "02-dung-chet-dan",
+          "chapterNum": 2,
+          "grade": "A",
+          "tags": {
+            "money": "0",
+            "time": "0",
+            "will": "ít",
+            "benefit": "vừa",
+            "lens": "mắc-bệnh"
+          },
+          "plain": "Mốc trên bánh mì, ngô, lạc, hạt sinh ra aflatoxin — chất gây ung thư gan nhóm 1 — và độc tố này không bị phá khi nấu. Sợi nấm lan sâu bên trong, nên cắt bỏ chỗ mốc không làm phần còn lại an toàn.",
+          "cost": "Không tốn gì về lâu dài, chỉ tốn đúng phần bị bỏ — nhưng thứ bị bỏ thường rẻ hơn nhiều so với một lần khám gan. Cái khó là thói quen tiếc: \"mới mốc một góc, cắt đi ăn phần còn lại\".",
+          "also": []
+        },
+        {
+          "id": "entry:khong-an-goi-ca-nuoc-ngot-san-la-gan-la-tac-nhan",
+          "entryId": "entry-khong-an-goi-ca-nuoc-ngot-san-la-gan-la-tac-nhan",
+          "sec": 2,
+          "text": "Không ăn gỏi cá nước ngọt, không ăn cá sống",
+          "hint": "",
+          "when": null,
+          "entryTitle": "Không ăn gỏi cá nước ngọt — sán lá gan là tác nhân gây ung thư nhóm 1",
+          "chapterSlug": "02-dung-chet-dan",
+          "chapterNum": 2,
+          "grade": "A",
+          "tags": {
+            "money": "0",
+            "time": "0",
+            "will": "có",
+            "benefit": "vừa",
+            "lens": "mắc-bệnh"
+          },
+          "plain": "Sán lá gan nhỏ là tác nhân gây ung thư nhóm 1, gây ung thư đường mật, và ăn gỏi cá nước ngọt sống là đường lây chính. Ở vùng lưu hành, tỷ lệ người nhiễm đo được có nơi là 6,8%.",
+          "cost": "Không tốn gì — món gỏi cá ở nhà hàng đắt hơn cá nấu chín cùng loại, và một liệu trình điều trị sán sau đó thì tốn tiền khám, xét nghiệm và thuốc. Cái phải bỏ chỉ là một món khoái khẩu.",
+          "also": []
+        },
+        {
+          "id": "entry:dung-dot-than-cui-trong-nha-de-nau-an-hay-suoi",
+          "entryId": "entry-dung-dot-than-cui-trong-nha-de-nau-an-hay-suoi",
+          "sec": 2,
+          "text": "Không đốt than, củi trong nhà để nấu ăn hay sưởi",
+          "hint": "",
+          "when": null,
+          "entryTitle": "Đừng đốt than, củi trong nhà để nấu ăn hay sưởi",
+          "chapterSlug": "02-dung-chet-dan",
+          "chapterNum": 2,
+          "grade": "A",
+          "tags": {
+            "money": "nhiều",
+            "time": "vừa",
+            "will": "có",
+            "benefit": "lớn",
+            "lens": "tử-vong"
+          },
+          "plain": "Đốt than, củi, rơm trong nhà gây ra 2,9 triệu ca tử vong sớm mỗi năm trên thế giới, và phần lớn nạn nhân là phụ nữ nấu bếp và trẻ nhỏ. Bếp than tổ ong trong một bếp kín là nguồn bụi mịn lớn nhất mà chính bạn tạo ra trong ngày.",
+          "cost": "Đây là mục tốn tiền nhất trong nhóm bếp núc: đổi bếp than, bếp củi sang bếp gas hoặc bếp điện cần vốn ban đầu, và tiền nhiên liệu hằng tháng thường cao hơn củi nhặt được. Nhưng bếp từ đôi phổ thông chỉ vài triệu đồng, và tiền điện nấu ăn một tháng thường không chênh nhiều so với than.",
+          "also": []
+        }
+      ]
+    },
+    {
+      "name": "Vận động, giấc ngủ, cân nặng",
+      "mod": "thân thể",
+      "qs": [
+        {
+          "id": "entry:di-bo-7000-8000-buoc-mot-ngay-moc-co-loi-khong-nam",
+          "entryId": "entry-di-bo-7000-8000-buoc-mot-ngay-moc-co-loi-khong-nam",
+          "sec": 2,
+          "text": "Mỗi ngày khoảng 7000 bước, hoặc 150 phút đi nhanh mỗi tuần",
+          "hint": "",
+          "when": null,
+          "entryTitle": "Đi bộ 7000–8000 bước một ngày — mốc có lợi không nằm ở con số 10.000",
+          "chapterSlug": "02-dung-chet-dan",
+          "chapterNum": 2,
+          "grade": "B",
+          "tags": {
+            "money": "0",
+            "time": "vừa",
+            "will": "có",
+            "benefit": "lớn",
+            "lens": "tử-vong"
+          },
+          "plain": "So với nhóm đi ít nhất, nhóm đi khoảng 7.800 bước một ngày có nguy cơ tử vong thấp hơn 45%. Lợi ích chững ở 6.000–8.000 bước/ngày với người từ 60 tuổi, 8.000–10.000 bước với người dưới 60; đi thêm chưa thấy giảm nguy cơ tử vong.",
+          "cost": "Không tốn tiền. Chỉ tốn thời gian — khoảng 60–80 phút rải trong ngày, chia thành nhiều đoạn 10 phút cũng được, không cần đi liền một mạch và không cần phòng tập.",
+          "also": []
+        },
+        {
+          "id": "entry:tap-suc-manh-moi-tuan-30-60-phut-nhieu-hon-khong-tot",
+          "entryId": "entry-tap-suc-manh-moi-tuan-30-60-phut-nhieu-hon-khong-tot",
+          "sec": 2,
+          "text": "Mỗi tuần tập sức mạnh 30–60 phút (chống đẩy, squat, tạ đều được)",
+          "hint": "",
+          "when": null,
+          "entryTitle": "Tập sức mạnh mỗi tuần 30–60 phút — nhiều hơn không tốt thêm",
+          "chapterSlug": "02-dung-chet-dan",
+          "chapterNum": 2,
+          "grade": "B",
+          "tags": {
+            "money": "ít",
+            "time": "ít",
+            "will": "có",
+            "benefit": "vừa",
+            "lens": "tử-vong"
+          },
+          "plain": "Tập sức mạnh 30–60 phút mỗi tuần, chia 2 buổi, gắn với nguy cơ tử vong thấp hơn 10–20%. Tập quá 60 phút mỗi tuần chưa thấy lợi thêm, nên đừng đặt mục tiêu theo số giờ.",
+          "cost": "Phòng gym bình dân ở Việt Nam khoảng 300.000–600.000 đồng một tháng, chuỗi lớn 300.000–2.000.000 đồng. Tập ở nhà bằng trọng lượng cơ thể (chống đẩy, squat, gập bụng) có thể không tốn tiền. Nếu cần dụng cụ, có thể dùng hai bình nước 5 lít, dây kháng lực vài chục nghìn hoặc xà đơn gắn cửa.",
+          "also": []
+        },
+        {
+          "id": "entry:dung-ngoi-lien-mot-cho-qua-lau-nhung-van-dong-moi-la",
+          "entryId": "entry-dung-ngoi-lien-mot-cho-qua-lau-nhung-van-dong-moi-la",
+          "sec": 2,
+          "text": "Không ngồi liền một chỗ nhiều giờ",
+          "hint": "",
+          "when": null,
+          "entryTitle": "Đừng ngồi liền một chỗ quá lâu — nhưng vận động mới là thứ cứu được bạn",
+          "chapterSlug": "02-dung-chet-dan",
+          "chapterNum": 2,
+          "grade": "B",
+          "tags": {
+            "money": "0",
+            "time": "ít",
+            "will": "có",
+            "benefit": "vừa",
+            "lens": "tử-vong"
+          },
+          "plain": "Người ngồi hơn 8 giờ mỗi ngày mà ít vận động có nguy cơ tử vong cao hơn 59% so với người vận động nhiều. Nhưng nếu vận động đủ nhiều (khoảng 60–75 phút đi bộ nhanh mỗi ngày), ngồi nhiều gần như không còn gắn với nguy cơ tử vong cao hơn.",
+          "cost": "Không tốn tiền. Chỉ cần một báo thức mỗi 45–60 phút và một chỗ để đứng dậy đi lại trong 2–3 phút; nếu làm văn phòng thì đặt bình nước xa bàn để mỗi lần uống phải đứng lên.",
+          "also": []
+        },
+        {
+          "id": "entry:choi-mon-dung-vot-cau-long-bong-ban-quan-vot",
+          "entryId": "entry-choi-mon-dung-vot-cau-long-bong-ban-quan-vot",
+          "sec": 2,
+          "text": "Có chơi một môn dùng vợt mỗi tuần (cầu lông, bóng bàn, quần vợt)",
+          "hint": "Không chơi được thì bỏ qua",
+          "when": null,
+          "entryTitle": "Chơi môn dùng vợt — cầu lông, bóng bàn, quần vợt",
+          "chapterSlug": "02-dung-chet-dan",
+          "chapterNum": 2,
+          "grade": "B",
+          "tags": {
+            "money": "ít",
+            "time": "vừa",
+            "will": "có",
+            "benefit": "lớn",
+            "lens": "tử-vong"
+          },
+          "plain": "Người chơi môn dùng vợt có nguy cơ tử vong thấp hơn 47% so với người không chơi môn đó. Một nghiên cứu ở Đan Mạch tính nhóm chơi quần vợt sống thêm 9,7 năm và nhóm chơi cầu lông thêm 6,2 năm so với nhóm ít vận động — nhưng đây là tương quan, không phải nhân quả.",
+          "cost": "Sân cầu lông ở Việt Nam khoảng 50.000–80.000 đồng một giờ, giờ tối cao điểm có nơi tới 150.000 đồng; chia 4 người thì mỗi buổi vài chục nghìn. Vợt cầu lông và bóng bàn vài trăm nghìn, dùng được nhiều năm; quần vợt tốn hơn vì tiền sân, bóng và vợt. Bóng bàn là môn rẻ nhất trong nhóm này và không phụ thuộc thời tiết.",
+          "also": []
+        },
+        {
+          "id": "entry:tich-nhung-doan-van-dong-manh-vun-trong-ngay-1-den-2",
+          "entryId": "entry-tich-nhung-doan-van-dong-manh-vun-trong-ngay-1-den-2",
+          "sec": 2,
+          "text": "Tranh thủ vài đoạn vận động mạnh trong ngày (đi thang bộ, xách đồ nặng)",
+          "hint": "",
+          "when": null,
+          "entryTitle": "Tích những đoạn vận động mạnh vụn trong ngày — 1 đến 2 phút cũng có ích",
+          "chapterSlug": "02-dung-chet-dan",
+          "chapterNum": 2,
+          "grade": "B",
+          "tags": {
+            "money": "0",
+            "time": "ít",
+            "will": "ít",
+            "benefit": "lớn",
+            "lens": "tử-vong"
+          },
+          "plain": "Chỉ 3 lần mỗi ngày, mỗi lần 1–2 phút vận động mạnh (leo cầu thang, vác nước, xách đồ nặng) đã gắn với nguy cơ tử vong thấp hơn 38–40% và chết do tim mạch thấp hơn 48–49% ở người vốn không tập thể dục.",
+          "cost": "Không tốn tiền và không cần thêm thời gian, vì đó là những việc bạn vẫn phải làm: leo cầu thang, vác bình nước, xách đồ đi chợ, đuổi theo xe buýt. Chỉ cần đổi cách làm — đi nhanh hơn, mang nặng hơn một chút, đừng gọi thang máy.",
+          "also": []
+        },
+        {
+          "id": "entry:ngu-7-tieng-moi-dem-ngu-it-va-ngu-qua-nhieu-deu",
+          "entryId": "entry-ngu-7-tieng-moi-dem-ngu-it-va-ngu-qua-nhieu-deu",
+          "sec": 2,
+          "text": "Ngủ khoảng 7 tiếng mỗi đêm, giờ ngủ giờ dậy ổn định",
+          "hint": "",
+          "when": null,
+          "entryTitle": "Ngủ 7 tiếng mỗi đêm — ngủ ít và ngủ quá nhiều đều có hại",
+          "chapterSlug": "02-dung-chet-dan",
+          "chapterNum": 2,
+          "grade": "B",
+          "tags": {
+            "money": "0",
+            "time": "vừa",
+            "will": "có",
+            "benefit": "vừa",
+            "lens": "tử-vong"
+          },
+          "plain": "Ngủ dưới 6 tiếng kéo dài gắn với nguy cơ tử vong cao hơn 12%, còn ngủ quá dài là 30%. Mốc dành cho người lớn là từ 7 đến 9 tiếng một đêm; ở Việt Nam, 15–20% người trưởng thành bị rối loạn giấc ngủ.",
+          "cost": "Không tốn tiền, nhưng cần thay đổi thói quen để đi ngủ sớm. Nếu phòng ngủ bị tiếng ồn hoặc nóng thì tiền nằm ở đó: một cái quạt, rèm dày, nút tai — vài trăm nghìn, rẻ hơn nhiều so với thuốc ngủ dùng dài ngày.",
+          "also": []
+        },
+        {
+          "id": "entry:ngu-trua-duoi-30-phut-ngu-trua-dai-co-hai",
+          "entryId": "entry-ngu-trua-duoi-30-phut-ngu-trua-dai-co-hai",
+          "sec": 2,
+          "text": "Ngủ trưa dưới 30 phút",
+          "hint": "Không ngủ trưa thì bỏ qua",
+          "when": null,
+          "entryTitle": "Ngủ trưa dưới 30 phút — ngủ trưa dài có hại",
+          "chapterSlug": "02-dung-chet-dan",
+          "chapterNum": 2,
+          "grade": "B",
+          "tags": {
+            "money": "0",
+            "time": "ít",
+            "will": "ít",
+            "benefit": "vừa",
+            "lens": "tử-vong"
+          },
+          "plain": "Ngủ trưa dưới 30 phút thì không tăng nguy cơ bệnh tim mạch hay tử vong. Ngủ trưa từ 60 phút gắn với nguy cơ bệnh tim mạch cao hơn 82%, tử vong cao hơn 27%; riêng bệnh tim mạch có nguy cơ thấp nhất ở khoảng 30 phút.",
+          "cost": "Không tốn gì. Chỉ cần một báo thức 20–25 phút và một chỗ nằm được — quan trọng nhất là **đặt báo thức trước khi nằm**, vì ngủ trưa không báo thức ở Việt Nam rất dễ thành 90 phút.",
+          "also": []
+        },
+        {
+          "id": "entry:thuc-khuya-thi-ngu-bu-ngay-dem-sau-dung-de-don-toi",
+          "entryId": "entry-thuc-khuya-thi-ngu-bu-ngay-dem-sau-dung-de-don-toi",
+          "sec": 2,
+          "text": "Thức khuya thì ngủ bù ngay đêm sau, không dồn tới cuối tuần",
+          "hint": "",
+          "when": null,
+          "entryTitle": "Thức khuya thì ngủ bù ngay đêm sau — đừng để dồn tới cuối tuần",
+          "chapterSlug": "02-dung-chet-dan",
+          "chapterNum": 2,
+          "grade": "A",
+          "tags": {
+            "money": "0",
+            "time": "ít",
+            "will": "ít",
+            "benefit": "vừa",
+            "lens": "mắc-bệnh"
+          },
+          "plain": "Ngủ bù cuối tuần không khắc phục hết hậu quả thiếu ngủ: trong thử nghiệm, độ nhạy với insulin vẫn giảm 9–27%, cân nặng vẫn tăng. Ngủ bù phải làm ngay đêm sau, không để dồn.",
+          "cost": "Không tốn gì, chỉ cần quyết định đi ngủ sớm hơn bình thường 1–2 giờ vào đêm ngay sau hôm thức khuya, và đừng đặt báo thức sớm hơn cần thiết.",
+          "also": []
+        },
+        {
+          "id": "entry:ban-ngay-ra-ngoai-troi-nhung-la-nang-som-khong-phai-nang",
+          "entryId": "entry-ban-ngay-ra-ngoai-troi-nhung-la-nang-som-khong-phai-nang",
+          "sec": 2,
+          "text": "Ban ngày có ra ngoài trời, đón nắng sớm",
+          "hint": "",
+          "when": null,
+          "entryTitle": "Ban ngày ra ngoài trời — nhưng là nắng sớm, không phải nắng trưa",
+          "chapterSlug": "02-dung-chet-dan",
+          "chapterNum": 2,
+          "grade": "B",
+          "tags": {
+            "money": "0",
+            "time": "ít",
+            "will": "ít",
+            "benefit": "vừa",
+            "lens": "triệu-chứng"
+          },
+          "plain": "Ra ngoài trời 10–30 phút vào buổi sáng giúp đồng hồ sinh học của cơ thể chạy đúng, nên dễ ngủ hơn vào buổi tối. Uống viên vitamin D không thay được việc đó, và ở người khỏe mạnh thì viên vitamin D cũng không giảm ung thư hay bệnh tim.",
+          "cost": "Không tốn gì. Nếu sợ nắng thì một cái mũ rộng vành và áo dài tay là đủ, không cần mua thực phẩm bổ sung hay đèn trị liệu.",
+          "also": []
+        },
+        {
+          "id": "entry:giu-bmi-trong-khoang-20-25-nguoi-viet-nen-bat-dau-xu",
+          "entryId": "entry-giu-bmi-trong-khoang-20-25-nguoi-viet-nen-bat-dau-xu",
+          "sec": 2,
+          "text": "Cân nặng trong khoảng bình thường (BMI 20–25)",
+          "hint": "BMI = cân nặng (kg) ÷ chiều cao (m)²",
+          "when": null,
+          "entryTitle": "Giữ BMI trong khoảng 20–25 — người Việt nên bắt đầu xử lý từ 23",
+          "chapterSlug": "02-dung-chet-dan",
+          "chapterNum": 2,
+          "grade": "B",
+          "tags": {
+            "money": "0",
+            "time": "nhiều",
+            "will": "có",
+            "benefit": "lớn",
+            "lens": "tử-vong"
+          },
+          "plain": "Nguy cơ tử vong thấp nhất ở BMI 20–25. Trên 25 thì mỗi 5 đơn vị BMI tăng thêm làm tử vong tăng 29%. Với người châu Á, WHO khuyên bắt đầu xử lý cân nặng từ BMI 23, tức là sớm hơn ngưỡng thừa cân quốc tế.",
+          "cost": "Không tốn tiền để biết mình ở đâu — một cái cân, một thước dây, hoặc đo ở phòng khám. Tốn thời gian: giảm cân bền vững là chuyện của nhiều tháng, không phải hai tuần.",
+          "also": []
+        },
+        {
+          "id": "entry:danh-rang-hai-lan-mot-ngay-bang-kem-co-fluor-va-lam",
+          "entryId": "entry-danh-rang-hai-lan-mot-ngay-bang-kem-co-fluor-va-lam",
+          "sec": 2,
+          "text": "Đánh răng 2 lần mỗi ngày bằng kem có fluor và làm sạch kẽ răng",
+          "hint": "",
+          "when": null,
+          "entryTitle": "Đánh răng hai lần một ngày bằng kem có fluor, và làm sạch kẽ răng — đừng tin quảng cáo",
+          "chapterSlug": "02-dung-chet-dan",
+          "chapterNum": 2,
+          "grade": "B",
+          "tags": {
+            "money": "ít",
+            "time": "ít",
+            "will": "có",
+            "benefit": "vừa",
+            "lens": "mắc-bệnh"
+          },
+          "plain": "Kem đánh răng có fluor từ 1000 ppm trở lên là thứ duy nhất trong mục này có bằng chứng chắc chắn giúp giảm sâu răng. Chỉ nha khoa giúp giảm viêm lợi nhưng bằng chứng còn yếu; ở Việt Nam hơn 90% dân số có vấn đề răng miệng.",
+          "cost": "Rẻ nhất trong chương này. Kem đánh răng có fluor 30.000–60.000 đồng một tuýp dùng được 1–2 tháng, bàn chải 30.000–50.000 đồng, chỉ nha khoa hoặc bàn chải kẽ 30.000–60.000 đồng một hộp. Việc tốn tiền là đi khám răng định kỳ — và đó chính là khoản mà đánh răng đúng giúp tránh.",
+          "also": []
+        },
+        {
+          "id": "entry:tu-60-tuoi-tap-thang-bang-va-suc-chan-hang-tuan-sua",
+          "entryId": "entry-tu-60-tuoi-tap-thang-bang-va-suc-chan-hang-tuan-sua",
+          "sec": 1,
+          "text": "Đã tập thăng bằng và sức chân, nhà tắm và cầu thang đã sửa lại cho an toàn",
+          "hint": "",
+          "when": {
+            "minAge": 60
+          },
+          "entryTitle": "Từ 60 tuổi, tập thăng bằng và sức chân hằng tuần, sửa lại nhà tắm và cầu thang",
+          "chapterSlug": "01-dung-chet-som",
+          "chapterNum": 1,
+          "grade": "A",
+          "tags": {
+            "money": "ít",
+            "time": "nhiều",
+            "will": "có",
+            "benefit": "lớn",
+            "lens": "tử-vong"
+          },
+          "plain": "Tập thăng bằng đều đặn làm số lần ngã của người già giảm khoảng 23%, số người bị ngã giảm 15%. Tập phối hợp thăng bằng với sức mạnh chân thì số lần ngã giảm tới 34%. Sửa các chỗ nguy hiểm trong nhà giảm thêm khoảng 26%. Trên toàn cầu, 71% số ca tử vong do ngã là người từ 60 tuổi trở lên.",
+          "cost": "Tập 2 đến 3 buổi mỗi tuần, mỗi buổi khoảng 30 phút, tập thái cực quyền hoặc bài tập thăng bằng. Một bộ thanh vịn nhà tắm khoảng 143.000 đến 920.000 đồng, thảm chống trượt và đèn ngủ cảm biến thì rẻ hơn. Khó nhất là giữ được thói quen này suốt vài năm, không phải vài tuần.",
+          "also": []
+        }
+      ]
+    },
+    {
+      "name": "An toàn ở nhà và khi ra đường",
+      "mod": "an toàn",
+      "qs": [
+        {
+          "id": "entry:that-day-an-toan-ca-ghe-truoc-lan-ghe-sau",
+          "entryId": "entry-that-day-an-toan-ca-ghe-truoc-lan-ghe-sau",
+          "sec": 1,
+          "text": "Ngồi ô tô thì ghế trước lẫn ghế sau đều thắt dây an toàn",
+          "hint": "",
+          "when": null,
+          "entryTitle": "Thắt dây an toàn, cả ghế trước lẫn ghế sau",
+          "chapterSlug": "01-dung-chet-som",
+          "chapterNum": 1,
+          "grade": "A",
+          "tags": {
+            "money": "0",
+            "time": "ít",
+            "will": "không",
+            "benefit": "lớn",
+            "lens": "tử-vong"
+          },
+          "plain": "Ngồi ghế trước và thắt dây an toàn giúp giảm 45% nguy cơ tử vong khi xảy ra tai nạn. Ngồi ghế trước xe bán tải thì giảm 60%. Năm 2022 ở Mỹ, trong số người chết trên xe con mà xác định được có thắt dây hay không, 50% là không thắt.",
+          "cost": "Không tốn tiền. Mỗi lần lên xe mất khoảng 2 giây.",
+          "also": []
+        },
+        {
+          "id": "entry:khong-chay-qua-toc-do-khong-uong-ruou-bia-roi-lai-khong",
+          "entryId": "entry-khong-chay-qua-toc-do-khong-uong-ruou-bia-roi-lai-khong",
+          "sec": 1,
+          "text": "Không chạy quá tốc độ, không uống rượu bia rồi lái",
+          "hint": "Không lái xe thì bỏ qua",
+          "when": null,
+          "entryTitle": "Không chạy quá tốc độ, không uống rượu bia rồi lái, không cầm điện thoại, buồn ngủ thì dừng nghỉ",
+          "chapterSlug": "01-dung-chet-som",
+          "chapterNum": 1,
+          "grade": "B",
+          "tags": {
+            "money": "0",
+            "time": "ít",
+            "will": "ít",
+            "benefit": "lớn",
+            "lens": "tử-vong"
+          },
+          "plain": "Tốc độ trung bình tăng 1% thì nguy cơ chết vì tai nạn tăng 4%. Rượu bia không có ngưỡng nào là an toàn. Vừa lái vừa cầm điện thoại làm nguy cơ tai nạn tăng 3,6 lần, bấm số gọi tăng 12,2 lần. Buồn ngủ đến mức người ngoài nhìn cũng thấy thì tăng 3,4 lần.",
+          "cost": "Không tốn tiền. Chạy chậm hơn một chút thì mỗi chuyến thêm vài phút. Cái khó là ở bàn nhậu từ chối ly rượu, và tin nhắn đến thì không cầm điện thoại lên xem. Đi đường dài thì 4 giờ dừng nghỉ một lần.",
+          "also": []
+        },
+        {
+          "id": "entry:doi-mu-bao-hiem-khi-di-mo-to-xe-gan-may-xe",
+          "entryId": "entry-doi-mu-bao-hiem-khi-di-mo-to-xe-gan-may-xe",
+          "sec": 1,
+          "text": "Đi mô tô, xe máy, xe đạp điện thì đội mũ bảo hiểm và cài quai",
+          "hint": "Không đi thì bỏ qua",
+          "when": null,
+          "entryTitle": "Đội mũ bảo hiểm khi đi mô tô, xe gắn máy, xe đạp điện và cài quai đúng quy cách",
+          "chapterSlug": "01-dung-chet-som",
+          "chapterNum": 1,
+          "grade": "A",
+          "tags": {
+            "money": "ít",
+            "time": "ít",
+            "will": "không",
+            "benefit": "lớn",
+            "lens": "tử-vong"
+          },
+          "plain": "Nghiên cứu gộp cho thấy đội mũ và cài quai đúng cách giảm 42% nguy cơ chết khi va chạm, và giảm 69% chấn thương đầu. Quai phải cài chặt. Mũ treo ở ghi-đông hay đội lỏng trên đầu không tính là đội.",
+          "cost": "Một chiếc mũ đạt chuẩn giá khoảng 250.000 đến 750.000 đồng. Mỗi lần đội mất khoảng 5 giây.",
+          "also": []
+        },
+        {
+          "id": "entry:dung-sac-xe-dien-trong-nha-dung-dat-xe-vao-thang-may",
+          "entryId": "entry-dung-sac-xe-dien-trong-nha-dung-dat-xe-vao-thang-may",
+          "sec": 1,
+          "text": "Không sạc xe điện trong nhà, không dắt xe vào thang máy",
+          "hint": "Không có xe điện thì bỏ qua",
+          "when": null,
+          "entryTitle": "Đừng sạc xe điện trong nhà, đừng dắt xe vào thang máy hay để ở cầu thang",
+          "chapterSlug": "01-dung-chet-som",
+          "chapterNum": 1,
+          "grade": "B",
+          "tags": {
+            "money": "0",
+            "time": "ít",
+            "will": "ít",
+            "benefit": "lớn",
+            "lens": "tử-vong"
+          },
+          "plain": "Pin lithium của xe điện khi bắt lửa thì cháy rất nhanh và tỏa khói độc. Nếu xe bắt cháy trong nhà hoặc ở cầu thang, lửa và khói có thể chặn lối thoát của cả nhà. Năm 2025 cả nước có 3.151 vụ cháy, làm chết 90 người và bị thương 101 người.",
+          "cost": "Không tốn tiền. Khó ở chỗ phải mang xe ra khu sạc tập thể, đi thêm vài chục mét.",
+          "also": []
+        },
+        {
+          "id": "entry:lap-dau-bao-khoi-nha-nao-dot-than-cui-hay-chay-may",
+          "entryId": "entry-lap-dau-bao-khoi-nha-nao-dot-than-cui-hay-chay-may",
+          "sec": 1,
+          "text": "Nhà đã lắp đầu báo khói",
+          "hint": "",
+          "when": null,
+          "entryTitle": "Lắp đầu báo khói và đầu báo CO khi cần; không chạy máy phát điện hay đốt than trong nhà",
+          "chapterSlug": "01-dung-chet-som",
+          "chapterNum": 1,
+          "grade": "B",
+          "tags": {
+            "money": "nhiều",
+            "time": "ít",
+            "will": "không",
+            "benefit": "lớn",
+            "lens": "tử-vong"
+          },
+          "plain": "Lắp đầu báo khói và kiểm tra để nó luôn hoạt động. Không chạy máy phát điện hoặc đốt than trong nhà, kể cả mở cửa. Đầu báo CO giúp cảnh báo khí độc, không làm việc dùng máy phát điện trong nhà trở nên an toàn.",
+          "cost": "Một đầu báo khói độc lập cho nhà ở khoảng 250.000 đến 800.000 đồng. Một đầu báo khí CO khoảng 1 đến 2 triệu đồng. Lắp xong thì mỗi năm thay pin một lần.",
+          "also": []
+        },
+        {
+          "id": "entry:thay-day-dan-gas-truoc-khi-no-nut-khong-tu-thao-van",
+          "entryId": "entry-thay-day-dan-gas-truoc-khi-no-nut-khong-tu-thao-van",
+          "sec": 1,
+          "text": "Dây dẫn gas và bếp đã thay trước khi nứt, không tự tháo van",
+          "hint": "Nhà không dùng gas thì bỏ qua",
+          "when": null,
+          "entryTitle": "Thay dây dẫn gas trước khi nó nứt, không tự tháo van hay tự sang gas, chỉ nhận bình còn niêm phong",
+          "chapterSlug": "01-dung-chet-som",
+          "chapterNum": 1,
+          "grade": "C",
+          "tags": {
+            "money": "ít",
+            "time": "ít",
+            "will": "không",
+            "benefit": "lớn",
+            "lens": "tử-vong"
+          },
+          "plain": "Dây dẫn gas cứng, nứt hay bị chuột cắn là chỗ rò rỉ hay gặp nhất trong nhà. Chỉ nhận bình còn nguyên niêm phong, và chứng kiến người giao hàng kiểm tra độ kín trước khi ký nhận. Tự tháo van hay tự sang gas là việc không được làm.",
+          "cost": "Một dây dẫn gas vài chục đến vài trăm nghìn đồng, vài năm thay một lần. Đổi một bình gas dân dụng 12 kg tốn khoảng 350.000 đến 416.000 đồng (giá tháng 11/2026).",
+          "also": []
+        },
+        {
+          "id": "entry:dung-hai-dung-mua-dung-an-nam-moc-hoang-moi-meo-nhan",
+          "entryId": "entry-dung-hai-dung-mua-dung-an-nam-moc-hoang-moi-meo-nhan",
+          "sec": 1,
+          "text": "Không hái, không mua, không ăn nấm mọc hoang",
+          "hint": "",
+          "when": null,
+          "entryTitle": "Đừng hái, đừng mua, đừng ăn nấm mọc hoang; mọi mẹo nhận biết nấm độc đều không đáng tin",
+          "chapterSlug": "01-dung-chet-som",
+          "chapterNum": 1,
+          "grade": "A",
+          "tags": {
+            "money": "0",
+            "time": "ít",
+            "will": "ít",
+            "benefit": "lớn",
+            "lens": "tử-vong"
+          },
+          "plain": "Ở Việt Nam, ngộ độc nấm ít ca hơn các loại ngộ độc khác nhưng tỉ lệ chết rất cao. Mẹo \"nấm lành không làm đen đũa bạc\" hay \"nấm độc thì màu sặc sỡ\" đều sai. Nhiều nấm độc trông giống nấm ăn được, thậm chí thơm, ngon. Ăn xong thấy buồn nôn, nôn, đau bụng, tiêu chảy, chóng mặt thì đến cơ sở y tế ngay.",
+          "cost": "Không tốn tiền. Khó ở chỗ phải bỏ một món ăn theo mùa.",
+          "also": []
+        },
+        {
+          "id": "entry:dung-bao-cao-su-suot-moi-lan-quan-he-va-khong-dung",
+          "entryId": "entry-dung-bao-cao-su-suot-moi-lan-quan-he-va-khong-dung",
+          "sec": 1,
+          "text": "Quan hệ với người không cố định thì dùng bao cao su suốt",
+          "hint": "Không có trường hợp này thì bỏ qua",
+          "when": null,
+          "entryTitle": "Dùng bao cao su suốt mỗi lần quan hệ, và không dùng chung bơm kim tiêm",
+          "chapterSlug": "01-dung-chet-som",
+          "chapterNum": 1,
+          "grade": "A",
+          "tags": {
+            "money": "ít",
+            "time": "ít",
+            "will": "có",
+            "benefit": "lớn",
+            "lens": "tử-vong"
+          },
+          "plain": "Dùng bao cao su mỗi lần, từ đầu đến cuối, giảm khoảng 71% nguy cơ lây HIV qua đường tình dục khác giới. Dùng chập chờn thì gần như không khác không dùng. Bao cao su không che chỗ loét nên không chặn được giang mai và herpes. Năm 2024, Việt Nam ghi nhận 13.351 ca nhiễm HIV mới.",
+          "cost": "Một chiếc bao cao su loại thông dụng khoảng 5.000 đến 20.000 đồng (hộp 3 chiếc của Durex khoảng 49.000 đồng); loại siêu mỏng nhập khẩu đắt hơn nhiều, hộp 6 chiếc Okamoto 002 khoảng 250.000 đồng. Cái khó không phải tiền, mà là dùng đủ mỗi lần và đeo từ đầu.",
+          "also": []
+        },
+        {
+          "id": "entry:tre-duoi-10-tuoi-va-cao-duoi-1-35-m-ngoi-o",
+          "entryId": "entry-tre-duoi-10-tuoi-va-cao-duoi-1-35-m-ngoi-o",
+          "sec": 1,
+          "text": "Trẻ ngồi ô tô có thiết bị an toàn riêng, không bế trên tay",
+          "hint": "",
+          "when": {
+            "kid10": "y"
+          },
+          "entryTitle": "Trẻ dưới 10 tuổi và cao dưới 1,35 m ngồi ô tô phải có thiết bị an toàn, đừng bế trên tay",
+          "chapterSlug": "01-dung-chet-som",
+          "chapterNum": 1,
+          "grade": "A",
+          "tags": {
+            "money": "nhiều",
+            "time": "ít",
+            "will": "không",
+            "benefit": "lớn",
+            "lens": "tử-vong"
+          },
+          "plain": "Trẻ dưới 1 tuổi ngồi ghế an toàn đúng cách thì nguy cơ chết trong tai nạn giảm khoảng 71%. Trẻ 1 đến 4 tuổi giảm khoảng 54%. Bế trẻ trên tay không có tác dụng đó. Từ 1/7/2026, luật Việt Nam bắt buộc dùng thiết bị an toàn cho trẻ dưới 10 tuổi và cao dưới 1,35 m.",
+          "cost": "Một ghế an toàn cho trẻ giá khoảng 2.000.000 đến 14.000.000 đồng tùy loại, dùng được vài năm. Mỗi lần lên xe thêm khoảng 1 phút để cài và chỉnh dây đai an toàn cho trẻ.",
+          "also": []
+        },
+        {
+          "id": "entry:nha-co-tre-nho-thi-chan-cua-so-va-ban-cong-lai",
+          "entryId": "entry-nha-co-tre-nho-thi-chan-cua-so-va-ban-cong-lai",
+          "sec": 1,
+          "text": "Cửa sổ và ban công đã chắn lại",
+          "hint": "",
+          "when": {
+            "kid10": "y"
+          },
+          "entryTitle": "Nhà có trẻ nhỏ thì chắn cửa sổ và ban công lại, lưới chống muỗi không tính là chắn",
+          "chapterSlug": "01-dung-chet-som",
+          "chapterNum": 1,
+          "grade": "B",
+          "tags": {
+            "money": "ít",
+            "time": "ít",
+            "will": "không",
+            "benefit": "lớn",
+            "lens": "tử-vong"
+          },
+          "plain": "New York phát miễn phí chắn cửa sổ, số ca trẻ ngã ở quận Bronx giảm 50% trong 2 năm, rồi thành phố buộc chủ nhà lắp chắn cho căn hộ có trẻ từ 10 tuổi trở xuống. Lưới chống muỗi không phải chắn, đẩy vào là rơi. Phần lớn ca ngã xảy ra ở tầng 2 trở xuống, không chỉ nhà cao tầng.",
+          "cost": "Lưới an toàn cửa sổ khoảng 120.000 đến 250.000 đồng một mét vuông, đã gồm công lắp. Khóa giới hạn cửa sổ thì rẻ hơn nhiều, lắp khoảng 10 phút.",
+          "also": []
+        }
+      ]
+    },
+    {
+      "name": "Thuốc",
+      "mod": "thân thể",
+      "qs": [
+        {
+          "id": "entry:uong-thuoc-theo-don-deu-dan-bo-thuoc-la-cho-chet-nguoi",
+          "entryId": "entry-uong-thuoc-theo-don-deu-dan-bo-thuoc-la-cho-chet-nguoi",
+          "sec": 2,
+          "text": "Có bệnh mạn tính thì uống thuốc theo đơn đều đặn",
+          "hint": "Không có đơn thuốc dài hạn thì bỏ qua",
+          "when": null,
+          "entryTitle": "Uống thuốc theo đơn đều đặn — bỏ thuốc là chỗ chết người nhất trong điều trị bệnh mạn tính",
+          "chapterSlug": "02-dung-chet-dan",
+          "chapterNum": 2,
+          "grade": "B",
+          "tags": {
+            "money": "0",
+            "time": "ít",
+            "will": "có",
+            "benefit": "lớn",
+            "lens": "tử-vong"
+          },
+          "plain": "Người uống thuốc hạ huyết áp ít nhất 80% số ngày có nguy cơ tử vong thấp hơn 29% so với người uống ít đều hơn; với thuốc hạ mỡ máu là 45%. Ở Việt Nam, chỉ 40,2% người bị tăng huyết áp biết mình mắc bệnh, nên phần lớn không uống gì cả.",
+          "cost": "Không tốn thêm đồng nào — thuốc đã mua rồi, uống hay không thì tiền vẫn mất. Thứ tốn là công sức: một hộp chia liều vài chục nghìn, một báo thức trong điện thoại, và một lần hỏi bác sĩ nếu thuốc gây khó chịu.",
+          "also": []
+        },
+        {
+          "id": "entry:do-huyet-ap-tai-nha-cao-thi-uong-thuoc-ha-xuong-muc",
+          "entryId": "entry-do-huyet-ap-tai-nha-cao-thi-uong-thuoc-ha-xuong-muc",
+          "sec": 1,
+          "text": "Trong năm qua đã đo huyết áp; nếu cao thì đang uống thuốc theo chỉ định",
+          "hint": "",
+          "when": null,
+          "entryTitle": "Đo huyết áp tại nhà; cao thì uống thuốc hạ xuống mức đích",
+          "chapterSlug": "01-dung-chet-som",
+          "chapterNum": 1,
+          "grade": "A",
+          "tags": {
+            "money": "ít",
+            "time": "ít",
+            "will": "ít",
+            "benefit": "lớn",
+            "lens": "tử-vong"
+          },
+          "plain": "Huyết áp tâm thu giảm 10 mmHg thì biến cố tim mạch chính giảm khoảng 20%, đột quỵ giảm 27%, suy tim giảm 28%, nguy cơ chết giảm 13%. Ở Việt Nam, 26,2% người từ 18 tuổi trở lên bị tăng huyết áp; nhóm 50 đến 69 tuổi cao nhất, 51,9%.",
+          "cost": "Một máy đo bắp tay loại phổ thông khoảng 700.000 đến 1.100.000 đồng, loại rẻ hơn có vài trăm nghìn. Đo một lần mất 1 phút. Thuốc hạ huyết áp thường vài chục đến vài trăm nghìn đồng mỗi tháng. Khó ở chỗ không có triệu chứng gì vẫn phải uống đều.",
+          "also": []
+        },
+        {
+          "id": "entry:xet-nghiem-duong-huyet-luc-doi-tu-45-tuoi-hoac-som-hon",
+          "entryId": "entry-xet-nghiem-duong-huyet-luc-doi-tu-45-tuoi-hoac-som-hon",
+          "sec": 1,
+          "text": "Đã xét nghiệm đường huyết lúc đói",
+          "hint": "Câu này dành cho người thừa cân hoặc từ 45 tuổi; không áp dụng được thì bỏ qua",
+          "when": {
+            "minAge": 35
+          },
+          "entryTitle": "Xét nghiệm đường huyết lúc đói: từ 45 tuổi, hoặc sớm hơn nếu thừa cân và có yếu tố nguy cơ; kết quả bình thường thì 1 đến 3 năm làm lại",
+          "chapterSlug": "01-dung-chet-som",
+          "chapterNum": 1,
+          "grade": "A",
+          "tags": {
+            "money": "ít",
+            "time": "ít",
+            "will": "không",
+            "benefit": "vừa",
+            "lens": "tử-vong"
+          },
+          "plain": "Ở Việt Nam, 7,06% người 18 đến 69 tuổi đã mắc đái tháo đường và 11% đang ở giai đoạn tiền đái tháo đường. Một lần xét nghiệm đường huyết lúc đói chỉ vài chục nghìn đồng. Ngưỡng thừa cân áp dụng cho người Việt là BMI từ 23, không phải 25.",
+          "cost": "Xét nghiệm đường huyết lúc đói khoảng 21.500 đồng theo giá bảo hiểm ở bệnh viện công, 30.000 đến 80.000 đồng nếu làm dịch vụ. HbA1c khoảng 101.000 đồng theo giá bảo hiểm, 150.000 đến 300.000 đồng nếu làm dịch vụ. Đi lấy máu một lần là xong.",
+          "also": []
+        }
+      ]
+    },
+    {
+      "name": "Sức chú ý và giấc ngủ",
+      "mod": "sức chú ý",
+      "qs": [
+        {
+          "id": "entry:tat-thong-bao-khong-can-thiet-de-dien-thoai-ra-ngoai-tam",
+          "entryId": "entry-tat-thong-bao-khong-can-thiet-de-dien-thoai-ra-ngoai-tam",
+          "sec": 3,
+          "text": "Đã tắt thông báo không cần thiết, và khi làm việc thì để điện thoại ra ngoài tầm mắt",
+          "hint": "",
+          "when": null,
+          "entryTitle": "Tắt thông báo không cần thiết, để điện thoại ra ngoài tầm mắt",
+          "chapterSlug": "03-dung-lang-phi-suc-luc",
+          "chapterNum": 3,
+          "grade": "A",
+          "tags": {
+            "money": "0",
+            "time": "ít",
+            "will": "ít",
+            "benefit": "vừa",
+            "lens": "thời-gian"
+          },
+          "plain": "Điện thoại kêu một tiếng, dù bạn không mở, bạn vẫn làm sai nhiều hơn trong bài kiểm tra chú ý — cỡ như vừa lái xe vừa nghe điện thoại. Nhưng đừng tắt sạch: thử nghiệm 237 người thấy gộp thông báo 3 lần/ngày thì tỉnh táo và ít căng thẳng hơn, còn tắt hẳn thì lo lắng hơn.",
+          "cost": "Không tốn tiền. Khoảng 5 đến 10 phút chỉnh cài đặt một lần, sau đó gần như không cần ý chí nữa, vì thông báo đã không còn kêu.",
+          "also": []
+        },
+        {
+          "id": "entry:giu-gio-thuc-co-dinh-cuoi-tuan-cung-vay",
+          "entryId": "entry-giu-gio-thuc-co-dinh-cuoi-tuan-cung-vay",
+          "sec": 3,
+          "text": "Cuối tuần cũng dậy gần như giờ thường ngày",
+          "hint": "",
+          "when": null,
+          "entryTitle": "Giữ giờ thức cố định, cuối tuần cũng vậy",
+          "chapterSlug": "03-dung-lang-phi-suc-luc",
+          "chapterNum": 3,
+          "grade": "B",
+          "tags": {
+            "money": "0",
+            "time": "ít",
+            "will": "có",
+            "benefit": "lớn",
+            "lens": "thời-gian"
+          },
+          "plain": "Mỗi ngày dậy vào cùng một giờ, kể cả thứ Bảy và Chủ nhật. Theo dõi 60.977 người bằng máy đeo tay: nhóm ngủ thức đều nhất có nguy cơ tử vong thấp hơn 20% đến 48% so với nhóm thất thường nhất, và đều đặn còn quan trọng hơn ngủ đủ giờ.",
+          "cost": "Không tốn tiền. Đặt báo thức cả 7 ngày trong tuần và dậy đúng giờ đó vào cuối tuần. Khó nhất là 2 đến 3 cuối tuần đầu, sau đó cơ thể quen và tự tỉnh trước chuông.",
+          "also": []
+        },
+        {
+          "id": "entry:sau-2-gio-chieu-thi-dung-dung-caffeine:v2",
+          "entryId": "entry-sau-2-gio-chieu-thi-dung-dung-caffeine",
+          "sec": 3,
+          "text": "Ngừng caffeine ít nhất 6 giờ trước giờ ngủ",
+          "hint": "Tính theo giờ ngủ của bạn, kể cả khi làm ca",
+          "when": null,
+          "entryTitle": "Ngừng caffeine ít nhất 6 giờ trước giờ ngủ, kể cả khi làm ca",
+          "chapterSlug": "03-dung-lang-phi-suc-luc",
+          "chapterNum": 3,
+          "grade": "A",
+          "tags": {
+            "money": "0",
+            "time": "ít",
+            "will": "có",
+            "benefit": "vừa",
+            "lens": "thời-gian"
+          },
+          "plain": "Uống 400 mg caffeine, cỡ vài ly cà phê mạnh, thì dù uống trước giờ ngủ 6 tiếng, bạn vẫn ngủ ít hơn 41 phút — máy đo còn thấy hụt hơn 1 giờ. Nên ly cuối phải cách giờ đi ngủ 6 tiếng, đừng canh theo đồng hồ buổi chiều.",
+          "cost": "Không tốn tiền, còn bớt tiền. Cái mất là ly cà phê chiều và mấy ngày đầu hơi vật vã (đau đầu nhẹ, buồn ngủ sớm hơn) — hết sau 1 đến 2 tuần.",
+          "also": []
+        },
+        {
+          "id": "entry:den-gio-la-ngu-dung-thuc-vi-game-video-ngan-hay-noi",
+          "entryId": "entry-den-gio-la-ngu-dung-thuc-vi-game-video-ngan-hay-noi",
+          "sec": 3,
+          "text": "Không thức vì game, video ngắn hay nội dung khiêu dâm",
+          "hint": "",
+          "when": null,
+          "entryTitle": "Đến giờ là ngủ — đừng thức vì game, video ngắn hay nội dung khiêu dâm",
+          "chapterSlug": "03-dung-lang-phi-suc-luc",
+          "chapterNum": 3,
+          "grade": "C",
+          "tags": {
+            "money": "0",
+            "time": "ít",
+            "will": "có",
+            "benefit": "vừa",
+            "lens": "thời-gian"
+          },
+          "plain": "Thức thêm vì game hay video ngắn thường không phải vì bận — đó là tự hoãn giờ ngủ. Khảo sát 2.431 người trưởng thành: nhiều người thường đi ngủ muộn hơn dự định mà không có gì cản, và chuyện hoãn đó là một đường dẫn tới thiếu ngủ.",
+          "cost": "Không tốn tiền. Cái mất là khoảng thời gian riêng buổi tối — thứ nhiều người chỉ có được sau khi con ngủ và việc xong, nên đây là mục khó nhất chương này về mặt ý chí.",
+          "also": []
+        },
+        {
+          "id": "entry:mot-gio-truoc-khi-ngu-khong-nhin-man-hinh-phat-sang",
+          "entryId": "entry-mot-gio-truoc-khi-ngu-khong-nhin-man-hinh-phat-sang",
+          "sec": 3,
+          "text": "Một giờ trước khi ngủ không nhìn màn hình phát sáng",
+          "hint": "",
+          "when": null,
+          "entryTitle": "Một giờ trước khi ngủ không nhìn màn hình phát sáng",
+          "chapterSlug": "03-dung-lang-phi-suc-luc",
+          "chapterNum": 3,
+          "grade": "B",
+          "tags": {
+            "money": "0",
+            "time": "ít",
+            "will": "có",
+            "benefit": "vừa",
+            "lens": "thời-gian"
+          },
+          "plain": "Đọc trên máy phát sáng suốt 4 giờ trước giờ ngủ thì vào giấc chậm hơn 10 phút và đồng hồ sinh học trễ 1,5 giờ (12 người). Ở trẻ 6 đến 19 tuổi, dùng máy trước giờ ngủ gắn với khả năng ngủ không đủ giấc cao hơn rõ rệt.",
+          "cost": "Không tốn tiền. Cái mất là một giờ lướt điện thoại — thường là phần thời gian dễ chịu nhất trong ngày, nên đây là mục cần ý chí thật.",
+          "also": []
+        },
+        {
+          "id": "entry:dung-coi-nguoi-khac-dang-song-the-nao-la-mon-doc-hang",
+          "entryId": "entry-dung-coi-nguoi-khac-dang-song-the-nao-la-mon-doc-hang",
+          "sec": 3,
+          "text": "Không ngày nào cũng xem chuyện của người khác để so sánh với bạn",
+          "hint": "",
+          "when": null,
+          "entryTitle": "Đừng coi \"người khác đang sống thế nào\" là món đọc hằng ngày",
+          "chapterSlug": "03-dung-lang-phi-suc-luc",
+          "chapterNum": 3,
+          "grade": "A",
+          "tags": {
+            "money": "0",
+            "time": "ít",
+            "will": "có",
+            "benefit": "vừa",
+            "lens": "triệu-chứng"
+          },
+          "plain": "Thí nghiệm trên 143 sinh viên: giới hạn mạng xã hội còn khoảng 30 phút mỗi ngày, trong 3 tuần, thì cô đơn và trầm cảm giảm rõ so với nhóm dùng như thường. Cơ chế chính là so sánh với người khác — nên bớt **xem**, không chỉ bớt đăng.",
+          "cost": "Không tốn tiền. Cái mất là thói quen mở app lúc rảnh — và với nhiều người, đó là chỗ giải trí duy nhất trong ngày, nên cần thay bằng thứ khác chứ không chỉ bỏ.",
+          "also": []
+        },
+        {
+          "id": "entry:dung-cu-tang-gio-lam-mai",
+          "entryId": "entry-dung-cu-tang-gio-lam-mai",
+          "sec": 3,
+          "text": "Tuần làm việc thường không quá 50 giờ",
+          "hint": "Không đi làm thì bỏ qua câu này",
+          "when": null,
+          "entryTitle": "Đừng cứ tăng giờ làm mãi",
+          "chapterSlug": "03-dung-lang-phi-suc-luc",
+          "chapterNum": 3,
+          "grade": "B",
+          "tags": {
+            "money": "ít",
+            "time": "ít",
+            "will": "có",
+            "benefit": "lớn",
+            "lens": "mắc-bệnh"
+          },
+          "plain": "Làm từ 55 giờ mỗi tuần trở lên thì nguy cơ bệnh mạch vành tăng 13% và đột quỵ tăng 33%. Đó là mức tăng tương đối, không phải 13% người làm nhiều giờ sẽ bị đau tim. Bớt giờ làm thêm là bớt thu nhập thật, nên phải đặt trần trước chứ đừng chờ cơ thể báo.",
+          "cost": "Không tốn tiền để làm, nhưng có thể **mất tiền thật**: bớt giờ làm thêm là bớt thu nhập, và với nhiều người đó là khoản không bỏ được. Cái giá thật của mục này là phải chọn giữa tiền hôm nay và sức khỏe về sau.",
+          "also": []
+        },
+        {
+          "id": "entry:bot-nhung-quan-he-lam-minh-hao-tap-noi-khong-voi-yeu",
+          "entryId": "entry-bot-nhung-quan-he-lam-minh-hao-tap-noi-khong-voi-yeu",
+          "sec": 3,
+          "text": "Khi được nhờ việc bạn không muốn làm, bạn có thể nói \"không\"",
+          "hint": "",
+          "when": null,
+          "entryTitle": "Bớt những quan hệ làm mình hao, tập nói \"không\" với yêu cầu mình không muốn nhận",
+          "chapterSlug": "03-dung-lang-phi-suc-luc",
+          "chapterNum": 3,
+          "grade": "B",
+          "tags": {
+            "money": "0",
+            "time": "ít",
+            "will": "có",
+            "benefit": "lớn",
+            "lens": "thời-gian"
+          },
+          "plain": "Gộp 148 nghiên cứu trên 308.849 người: người có quan hệ xã hội mạnh hơn có khả năng còn sống cao hơn rõ rệt. Nhưng \"có quan hệ\" không có nghĩa là phải giữ mọi quan hệ — quan hệ làm mình kiệt sức thì bớt được, và tập nói \"không\" là cách rẻ nhất.",
+          "cost": "Không tốn tiền nhưng tốn ý chí thật, vì cái mất là sự dễ chịu tức thời và có khi là một mối quan hệ. Mục này cần chuẩn bị trước câu nói, không nên ứng biến lúc đang bị nhờ.",
+          "also": []
+        }
+      ]
+    },
+    {
+      "name": "Tầm soát và vắc xin",
+      "mod": "tầm soát",
+      "qs": [
+        {
+          "id": "entry:xet-nghiem-viem-gan-b-mot-lan-roi-can-cu-vao-ket:v2",
+          "entryId": "entry-xet-nghiem-viem-gan-b-mot-lan-roi-can-cu-vao-ket",
+          "sec": 1,
+          "text": "Đã làm xét nghiệm viêm gan B một lần và tiêm theo kết quả",
+          "hint": "Kháng thể có thể giảm theo thời gian, không nhất thiết phải tiêm lại; xem lại mục gốc nếu chưa chắc",
+          "when": null,
+          "entryTitle": "Xét nghiệm viêm gan B một lần, rồi căn cứ vào kết quả mà tiêm hay không tiêm",
+          "chapterSlug": "01-dung-chet-som",
+          "chapterNum": 1,
+          "grade": "A",
+          "tags": {
+            "money": "ít",
+            "time": "ít",
+            "will": "không",
+            "benefit": "lớn",
+            "lens": "tử-vong"
+          },
+          "plain": "Ở Việt Nam, 9,4% người từ 18 tuổi trở lên đang mang virus viêm gan B. Bộ Y tế khuyến cáo mọi người nên xét nghiệm HBsAg một lần. Nghiên cứu ở Qidong cho thấy trẻ tiêm vắc xin ngay sau sinh có nguy cơ ung thư gan thấp hơn 84% sau 30 năm. Nhưng người lớn tiêm bù không được mức giảm đó.",
+          "cost": "Xét nghiệm HBsAg riêng lẻ khoảng 90.000 đồng; làm cả bộ ba HBsAg, anti-HBs, anti-HBc thì khoảng 385.000 đồng. Vắc xin người lớn khoảng 200.000 đến 360.000 đồng một mũi, ba mũi khoảng 600.000 đến 1.100.000 đồng, tiêm theo lịch tháng 0, tháng 1 và tháng 6.",
+          "also": []
+        },
+        {
+          "id": "entry:xet-nghiem-vi-khuan-helicobacter-pylori-duong-tinh-thi-diet-tru",
+          "entryId": "entry-xet-nghiem-vi-khuan-helicobacter-pylori-duong-tinh-thi-diet-tru",
+          "sec": 1,
+          "text": "Đã xét nghiệm vi khuẩn Helicobacter pylori",
+          "hint": "",
+          "when": null,
+          "entryTitle": "Xét nghiệm vi khuẩn Helicobacter pylori, dương tính thì diệt trừ",
+          "chapterSlug": "01-dung-chet-som",
+          "chapterNum": 1,
+          "grade": "A",
+          "tags": {
+            "money": "ít",
+            "time": "ít",
+            "will": "có",
+            "benefit": "lớn",
+            "lens": "tử-vong"
+          },
+          "plain": "Trong thử nghiệm Linqu, theo dõi 22 năm: người được diệt H. pylori giảm khoảng một nửa nguy cơ ung thư dạ dày và khoảng 38% nguy cơ chết vì bệnh này. Ở Việt Nam, ước tính hai phần ba dân số nhiễm khuẩn này. Test hơi thở khoảng 750.000 đồng, uống thuốc 14 ngày.",
+          "cost": "Xét nghiệm hơi thở 13C khoảng 750.000 đến 780.000 đồng; loại 14C rẻ hơn nhưng có phóng xạ nên không dùng cho người đang mang thai. Thuốc diệt khuẩn uống 14 ngày, 4 loại, nhiều loại nằm trong danh mục bảo hiểm y tế. Khó nhất là uống đủ và đúng giờ suốt 14 ngày.",
+          "also": []
+        },
+        {
+          "id": "entry:nguoi-lon-nen-xet-nghiem-viem-gan-c-mot-lan-duong-tinh",
+          "entryId": "entry-nguoi-lon-nen-xet-nghiem-viem-gan-c-mot-lan-duong-tinh",
+          "sec": 1,
+          "text": "Đã xét nghiệm viêm gan C một lần",
+          "hint": "",
+          "when": null,
+          "entryTitle": "Người lớn nên xét nghiệm viêm gan C một lần; dương tính thì làm tiếp xét nghiệm vi rút, còn vi rút thì uống thuốc 8 đến 12 tuần, phần lớn khỏi",
+          "chapterSlug": "01-dung-chet-som",
+          "chapterNum": 1,
+          "grade": "A",
+          "tags": {
+            "money": "nhiều",
+            "time": "ít",
+            "will": "không",
+            "benefit": "lớn",
+            "lens": "tử-vong"
+          },
+          "plain": "Viêm gan C thường không có triệu chứng trong nhiều chục năm. Xét nghiệm kháng thể trước; dương tính thì làm xét nghiệm vi rút, còn vi rút thì uống thuốc 8 đến 12 tuần, trên 95% sạch vi rút. Người sạch vi rút có nguy cơ tử vong thấp hơn khoảng 60%, ung thư gan thấp hơn khoảng 71%.",
+          "cost": "Xét nghiệm kháng thể viêm gan C khoảng 100.000 đến 215.000 đồng (Medlatec 213.000 đồng cho HCV Ab miễn dịch tự động); nếu dương tính thì làm xét nghiệm ARN của vi rút (HCV ARN), khoảng 700.000 đồng (Medlatec niêm yết 699.000 đồng). Thuốc kháng vi rút tác dụng trực tiếp uống 8 đến 12 tuần; một số phác đồ được quỹ bảo hiểm y tế thanh toán 50%, phần còn lại tùy loại thuốc. Cái khó là không có triệu chứng nên không nghĩ đến việc đi xét nghiệm.",
+          "also": []
+        },
+        {
+          "id": "entry:tiem-vac-xin-hpv-cho-tre-em-gai-cang-som-cang-tot",
+          "entryId": "entry-tiem-vac-xin-hpv-cho-tre-em-gai-cang-som-cang-tot",
+          "sec": 1,
+          "text": "Đã tiêm vắc xin HPV",
+          "hint": "",
+          "when": {
+            "sex": "f"
+          },
+          "entryTitle": "Tiêm vắc xin HPV cho trẻ em gái, càng sớm càng tốt",
+          "chapterSlug": "01-dung-chet-som",
+          "chapterNum": 1,
+          "grade": "A",
+          "tags": {
+            "money": "nhiều",
+            "time": "ít",
+            "will": "không",
+            "benefit": "lớn",
+            "lens": "tử-vong"
+          },
+          "plain": "Theo dõi 1,67 triệu phụ nữ Thụy Điển: tiêm HPV trước 17 tuổi thì nguy cơ ung thư cổ tử cung còn khoảng 1/8; tiêm từ 17 đến 30 tuổi thì giảm khoảng một nửa. Ở Việt Nam, mỗi năm có 8.274 ca mới và 4.110 ca tử vong. Từ 1/7/2026, vắc xin HPV vào danh mục tiêm chủng bắt buộc.",
+          "cost": "Vắc xin 9 chủng (Gardasil 9) khoảng 2.948.000 đến 2.998.000 đồng một mũi. Trẻ có miễn dịch bình thường bắt đầu tiêm trước 15 tuổi thì tiêm 2 mũi, bắt đầu từ 15 tuổi thì 3 mũi; người suy giảm miễn dịch có thể vẫn cần 3 mũi dù tiêm sớm. Loại 4 chủng (Gardasil) rẻ hơn, khoảng 1.790.000 đồng một mũi. Trẻ em gái thuộc diện được tiêm miễn phí trong chương trình tiêm chủng mở rộng thì không mất tiền, nhưng xem Ghi chú vì chương trình đang trong quá trình chuẩn bị triển khai.",
+          "also": []
+        },
+        {
+          "id": "entry:phu-nu-tu-30-tuoi-sang-loc-ung-thu-co-tu-cung",
+          "entryId": "entry-phu-nu-tu-30-tuoi-sang-loc-ung-thu-co-tu-cung",
+          "sec": 1,
+          "text": "Đã sàng lọc ung thư cổ tử cung",
+          "hint": "",
+          "when": {
+            "minAge": 30,
+            "sex": "f"
+          },
+          "entryTitle": "Phụ nữ từ 30 tuổi sàng lọc ung thư cổ tử cung, ưu tiên xét nghiệm HPV",
+          "chapterSlug": "01-dung-chet-som",
+          "chapterNum": 1,
+          "grade": "A",
+          "tags": {
+            "money": "ít",
+            "time": "ít",
+            "will": "không",
+            "benefit": "lớn",
+            "lens": "tử-vong"
+          },
+          "plain": "Trong một thử nghiệm ở nông thôn Ấn Độ, phụ nữ 30 đến 59 tuổi chỉ làm xét nghiệm HPV một lần đã giảm khoảng một nửa nguy cơ chết vì ung thư cổ tử cung. Nguy cơ phát hiện ung thư ở giai đoạn muộn cũng giảm khoảng một nửa. Ở Việt Nam hiện mới có 28,2% phụ nữ sàng lọc định kỳ.",
+          "cost": "Xét nghiệm HPV khoảng 600.000 đến 1.000.000 đồng một lần; Pap smear khoảng 350.000 đến 700.000 đồng. Kết quả âm tính thì 5 năm làm lại. Lấy mẫu chỉ vài phút.",
+          "also": []
+        },
+        {
+          "id": "entry:phu-nu-tu-40-tuoi-chup-nhu-anh-tam-soat-ung-thu",
+          "entryId": "entry-phu-nu-tu-40-tuoi-chup-nhu-anh-tam-soat-ung-thu",
+          "sec": 1,
+          "text": "Trong 2 năm qua đã chụp nhũ ảnh",
+          "hint": "",
+          "when": {
+            "minAge": 40,
+            "sex": "f"
+          },
+          "entryTitle": "Phụ nữ từ 40 tuổi chụp nhũ ảnh tầm soát ung thư vú, 2 năm một lần",
+          "chapterSlug": "01-dung-chet-som",
+          "chapterNum": 1,
+          "grade": "A",
+          "tags": {
+            "money": "ít",
+            "time": "ít",
+            "will": "không",
+            "benefit": "vừa",
+            "lens": "tử-vong"
+          },
+          "plain": "Chụp nhũ ảnh 2 năm một lần từ 40 đến 74 tuổi là khuyến cáo chính thức của Mỹ, xếp hạng B. Ở Việt Nam, ước tính năm 2024 có 25.711 ca ung thư vú mới và 10.609 ca tử vong. Từ 75 tuổi trở lên, và việc làm thêm siêu âm hoặc chụp MRI cho người có mô vú dày, hiện chưa đủ bằng chứng.",
+          "cost": "Một lần chụp nhũ ảnh (X-quang tuyến vú) khoảng 300.000 đến 500.000 đồng; siêu âm tuyến vú thêm khoảng 200.000 đến 300.000 đồng. Gói tầm soát trọn gói ở bệnh viện tư khoảng 1.200.000 đến 2.500.000 đồng. Hai năm đi một lần, mỗi lần khoảng nửa ngày.",
+          "also": []
+        },
+        {
+          "id": "entry:tu-45-den-50-tuoi-sang-loc-ung-thu-dai-truc-trang",
+          "entryId": "entry-tu-45-den-50-tuoi-sang-loc-ung-thu-dai-truc-trang",
+          "sec": 1,
+          "text": "Đã sàng lọc ung thư đại trực tràng (máu ẩn trong phân hoặc nội soi)",
+          "hint": "",
+          "when": {
+            "minAge": 45
+          },
+          "entryTitle": "Từ 45 đến 50 tuổi sàng lọc ung thư đại trực tràng: xét nghiệm máu ẩn trong phân hoặc nội soi",
+          "chapterSlug": "01-dung-chet-som",
+          "chapterNum": 1,
+          "grade": "A",
+          "tags": {
+            "money": "ít",
+            "time": "vừa",
+            "will": "không",
+            "benefit": "vừa",
+            "lens": "tử-vong"
+          },
+          "plain": "Làm xét nghiệm máu ẩn trong phân mỗi 1 đến 2 năm giúp giảm khoảng 16% nguy cơ chết vì ung thư đại trực tràng. Với người thực sự làm ít nhất một lần, mức giảm khoảng 25%. Trong thử nghiệm NordICC, nhóm được mời đi nội soi có nguy cơ mắc bệnh trong 10 năm giảm từ 1,20% xuống 0,98%.",
+          "cost": "Xét nghiệm máu ẩn trong phân (FIT) khoảng 100.000 đến 200.000 đồng một lần, 1 đến 2 năm làm một lần. Nội soi đại tràng không gây mê khoảng 700.000 đến 1.000.000 đồng, có gây mê khoảng 2.300.000 đến 3.000.000 đồng; kết quả bình thường thì 10 năm làm lại. Nội soi cần một ngày ăn nhẹ và uống thuốc làm sạch ruột trước hôm làm.",
+          "also": []
+        },
+        {
+          "id": "entry:tu-50-tuoi-tiem-vac-xin-zona-than-kinh",
+          "entryId": "entry-tu-50-tuoi-tiem-vac-xin-zona-than-kinh",
+          "sec": 1,
+          "text": "Đã tiêm vắc xin zona thần kinh",
+          "hint": "",
+          "when": {
+            "minAge": 50
+          },
+          "entryTitle": "Từ 50 tuổi tiêm vắc xin zona thần kinh",
+          "chapterSlug": "01-dung-chet-som",
+          "chapterNum": 1,
+          "grade": "A",
+          "tags": {
+            "money": "nhiều",
+            "time": "ít",
+            "will": "không",
+            "benefit": "vừa",
+            "lens": "mắc-bệnh"
+          },
+          "plain": "Thử nghiệm ở 18 nước với hơn 15.000 người: vắc xin chặn được 97% ca zona thần kinh, các nhóm tuổi tương đương. Cái giá phải trả là khoảng 7.400.000 đồng cho 2 mũi, tự trả toàn bộ. Bệnh hiếm khi gây chết, nhưng đau dây thần kinh sau zona có thể kéo dài nhiều tháng đến nhiều năm.",
+          "cost": "Vắc xin tái tổ hợp (Shingrix) khoảng 3.680.000 đến 3.890.000 đồng một mũi, tiêm 2 mũi cách nhau 2 tháng, tổng khoảng 7.400.000 đến 7.800.000 đồng. Toàn bộ tự trả, không có bảo hiểm chi.",
+          "also": []
+        },
+        {
+          "id": "entry:nguoi-co-benh-tim-mach-va-nguoi-cao-tuoi-tiem-vac-xin",
+          "entryId": "entry-nguoi-co-benh-tim-mach-va-nguoi-cao-tuoi-tiem-vac-xin",
+          "sec": 1,
+          "text": "Tiêm vắc xin cúm hằng năm",
+          "hint": "",
+          "when": {
+            "minAge": 60
+          },
+          "entryTitle": "Người có bệnh tim mạch và người cao tuổi tiêm vắc xin cúm hằng năm",
+          "chapterSlug": "01-dung-chet-som",
+          "chapterNum": 1,
+          "grade": "A",
+          "tags": {
+            "money": "ít",
+            "time": "ít",
+            "will": "không",
+            "benefit": "lớn",
+            "lens": "tử-vong"
+          },
+          "plain": "Trong một thử nghiệm ở người vừa bị nhồi máu cơ tim, tiêm vắc xin cúm giúp tỷ lệ chết trong 12 tháng giảm từ 4,9% xuống 2,9%. Với người già khỏe mạnh thì bằng chứng yếu hơn nhiều: một mùa cúm giảm số người mắc từ 6% xuống 2,4%. Một mũi khoảng 300.000 đồng, mỗi năm một lần.",
+          "cost": "Khoảng 250.000 đến 400.000 đồng một mũi (Vaxigrip Tetra 333.000 đồng, Influvac Tetra 330.000 đồng). Mỗi năm tiêm một lần, thường vào trước mùa cúm.",
+          "also": []
+        },
+        {
+          "id": "entry:tu-65-tuoi-tiem-vac-xin-phe-cau",
+          "entryId": "entry-tu-65-tuoi-tiem-vac-xin-phe-cau",
+          "sec": 1,
+          "text": "Đã tiêm vắc xin phế cầu",
+          "hint": "",
+          "when": {
+            "minAge": 65
+          },
+          "entryTitle": "Từ 65 tuổi tiêm vắc xin phế cầu",
+          "chapterSlug": "01-dung-chet-som",
+          "chapterNum": 1,
+          "grade": "A",
+          "tags": {
+            "money": "nhiều",
+            "time": "ít",
+            "will": "không",
+            "benefit": "vừa",
+            "lens": "mắc-bệnh"
+          },
+          "plain": "Thử nghiệm ở Hà Lan với 84.496 người từ 65 tuổi: vắc xin 13 chủng giảm khoảng 46% ca viêm phổi do những chủng vắc xin phòng được, và 75% ca nhiễm khuẩn xâm lấn — loại nặng nhất. Nhưng với viêm phổi do mọi nguyên nhân thì không có tác dụng, đừng coi đây là vắc xin phòng mọi bệnh phổi.",
+          "cost": "Prevenar 13 khoảng 1.180.000 đến 1.300.000 đồng một mũi; Pneumovax 23 khoảng 1.440.000 đến 1.450.000 đồng một mũi; Vaxneuvance (15 chủng) khoảng 1.650.000 đồng. Tự trả.",
+          "also": []
+        },
+        {
+          "id": "entry:phu-nu-tu-65-tuoi-nen-do-mat-do-xuong-mot-lan",
+          "entryId": "entry-phu-nu-tu-65-tuoi-nen-do-mat-do-xuong-mot-lan",
+          "sec": 1,
+          "text": "Đã đo mật độ xương",
+          "hint": "",
+          "when": {
+            "minAge": 65,
+            "sex": "f"
+          },
+          "entryTitle": "Phụ nữ từ 65 tuổi nên đo mật độ xương một lần; sau mãn kinh mà có yếu tố nguy cơ thì không cần đợi đến 65",
+          "chapterSlug": "01-dung-chet-som",
+          "chapterNum": 1,
+          "grade": "A",
+          "tags": {
+            "money": "ít",
+            "time": "ít",
+            "will": "không",
+            "benefit": "vừa",
+            "lens": "tử-vong"
+          },
+          "plain": "Phụ nữ từ 65 tuổi nên tầm soát loãng xương một lần; sau mãn kinh mà có yếu tố nguy cơ thì cũng nên, không cần đợi 65. Cách có hiệu quả là ước tính nguy cơ gãy xương trước, ai nguy cơ cao mới đo mật độ xương rồi điều trị: giảm 17% gãy cổ xương đùi, tức khoảng 5 ca trên 1.000 người tầm soát.",
+          "cost": "Đo mật độ xương bằng DXA ở cột sống thắt lưng và cổ xương đùi, nằm chụp vài phút. Bệnh viện công khoảng 300.000 đồng cho một lần đo (Bệnh viện Đại học Y Dược TP.HCM niêm yết 300.000 đồng cho cột sống thắt lưng và cẳng tay một bên), cơ sở tư cao hơn, có thể 500.000 đến 1.500.000 đồng. Máy đo gót chân trong các gói khám chỉ để sàng lọc sơ bộ, không dùng để chẩn đoán.",
+          "also": []
+        }
+      ]
+    }
+  ],
+  "resolvedCount": 62,
+  "unresolvedCount": 0
+}

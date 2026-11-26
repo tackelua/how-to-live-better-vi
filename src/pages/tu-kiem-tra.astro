@@ -1,0 +1,429 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import selfcheck from '@/data/selfcheck.json';
+import { withBase } from '@/lib/paths';
+
+const baseUrl = withBase('/');
+---
+
+<BaseLayout
+  title="Tự kiểm tra 3 phút · Sống Đáng Giá"
+  description="Trả lời nhanh vài chục câu hỏi theo độ tuổi và thói quen để biết việc nào bạn đã làm tốt và những việc nào nên ưu tiên làm trước."
+>
+  <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
+    <header class="max-w-3xl border-b border-[var(--border)] pb-8">
+      <h1 class="font-display text-3xl sm:text-5xl font-semibold tracking-tight text-[var(--ink)] leading-tight text-balance">
+        Tự kiểm tra cuộc sống
+      </h1>
+      <p class="mt-3 text-base sm:text-lg text-[var(--ink-secondary)] leading-relaxed">
+        Không cần làm hết mọi thứ. Đánh dấu nhanh những việc bạn đang làm để lọc ra <strong>những hành động ít tốn kém mà lợi ích lớn nhất</strong> cần ưu tiên trước. Dữ liệu chỉ lưu trên trình duyệt của bạn.
+      </p>
+    </header>
+
+    <div class="mt-8 grid gap-10 lg:grid-cols-12 items-start">
+      <!-- Left: Profile, modules, and questions -->
+      <div class="lg:col-span-7 space-y-8">
+        <!-- Profile -->
+        <section aria-labelledby="sc-profile-heading" class="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-5 sm:p-6">
+          <div class="flex items-center justify-between gap-3">
+            <h2 id="sc-profile-heading" class="text-base font-semibold text-[var(--ink)]">
+              1. Thông tin cơ bản (để lọc đúng độ tuổi &amp; sàng lọc)
+            </h2>
+            <button
+              type="button"
+              id="sc-reset-btn"
+              class="text-xs font-medium text-[var(--ink-muted)] hover:text-[var(--ink)] underline cursor-pointer"
+            >
+              Đặt lại tất cả
+            </button>
+          </div>
+
+          <div class="mt-4 grid gap-4 sm:grid-cols-3">
+            <div>
+              <label for="sc-age" class="block text-xs font-medium text-[var(--ink-secondary)] mb-1.5">
+                Tuổi của bạn
+              </label>
+              <input
+                id="sc-age"
+                type="number"
+                min="0"
+                max="120"
+                inputmode="numeric"
+                placeholder="Vd: 28"
+                class="w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg)] px-3 py-2 text-base sm:text-sm text-[var(--ink)]"
+              />
+            </div>
+
+            <div>
+              <span class="block text-xs font-medium text-[var(--ink-secondary)] mb-1.5">Giới tính</span>
+              <div class="grid grid-cols-2 gap-1.5" role="group" aria-label="Giới tính">
+                <button type="button" data-sc-profile="sex" data-val="m" class="sc-opt-btn rounded-lg border border-[var(--border-strong)] bg-[var(--bg)] px-3 py-2 text-sm text-[var(--ink-secondary)] cursor-pointer">Nam</button>
+                <button type="button" data-sc-profile="sex" data-val="f" class="sc-opt-btn rounded-lg border border-[var(--border-strong)] bg-[var(--bg)] px-3 py-2 text-sm text-[var(--ink-secondary)] cursor-pointer">Nữ</button>
+              </div>
+            </div>
+
+            <div>
+              <span class="block text-xs font-medium text-[var(--ink-secondary)] mb-1.5">Nhà có trẻ &lt; 10 tuổi?</span>
+              <div class="grid grid-cols-2 gap-1.5" role="group" aria-label="Nhà có trẻ dưới 10 tuổi">
+                <button type="button" data-sc-profile="kid10" data-val="y" class="sc-opt-btn rounded-lg border border-[var(--border-strong)] bg-[var(--bg)] px-3 py-2 text-sm text-[var(--ink-secondary)] cursor-pointer">Có</button>
+                <button type="button" data-sc-profile="kid10" data-val="n" class="sc-opt-btn rounded-lg border border-[var(--border-strong)] bg-[var(--bg)] px-3 py-2 text-sm text-[var(--ink-secondary)] cursor-pointer">Không</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-5 pt-4 border-t border-[var(--border)]">
+            <span class="block text-xs font-medium text-[var(--ink-secondary)] mb-2">
+              2. Chủ đề muốn kiểm tra (bấm để bật / tắt)
+            </span>
+            <div class="flex flex-wrap gap-2">
+              {selfcheck.mods.map((m) => {
+                const label = m.charAt(0).toUpperCase() + m.slice(1);
+                return (
+                  <button
+                    type="button"
+                    data-sc-mod={m}
+                    aria-pressed="true"
+                    class="sc-mod-btn rounded-lg border border-[var(--accent)] bg-[var(--accent-soft)] px-3 py-1.5 text-xs font-medium text-[var(--accent)] cursor-pointer transition-colors"
+                  >
+                    {label}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+
+        <!-- Questions container (hydrated from selfcheck JSON) -->
+        <div id="sc-groups" class="space-y-8"></div>
+      </div>
+
+      <!-- Right: Live Priorities Panel -->
+      <aside class="lg:col-span-5 lg:sticky lg:top-20 space-y-5">
+        <div class="rounded-xl border border-[var(--border-strong)] bg-[var(--surface)] p-5 sm:p-6 shadow-[var(--shadow-card)]">
+          <div class="flex items-baseline justify-between gap-2">
+            <h2 class="font-display text-2xl font-semibold text-[var(--ink)]">Ưu tiên nên làm trước</h2>
+            <span id="sc-progress-text" class="font-mono-num text-xs text-[var(--ink-muted)]">0 / 0 câu</span>
+          </div>
+
+          <div class="mt-3 h-1.5 w-full overflow-hidden rounded-full bg-[var(--surface-muted)]">
+            <div id="sc-progress-bar" class="h-full w-0 bg-[var(--accent)] transition-[width] duration-200"></div>
+          </div>
+
+          <div id="sc-summary-stats" class="mt-4 grid grid-cols-3 gap-2 text-center">
+            <div class="rounded-lg bg-[var(--bg)] p-2.5">
+              <div id="sc-count-yes" class="font-mono-num text-lg font-semibold text-[var(--grade-a)]">0</div>
+              <div class="text-[11px] text-[var(--ink-muted)]">Đã làm</div>
+            </div>
+            <div class="rounded-lg bg-[var(--bg)] p-2.5">
+              <div id="sc-count-no" class="font-mono-num text-lg font-semibold text-[var(--amber)]">0</div>
+              <div class="text-[11px] text-[var(--ink-muted)]">Cần làm</div>
+            </div>
+            <div class="rounded-lg bg-[var(--bg)] p-2.5">
+              <div id="sc-count-skip" class="font-mono-num text-lg font-semibold text-[var(--ink-secondary)]">0</div>
+              <div class="text-[11px] text-[var(--ink-muted)]">Bỏ qua</div>
+            </div>
+          </div>
+
+          <div class="mt-5 border-t border-[var(--border)] pt-4">
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <p class="text-xs font-medium text-[var(--ink-secondary)]">
+                Xếp theo chi phí thấp &amp; bằng chứng cao nhất
+              </p>
+              <button
+                type="button"
+                id="sc-copy-plan"
+                class="whitespace-nowrap shrink-0 rounded-md border border-[var(--border-strong)] bg-[var(--bg)] px-2.5 py-1 text-xs font-medium text-[var(--ink)] hover:border-[var(--accent)] cursor-pointer disabled:opacity-40"
+              >
+                Sao chép danh sách
+              </button>
+            </div>
+            <div id="sc-priorities" class="max-h-[55vh] overflow-y-auto space-y-2.5 pr-1">
+              <p class="text-sm text-[var(--ink-muted)] py-4">
+                Hãy chọn <strong>“Chưa làm”</strong> ở bất kỳ câu nào bên trái để nhận danh sách việc cần ưu tiên ngay tại đây.
+              </p>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</BaseLayout>
+
+<script define:vars={{ selfcheckData: selfcheck, baseUrl }}>
+  const STORE_KEY = 'htlb-selfcheck-v1';
+  const MONEY_W = { '0': 0, 'ít': 1, 'nhiều': 2, '': 1 };
+  const TIME_W = { 'ít': 0, 'vừa': 1, 'nhiều': 2, '': 1 };
+  const WILL_W = { 'không': 0, 'ít': 1, 'có': 2, '': 1 };
+  const GRADE_W = { A: 0, B: 1, C: 2 };
+
+  function joinUrl(path) {
+    const cleanBase = baseUrl.endsWith('/') ? baseUrl.slice(0, -1) : baseUrl;
+    return `${cleanBase}${path}`;
+  }
+
+  function escapeHtml(s) {
+    return String(s || '').replace(/[&<>"]/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]));
+  }
+
+  function initSelfCheck() {
+    const groupsEl = document.getElementById('sc-groups');
+    const ageInput = document.getElementById('sc-age');
+    const resetBtn = document.getElementById('sc-reset-btn');
+    const copyBtn = document.getElementById('sc-copy-plan');
+    if (!groupsEl || !ageInput || !resetBtn || !copyBtn) return;
+
+    let ans = {};
+    try {
+      ans = JSON.parse(localStorage.getItem(STORE_KEY) || '{}') || {};
+    } catch {
+      ans = {};
+    }
+
+    function save() {
+      try {
+        localStorage.setItem(STORE_KEY, JSON.stringify(ans));
+      } catch {}
+    }
+
+    function profileDone() {
+      const age = ans['p:ageYears'];
+      const validAge = age !== undefined && age !== null && String(age).trim() !== '' && Number.isInteger(Number(age)) && Number(age) >= 0 && Number(age) <= 120;
+      return validAge && Boolean(ans['p:sex']) && Boolean(ans['p:kid10']);
+    }
+
+    function matchesWhen(when) {
+      if (!when) return true;
+      if (!profileDone()) return false;
+      const age = Number(ans['p:ageYears']);
+      if (when.minAge && age < when.minAge) return false;
+      if (when.sex && ans['p:sex'] !== when.sex) return false;
+      if (when.kid10 && ans['p:kid10'] !== when.kid10) return false;
+      return true;
+    }
+
+    function modOn(m) {
+      return ans[`mod:${m}`] !== 'off';
+    }
+
+    function syncProfileUI() {
+      ageInput.value = ans['p:ageYears'] ?? '';
+      document.querySelectorAll('.sc-opt-btn').forEach((btn) => {
+        const key = `p:${btn.dataset.scProfile}`;
+        const active = ans[key] === btn.dataset.val;
+        btn.className = `sc-opt-btn rounded-lg border px-3 py-2 text-sm cursor-pointer transition-colors ${
+          active
+            ? 'border-[var(--accent)] bg-[var(--accent)] text-[var(--accent-ink)] font-medium'
+            : 'border-[var(--border-strong)] bg-[var(--bg)] text-[var(--ink-secondary)] hover:border-[var(--accent)]'
+        }`;
+      });
+      document.querySelectorAll('.sc-mod-btn').forEach((btn) => {
+        const on = modOn(btn.dataset.scMod);
+        btn.setAttribute('aria-pressed', String(on));
+        btn.className = `sc-mod-btn rounded-lg border px-3 py-1.5 text-xs font-medium cursor-pointer transition-colors ${
+          on
+            ? 'border-[var(--accent)] bg-[var(--accent-soft)] text-[var(--accent)]'
+            : 'border-[var(--border)] bg-[var(--bg)] text-[var(--ink-muted)] opacity-70'
+        }`;
+      });
+    }
+
+    function renderAll() {
+      syncProfileUI();
+
+      let totalActive = 0;
+      let yesCount = 0;
+      let noCount = 0;
+      let skipCount = 0;
+      const todoItems = [];
+
+      const htmlParts = [];
+
+      for (const group of selfcheckData.groups) {
+        if (!modOn(group.mod)) continue;
+        const activeQs = group.qs.filter((q) => matchesWhen(q.when));
+        if (activeQs.length === 0) continue;
+
+        const qHtml = activeQs
+          .map((q) => {
+            totalActive += 1;
+            const val = ans[q.id];
+            if (val === 'y') yesCount += 1;
+            else if (val === 'n') {
+              noCount += 1;
+              todoItems.push(q);
+            } else if (val === 's') skipCount += 1;
+
+            const btnCls = (choice) => {
+              const isAct = val === choice;
+              if (!isAct) {
+                return 'rounded-md border border-[var(--border-strong)] bg-[var(--bg)] px-2.5 py-1.5 text-xs font-medium text-[var(--ink-secondary)] hover:border-[var(--accent)] cursor-pointer transition-colors';
+              }
+              if (choice === 'y') {
+                return 'rounded-md border border-[var(--grade-a)] bg-[var(--grade-a-bg)] px-2.5 py-1.5 text-xs font-semibold text-[var(--grade-a)] cursor-pointer';
+              }
+              if (choice === 'n') {
+                return 'rounded-md border border-[var(--amber)] bg-[var(--amber-soft)] px-2.5 py-1.5 text-xs font-semibold text-[var(--amber)] cursor-pointer';
+              }
+              return 'rounded-md border border-[var(--border-strong)] bg-[var(--surface-muted)] px-2.5 py-1.5 text-xs font-semibold text-[var(--ink)] cursor-pointer';
+            };
+
+            const entryHref = q.chapterSlug ? joinUrl(`/chuong/${q.chapterSlug}#${q.entryId}`) : '#';
+
+            return `
+              <div class="py-4 border-b border-[var(--border)] last:border-b-0 flex flex-col sm:flex-row sm:items-start justify-between gap-3">
+                <div class="space-y-1 flex-1">
+                  <div class="text-sm sm:text-[15px] font-medium text-[var(--ink)] leading-snug">
+                    ${escapeHtml(q.text)}
+                  </div>
+                  ${q.hint ? `<p class="text-xs text-[var(--ink-muted)] leading-relaxed">${escapeHtml(q.hint)}</p>` : ''}
+                  <div class="pt-0.5">
+                    <a href="${escapeHtml(entryHref)}" class="text-xs text-[var(--accent)] underline hover:opacity-80">
+                      Xem dẫn chứng gốc (Ch.${q.chapterNum} · Hạng ${q.grade})
+                    </a>
+                  </div>
+                </div>
+                <div class="flex items-center gap-1.5 shrink-0" role="group" aria-label="${escapeHtml(q.text)}">
+                  <button type="button" data-qid="${escapeHtml(q.id)}" data-choice="y" class="${btnCls('y')}">Đã làm</button>
+                  <button type="button" data-qid="${escapeHtml(q.id)}" data-choice="n" class="${btnCls('n')}">Chưa làm</button>
+                  <button type="button" data-qid="${escapeHtml(q.id)}" data-choice="s" class="${btnCls('s')}">Bỏ qua</button>
+                </div>
+              </div>
+            `;
+          })
+          .join('');
+
+        htmlParts.push(`
+          <section class="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-5 sm:p-6">
+            <div class="flex items-baseline justify-between gap-2 border-b border-[var(--border)] pb-3 mb-1">
+              <h3 class="font-display text-xl font-semibold text-[var(--ink)]">${escapeHtml(group.name)}</h3>
+              <span class="font-mono-num text-xs text-[var(--ink-muted)]">${activeQs.length} mục</span>
+            </div>
+            <div>${qHtml}</div>
+          </section>
+        `);
+      }
+
+      if (!profileDone()) {
+        htmlParts.push(`
+          <div class="rounded-xl border border-[var(--amber-border)] bg-[var(--amber-soft)] p-4 text-xs text-[var(--ink)]">
+            Nhập đủ <strong>Tuổi, Giới tính và Tình trạng có trẻ nhỏ</strong> ở mục 1 để mở thêm các câu tầm soát và an toàn đặc thù theo độ tuổi.
+          </div>
+        `);
+      }
+
+      groupsEl.innerHTML = htmlParts.join('');
+
+      // Bind question buttons
+      groupsEl.querySelectorAll('button[data-qid]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const qid = btn.dataset.qid;
+          const choice = btn.dataset.choice;
+          if (!qid || !choice) return;
+          if (ans[qid] === choice) delete ans[qid];
+          else ans[qid] = choice;
+          save();
+          renderAll();
+        });
+      });
+
+      // Update counters & progress
+      const answered = yesCount + noCount + skipCount;
+      const pct = totalActive > 0 ? Math.round((answered / totalActive) * 100) : 0;
+      document.getElementById('sc-progress-text').textContent = `${answered} / ${totalActive} câu (${pct}%)`;
+      document.getElementById('sc-progress-bar').style.width = `${pct}%`;
+      document.getElementById('sc-count-yes').textContent = String(yesCount);
+      document.getElementById('sc-count-no').textContent = String(noCount);
+      document.getElementById('sc-count-skip').textContent = String(skipCount);
+
+      // Sort priority list: lowest money + lowest time + lowest will + highest grade
+      todoItems.sort((a, b) => {
+        const score = (q) =>
+          (MONEY_W[q.tags?.money ?? ''] ?? 1) * 100 +
+          (TIME_W[q.tags?.time ?? ''] ?? 1) * 30 +
+          (WILL_W[q.tags?.will ?? ''] ?? 1) * 10 +
+          (GRADE_W[q.grade ?? 'C'] ?? 2);
+        return score(a) - score(b);
+      });
+
+      const prioritiesEl = document.getElementById('sc-priorities');
+      if (todoItems.length === 0) {
+        prioritiesEl.innerHTML = `<p class="text-sm text-[var(--ink-muted)] py-3">Chọn <strong>“Chưa làm”</strong> ở các câu hỏi bên trái — danh sách ưu tiên lợi ích cao, tốn ít công nhất sẽ tự động xếp hạng tại đây.</p>`;
+        copyBtn.disabled = true;
+      } else {
+        copyBtn.disabled = false;
+        prioritiesEl.innerHTML = todoItems
+          .map((q, idx) => {
+            const href = q.chapterSlug ? joinUrl(`/chuong/${q.chapterSlug}#${q.entryId}`) : '#';
+            const moneyTxt = q.tags?.money === '0' ? '0đ' : q.tags?.money === 'ít' ? 'ít tiền' : 'có chi phí';
+            return `
+              <a href="${escapeHtml(href)}" class="block rounded-lg border border-[var(--border)] bg-[var(--bg)] p-3 no-underline hover:border-[var(--accent)] transition-colors">
+                <div class="flex items-start justify-between gap-2">
+                  <span class="text-sm font-medium text-[var(--ink)] leading-snug">
+                    <span class="font-mono-num text-xs text-[var(--ink-muted)] mr-1.5">#${idx + 1}</span>
+                    ${escapeHtml(q.entryTitle)}
+                  </span>
+                  <span class="grade-pill shrink-0" data-grade="${escapeHtml(q.grade)}">${escapeHtml(q.grade)}</span>
+                </div>
+                <div class="mt-1.5 flex flex-wrap gap-2 font-mono-num text-[11px] text-[var(--ink-muted)]">
+                  <span>Ch.${q.chapterNum}</span>
+                  <span>· ${escapeHtml(moneyTxt)}</span>
+                </div>
+                ${q.plain ? `<p class="mt-1.5 text-xs text-[var(--ink-secondary)] line-clamp-2">${escapeHtml(q.plain)}</p>` : ''}
+              </a>
+            `;
+          })
+          .join('');
+      }
+
+      copyBtn.onclick = async () => {
+        if (todoItems.length === 0) return;
+        const lines = todoItems.map(
+          (q, i) => `${i + 1}. [ ] ${q.entryTitle} (Ch.${q.chapterNum}, Hạng ${q.grade}${q.cost ? ` — Chi phí: ${q.cost}` : ''})`
+        );
+        const text = `Danh sách việc ưu tiên từ Cẩm nang Sống Đáng Giá:\n\n${lines.join('\n')}`;
+        try {
+          await navigator.clipboard.writeText(text);
+          const orig = copyBtn.textContent;
+          copyBtn.textContent = 'Đã sao chép!';
+          setTimeout(() => {
+            copyBtn.textContent = orig;
+          }, 1800);
+        } catch {}
+      };
+    }
+
+    ageInput.oninput = () => {
+      ans['p:ageYears'] = ageInput.value.trim();
+      save();
+      renderAll();
+    };
+
+    document.querySelectorAll('.sc-opt-btn').forEach((btn) => {
+      btn.onclick = () => {
+        const key = `p:${btn.dataset.scProfile}`;
+        ans[key] = btn.dataset.val;
+        save();
+        renderAll();
+      };
+    });
+
+    document.querySelectorAll('.sc-mod-btn').forEach((btn) => {
+      btn.onclick = () => {
+        const key = `mod:${btn.dataset.scMod}`;
+        ans[key] = ans[key] === 'off' ? 'on' : 'off';
+        save();
+        renderAll();
+      };
+    });
+
+    resetBtn.onclick = () => {
+      ans = {};
+      save();
+      renderAll();
+    };
+
+    renderAll();
+  }
+
+  document.addEventListener('astro:page-load', initSelfCheck);
+</script>

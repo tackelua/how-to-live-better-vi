@@ -1,0 +1,511 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import chapters from '@/data/chapters.json';
+import essays from '@/data/essays.json';
+import pillars from '@/data/pillars.json';
+import meta from '@/data/meta.json';
+import editorial from '@/data/editorial.json';
+import { withBase } from '@/lib/paths';
+
+const chapterByNum = new Map(chapters.map((c) => [c.num, c]));
+const edChapters = editorial.chapters as Record<
+  string,
+  { pillarId: string; deck: string; highlights: string[]; quickWinIds: string[] }
+>;
+const edEssays = editorial.essays as Record<string, { deck: string; tag: string }>;
+
+// Build 5 interactive life-situation tabs for the Hero specimen panel using real entries
+const situationConfig = [
+  {
+    id: 'health',
+    label: 'Sức khỏe',
+    chapterNums: [1, 2, 34],
+  },
+  {
+    id: 'money',
+    label: 'Tiền & Nhà',
+    chapterNums: [5, 15, 7],
+  },
+  {
+    id: 'law',
+    label: 'Pháp luật VN',
+    chapterNums: [9, 11, 19],
+  },
+  {
+    id: 'family',
+    label: 'Gia đình',
+    chapterNums: [10, 20, 17],
+  },
+  {
+    id: 'emergency',
+    label: 'Khẩn cấp',
+    chapterNums: [13, 35, 36],
+  },
+];
+
+const situations = situationConfig.map((cfg) => {
+  const picks = cfg.chapterNums
+    .map((num) => {
+      const ch = chapterByNum.get(num);
+      if (!ch) return null;
+      const qwId = edChapters[ch.slug]?.quickWinIds?.[0];
+      const entry =
+        ch.entries.find((e) => e.id === qwId) ||
+        ch.entries.find((e) => e.tags?.money === '0' && e.grade === 'A') ||
+        ch.entries[0];
+      if (!entry) return null;
+      return {
+        chapterNum: ch.num,
+        chapterSlug: ch.slug,
+        id: entry.id,
+        title: entry.title,
+        grade: entry.grade,
+        money: entry.tags?.money || '',
+        plain: entry.plain,
+      };
+    })
+    .filter((x): x is NonNullable<typeof x> => Boolean(x));
+
+  return { id: cfg.id, label: cfg.label, picks };
+});
+
+// 6 high-impact Zero-Cost Grade-A Quick Wins across diverse chapters
+const quickWinTargetChapters = [1, 2, 3, 5, 13, 24];
+const quickWins = quickWinTargetChapters
+  .map((num) => {
+    const ch = chapterByNum.get(num);
+    if (!ch) return null;
+    const qwId = edChapters[ch.slug]?.quickWinIds?.[0];
+    const entry =
+      ch.entries.find((e) => e.id === qwId && e.tags?.money === '0' && e.grade === 'A') ||
+      ch.entries.find((e) => e.tags?.money === '0' && e.grade === 'A') ||
+      ch.entries[0];
+    if (!entry) return null;
+    return {
+      chapterNum: ch.num,
+      chapterTitle: ch.title,
+      chapterSlug: ch.slug,
+      entry,
+    };
+  })
+  .filter((x): x is NonNullable<typeof x> => Boolean(x));
+
+const featuredEssay = essays[0];
+const otherEssays = essays.slice(1);
+
+const pillarBlocks = pillars.map((pillar) => ({
+  pillar,
+  chapters: pillar.chapters
+    .map((num) => chapterByNum.get(num))
+    .filter((c): c is NonNullable<typeof c> => Boolean(c)),
+}));
+
+const chapterIdPairs = chapters.map((c) => [c.slug, c.entries.map((e) => e.id)]);
+---
+
+<BaseLayout
+  title="Sống Đáng Giá · Cẩm nang sống thực chứng tiếng Việt (HowToLiveBetter)"
+  description={`Trải nghiệm đọc hiện đại cho ${meta.counts.entries} lời khuyên có dẫn chứng khoa học và pháp luật Việt Nam, chia theo ${meta.counts.chapters} chương và ${meta.counts.essays} chuyên đề thực tiễn.`}
+>
+  <!-- HERO: Asymmetric 12-column editorial opening -->
+  <section class="border-b border-[var(--border)] bg-[var(--bg)]">
+    <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16 lg:py-20">
+      <div class="grid gap-10 lg:grid-cols-12 lg:items-start">
+        <div class="lg:col-span-7 space-y-6">
+          <h1
+            data-hero-title
+            class="font-display text-4xl sm:text-5xl lg:text-[3.55rem] font-semibold tracking-tight text-[var(--ink)] leading-[1.09] text-balance"
+          >
+            Sống lâu hơn, ít mất tiền oan, và biết làm gì khi gặp chuyện.
+          </h1>
+
+          <p data-hero-fade class="text-base sm:text-lg text-[var(--ink-secondary)] leading-relaxed max-w-[58ch]">
+            {meta.counts.entries} lời khuyên chắt lọc từ tài liệu khoa học và văn bản pháp luật Việt Nam. Mỗi mục đều đặt lên bàn cân ba thứ thực tế: bạn bỏ ra bao nhiêu <strong>tiền, thời gian, ý chí</strong> — và đổi lại được gì.
+          </p>
+
+          <div data-hero-fade class="flex flex-wrap items-center gap-3 pt-1">
+            <a
+              href={withBase('/chuong/01-dung-chet-som')}
+              class="inline-flex items-center gap-2 rounded-lg bg-[var(--accent)] px-5 py-3 text-sm font-medium text-[var(--accent-ink)] no-underline hover:bg-[var(--accent-hover)] transition-colors"
+            >
+              Đọc từ Chương 1
+            </a>
+            <a
+              href={withBase('/tu-kiem-tra')}
+              class="inline-flex items-center gap-2 rounded-lg border border-[var(--border-strong)] bg-[var(--surface)] px-5 py-3 text-sm font-medium text-[var(--ink)] no-underline hover:border-[var(--accent)] transition-colors"
+            >
+              Tự kiểm tra 3 phút
+            </a>
+            <a
+              href="#muc-luc"
+              class="px-2 py-2 text-sm font-medium text-[var(--ink-secondary)] underline hover:text-[var(--accent)]"
+            >
+              Xem 36 chương
+            </a>
+          </div>
+
+          <p data-hero-fade class="pt-2 font-mono-num text-xs text-[var(--ink-muted)] flex flex-wrap gap-x-4 gap-y-1">
+            <span>{meta.counts.chapters} chương Việt hóa</span>
+            <span>{meta.counts.essays} chuyên đề dài</span>
+            <span>{meta.counts.gradeA} mục bằng chứng hạng A</span>
+            <span>{meta.counts.freeEntries} việc chi phí 0 đồng</span>
+          </p>
+        </div>
+
+        <!-- Right: Interactive Situation Specimen -->
+        <div data-hero-fade class="lg:col-span-5">
+          <div class="rounded-xl border border-[var(--border-strong)] bg-[var(--surface)] p-5 shadow-[var(--shadow-card)]">
+            <div class="flex items-center justify-between gap-2 pb-3 border-b border-[var(--border)]">
+              <p class="text-xs font-semibold text-[var(--ink)]">Hôm nay bạn đang cần việc gì?</p>
+              <span class="font-mono-num text-[11px] text-[var(--ink-muted)]">3 gợi ý tiêu biểu</span>
+            </div>
+
+            <div class="mt-3 flex flex-wrap gap-1.5" role="tablist" aria-label="Chọn tình huống quan tâm">
+              {situations.map((s, idx) => (
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={idx === 0 ? 'true' : 'false'}
+                  data-sit-tab={s.id}
+                  class={`sit-tab-btn rounded-md px-2.5 py-1.5 text-xs font-medium cursor-pointer transition-colors ${
+                    idx === 0
+                      ? 'bg-[var(--accent)] text-[var(--accent-ink)]'
+                      : 'bg-[var(--bg)] text-[var(--ink-secondary)] border border-[var(--border)] hover:border-[var(--accent)]'
+                  }`}
+                >
+                  {s.label}
+                </button>
+              ))}
+            </div>
+
+            <div class="mt-4 divide-y divide-[var(--border)]">
+              {situations.map((s, idx) => (
+                <div data-sit-panel={s.id} hidden={idx !== 0} class="divide-y divide-[var(--border)]">
+                  {s.picks.map((pick) => (
+                    <a
+                      href={withBase(`/chuong/${pick.chapterSlug}#${pick.id}`)}
+                      class="group block py-3.5 first:pt-1 last:pb-1 no-underline"
+                    >
+                      <div class="flex items-start justify-between gap-2">
+                        <span class="text-sm font-medium text-[var(--ink)] group-hover:text-[var(--accent)] transition-colors leading-snug">
+                          {pick.title}
+                        </span>
+                        <span class="grade-pill shrink-0" data-grade={pick.grade}>{pick.grade}</span>
+                      </div>
+                      <p class="mt-1 text-xs text-[var(--ink-secondary)] line-clamp-2 leading-relaxed">
+                        {pick.plain}
+                      </p>
+                      <span class="mt-1.5 inline-block font-mono-num text-[11px] text-[var(--ink-muted)]">
+                        Chương {pick.chapterNum}{pick.money === '0' ? ' · 0 đồng' : ''}
+                      </span>
+                    </a>
+                  ))}
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUICK WINS: Zero-cost Grade A -->
+  <section class="border-b border-[var(--border)] bg-[var(--surface)]">
+    <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-14">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+        <div>
+          <h2 class="font-display text-2xl sm:text-3xl font-semibold text-[var(--ink)] tracking-tight">
+            Đọc 2 phút, làm ngay hôm nay
+          </h2>
+          <p class="mt-1.5 text-sm text-[var(--ink-secondary)]">
+            Những việc chi phí 0 đồng, mất vài giây nhưng có bằng chứng hạng A bảo vệ sức khỏe và túi tiền.
+          </p>
+        </div>
+        <button
+          type="button"
+          data-open-search
+          class="self-start sm:self-auto text-xs font-medium text-[var(--accent)] underline cursor-pointer"
+        >
+          Tra cứu tất cả 785 mục (⌘K)
+        </button>
+      </div>
+
+      <div class="grid gap-x-8 gap-y-6 md:grid-cols-2 lg:grid-cols-3">
+        {quickWins.map((qw) => (
+          <a
+            href={withBase(`/chuong/${qw.chapterSlug}#${qw.entry.id}`)}
+            class="group flex flex-col justify-between border-t border-[var(--border-strong)] pt-4 no-underline"
+          >
+            <div>
+              <div class="flex items-center justify-between gap-2 text-xs">
+                <span class="font-mono-num text-[var(--ink-muted)]">
+                  Ch.{qw.chapterNum} · {qw.chapterTitle}
+                </span>
+                <span class="grade-pill" data-grade={qw.entry.grade}>Hạng {qw.entry.grade}</span>
+              </div>
+              <h3 class="mt-2.5 text-base font-semibold text-[var(--ink)] group-hover:text-[var(--accent)] transition-colors leading-snug">
+                {qw.entry.title}
+              </h3>
+              <p class="mt-2 text-sm text-[var(--ink-secondary)] line-clamp-3 leading-relaxed">
+                {qw.entry.plain}
+              </p>
+            </div>
+            <span class="mt-3 font-mono-num text-xs text-[var(--accent)]">
+              Chi phí: 0 đồng · Xem dẫn chứng
+            </span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 PILLARS & 36 CHAPTERS DIRECTORY -->
+  <section id="muc-luc" class="scroll-mt-16 bg-[var(--bg)]">
+    <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-16">
+      <div class="max-w-2xl">
+        <h2 class="font-display text-3xl sm:text-4xl font-semibold text-[var(--ink)] tracking-tight">
+          Bản đồ 6 trụ cột cuộc sống
+        </h2>
+        <p class="mt-2.5 text-base text-[var(--ink-secondary)]">
+          36 chương được sắp theo sáu mảng thiết yếu để bạn chọn đọc đúng phần đời mình đang quan tâm, không phải đọc dàn trải từ đầu đến cuối.
+        </p>
+      </div>
+
+      <!-- Sticky quick jump pills -->
+      <nav aria-label="Nhảy nhanh tới trụ cột" class="mt-6 flex flex-wrap gap-2">
+        {pillars.map((p) => (
+          <a
+            href={`#${p.id}`}
+            class="rounded-lg border border-[var(--border-strong)] bg-[var(--surface)] px-3 py-1.5 text-xs font-medium text-[var(--ink-secondary)] no-underline hover:border-[var(--accent)] hover:text-[var(--ink)] transition-colors"
+          >
+            <span class="font-mono-num text-[var(--ink-muted)] mr-1">{p.order}.</span>
+            {p.shortName}
+          </a>
+        ))}
+      </nav>
+
+      <div class="mt-10 space-y-14">
+        {pillarBlocks.map(({ pillar, chapters: pillarChapters }) => (
+            <div id={pillar.id} class="scroll-mt-20 grid gap-6 lg:grid-cols-12 border-t border-[var(--border-strong)] pt-8">
+              <div class="lg:col-span-4 lg:sticky lg:top-20 self-start space-y-2">
+                <span class="font-mono-num text-xs text-[var(--accent)] font-medium">
+                  Trụ cột {pillar.order} / 6
+                </span>
+                <h3 class="font-display text-2xl sm:text-[1.7rem] font-semibold text-[var(--ink)] leading-snug">
+                  {pillar.name}
+                </h3>
+                <p class="text-sm text-[var(--ink-secondary)] leading-relaxed">
+                  {pillar.description}
+                </p>
+              </div>
+
+              <div class="lg:col-span-8 divide-y divide-[var(--border)] rounded-xl border border-[var(--border)] bg-[var(--surface)] px-5">
+                {pillarChapters.map((ch) => {
+                  const ed = edChapters[ch.slug];
+                  return (
+                    <a
+                      href={withBase(`/chuong/${ch.slug}`)}
+                      class="group block py-4 sm:py-5 no-underline"
+                    >
+                      <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1.5">
+                        <h4 class="text-base sm:text-[1.06rem] font-semibold text-[var(--ink)] group-hover:text-[var(--accent)] transition-colors">
+                          <span class="font-mono-num text-xs font-medium text-[var(--ink-muted)] mr-2">
+                            {String(ch.num).padStart(2, '0')}
+                          </span>
+                          {ch.title}
+                        </h4>
+                        <div class="flex items-center gap-2 shrink-0 font-mono-num text-xs text-[var(--ink-muted)]">
+                          <span>{ch.entriesCount} mục</span>
+                          <span>·</span>
+                          <span>~{ch.readingMinutes}p</span>
+                          <span
+                            data-ch-progress={ch.slug}
+                            data-ch-total={ch.entriesCount}
+                            class="hidden rounded bg-[var(--accent-soft)] px-1.5 py-0.5 text-[11px] font-medium text-[var(--accent)]"
+                          ></span>
+                        </div>
+                      </div>
+                      {ed?.deck && (
+                        <p class="mt-1.5 text-sm text-[var(--ink-secondary)] leading-relaxed">
+                          {ed.deck}
+                        </p>
+                      )}
+                    </a>
+                  );
+                })}
+              </div>
+            </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 10 LONGFORM ESSAYS -->
+  <section id="chuyen-de" class="scroll-mt-16 border-t border-[var(--border)] bg-[var(--surface)]">
+    <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-16">
+      <div class="max-w-2xl mb-8">
+        <h2 class="font-display text-3xl sm:text-4xl font-semibold text-[var(--ink)] tracking-tight">
+          10 bài chuyên đề chuyên sâu
+        </h2>
+        <p class="mt-2.5 text-base text-[var(--ink-secondary)]">
+          Những bài viết theo dòng thời gian và tình huống lớn trong đời — kèm bảng đối chiếu chi tiết quy định tại Việt Nam.
+        </p>
+      </div>
+
+      {featuredEssay && (
+        <a
+          href={withBase(`/chuyen-de/${featuredEssay.slug}`)}
+          class="group mb-8 block rounded-xl border border-[var(--border-strong)] bg-[var(--bg)] p-6 sm:p-8 no-underline hover:border-[var(--accent)] transition-colors"
+        >
+          <div class="flex flex-wrap items-center gap-2 text-xs mb-3">
+            <span class="rounded bg-[var(--accent)] px-2.5 py-0.5 font-medium text-[var(--accent-ink)]">
+              {edEssays[featuredEssay.slug]?.tag || 'Tra cứu trọng tâm'}
+            </span>
+            <span class="font-mono-num text-[var(--ink-muted)]">~{featuredEssay.readingMinutes} phút đọc</span>
+          </div>
+          <h3 class="font-display text-2xl sm:text-3xl font-semibold text-[var(--ink)] group-hover:text-[var(--accent)] transition-colors">
+            {featuredEssay.title}
+          </h3>
+          {edEssays[featuredEssay.slug]?.deck && (
+            <p class="mt-2.5 text-sm sm:text-base text-[var(--ink-secondary)] max-w-3xl leading-relaxed">
+              {edEssays[featuredEssay.slug].deck}
+            </p>
+          )}
+        </a>
+      )}
+
+      <div class="grid gap-x-8 gap-y-6 md:grid-cols-2 lg:grid-cols-3">
+        {otherEssays.map((es) => {
+          const metaEs = edEssays[es.slug];
+          return (
+            <a
+              href={withBase(`/chuyen-de/${es.slug}`)}
+              class="group flex flex-col justify-between border-t border-[var(--border)] pt-4 no-underline"
+            >
+              <div>
+                <div class="flex items-center justify-between gap-2 text-xs">
+                  <span class="font-medium text-[var(--accent)]">{metaEs?.tag || 'Chuyên đề'}</span>
+                  <span class="font-mono-num text-[var(--ink-muted)]">~{es.readingMinutes} phút</span>
+                </div>
+                <h3 class="mt-2 text-base font-semibold text-[var(--ink)] group-hover:text-[var(--accent)] transition-colors leading-snug">
+                  {es.title}
+                </h3>
+                {metaEs?.deck && (
+                  <p class="mt-1.5 text-sm text-[var(--ink-secondary)] line-clamp-2 leading-relaxed">
+                    {metaEs.deck}
+                  </p>
+                )}
+              </div>
+              <span class="mt-3 text-xs font-medium text-[var(--ink-muted)] group-hover:text-[var(--accent)] transition-colors">
+                Đọc chuyên đề
+              </span>
+            </a>
+          );
+        })}
+      </div>
+    </div>
+  </section>
+
+  <!-- SELF-CHECK INVITATION -->
+  <section class="border-t border-[var(--border)] bg-[var(--bg)]">
+    <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+      <div class="rounded-2xl border border-[var(--accent-border)] bg-[var(--accent-soft)] p-7 sm:p-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+        <div class="max-w-2xl space-y-2.5">
+          <h2 class="font-display text-2xl sm:text-3xl font-semibold text-[var(--ink)]">
+            Chưa biết nên bắt đầu từ đâu?
+          </h2>
+          <p class="text-sm sm:text-base text-[var(--ink-secondary)] leading-relaxed">
+            Cuốn sách này là một thực đơn để bạn chọn, không phải danh sách việc phải làm hết. Dành 3 phút trả lời bộ tự kiểm tra theo độ tuổi để biết đâu là những việc <strong>chi phí thấp — hiệu quả cao</strong> bạn nên làm trước.
+          </p>
+        </div>
+        <div class="shrink-0">
+          <a
+            href={withBase('/tu-kiem-tra')}
+            class="inline-flex items-center justify-center rounded-lg bg-[var(--accent)] px-6 py-3.5 text-sm font-medium text-[var(--accent-ink)] no-underline hover:bg-[var(--accent-hover)] transition-colors"
+          >
+            Làm bài Tự kiểm tra ngay
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<script id="htlb-ch-ids" type="application/json" set:html={JSON.stringify(chapterIdPairs)} />
+
+<script>
+  import gsap from 'gsap';
+  import { getStoredProgress } from '@/lib/storage';
+
+  function initHome() {
+    // 1. Authored single GSAP hero entrance (progressive enhancement; stays visible if reduced-motion or no-JS)
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!reduceMotion && !window.__HTLB_HERO_ANIMATED__) {
+      window.__HTLB_HERO_ANIMATED__ = true;
+      const title = document.querySelector('[data-hero-title]');
+      const fades = document.querySelectorAll('[data-hero-fade]');
+      if (title) {
+        gsap.fromTo(
+          title,
+          { y: 16, opacity: 0.25 },
+          { y: 0, opacity: 1, duration: 0.65, ease: 'power3.out', clearProps: 'transform,opacity' }
+        );
+      }
+      if (fades.length) {
+        gsap.fromTo(
+          fades,
+          { y: 12, opacity: 0.35 },
+          { y: 0, opacity: 1, duration: 0.55, stagger: 0.08, delay: 0.08, ease: 'power3.out', clearProps: 'transform,opacity' }
+        );
+      }
+    }
+
+    // 2. Interactive Hero Situation Tabs
+    const tabs = document.querySelectorAll<HTMLButtonElement>('[data-sit-tab]');
+    const panels = document.querySelectorAll<HTMLElement>('[data-sit-panel]');
+    tabs.forEach((tab) => {
+      tab.onclick = () => {
+        const target = tab.dataset.sitTab;
+        tabs.forEach((t) => {
+          const active = t === tab;
+          t.setAttribute('aria-selected', String(active));
+          t.className = `sit-tab-btn rounded-md px-2.5 py-1.5 text-xs font-medium cursor-pointer transition-colors ${
+            active
+              ? 'bg-[var(--accent)] text-[var(--accent-ink)]'
+              : 'bg-[var(--bg)] text-[var(--ink-secondary)] border border-[var(--border)] hover:border-[var(--accent)]'
+          }`;
+        });
+        panels.forEach((p) => {
+          p.hidden = p.dataset.sitPanel !== target;
+        });
+      };
+    });
+
+    // 3. Hydrate per-chapter reading progress pills from localStorage
+    const progress = getStoredProgress();
+    if (Object.keys(progress).length > 0) {
+      const rawMapEl = document.getElementById('htlb-ch-ids');
+      const chapterPairs: [string, string[]][] = rawMapEl ? JSON.parse(rawMapEl.textContent || '[]') : [];
+      const doneByChapter = new Map<string, number>();
+      for (const [slug, ids] of chapterPairs) {
+        let count = 0;
+        for (const id of ids) {
+          if (progress[id]) count += 1;
+        }
+        if (count > 0) doneByChapter.set(slug, count);
+      }
+
+      document.querySelectorAll<HTMLElement>('[data-ch-progress]').forEach((el) => {
+        const slug = el.dataset.chProgress || '';
+        const total = el.dataset.chTotal || '';
+        const count = doneByChapter.get(slug) || 0;
+        if (count > 0) {
+          el.textContent = `${count}/${total} đã làm`;
+          el.classList.remove('hidden');
+        }
+      });
+    }
+  }
+
+  document.addEventListener('astro:page-load', initHome);
+</script>

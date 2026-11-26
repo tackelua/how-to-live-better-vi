@@ -1,0 +1,88 @@
+{
+  "chapters": [
+    {
+      "num": 19,
+      "pillarId": "tien-bac-su-nghiep",
+      "deck": "Nắm rõ mức sàn luật lao động và giữ chứng cứ sớm giúp bạn bảo vệ trọn tiền lương, ngày phép và quyền lợi.",
+      "highlights": [
+        "Làm thêm ngày thường tối thiểu 150%, ngày nghỉ 200%, ngày lễ 300%; nhớ giữ bảng kê.",
+        "Đừng ký đơn xin nghỉ cá nhân thay cho thông báo cho thôi việc, kẻo mất trợ cấp.",
+        "Giữ một bản gốc hợp đồng lao động và kiểm tra sổ bảo hiểm xã hội mỗi quý."
+      ],
+      "quickWinIds": [
+        "entry-phep-nam-12-14-16-ngay-them-01-ngay-moi-05-nam",
+        "entry-bi-cho-nghi-nua-thang-luong-moi-nam-hoac-mot-thang-moi"
+      ]
+    },
+    {
+      "num": 20,
+      "pillarId": "tinh-yeu-gia-dinh",
+      "deck": "Phân biệt rõ quy định pháp luật, hướng dẫn y tế và khuyến cáo quốc tế giúp bạn chăm trẻ sơ sinh an toàn hơn.",
+      "highlights": [
+        "Hỏi trước khi ra viện xem trẻ đã được tiêm viêm gan B và vitamin K1 chưa.",
+        "Trẻ dưới 3 tháng sốt từ 38°C hoặc vàng da sớm cần đi khám ngay, không chờ.",
+        "Đặt trẻ nằm ngửa trên mặt phẳng cứng; không cho trẻ dưới 1 tuổi ăn mật ong."
+      ],
+      "quickWinIds": [
+        "entry-mui-vac-xin-viem-gan-b-trong-24-gio-dau-mien-phi",
+        "entry-tiem-vitamin-k-mot-mui-trong-ngay-dau-va-cau-hoi-phai"
+      ]
+    },
+    {
+      "num": 21,
+      "pillarId": "phap-luat-an-toan",
+      "deck": "Hiểu rõ giới hạn bảo hộ công dân và chuẩn bị đủ giấy tờ, bảo hiểm giúp bạn vững vàng khi ra nước ngoài.",
+      "highlights": [
+        "Lưu số trực bảo hộ (+84) 981.84.84.84 và số cơ quan đại diện tại ba nơi.",
+        "Kiểm tra hộ chiếu còn hạn ít nhất 6 tháng và đọc kỹ mục vận chuyển y tế.",
+        "Mang quá 5.000 USD hoặc 15 triệu đồng phải khai hải quan; không cho mượn hộ chiếu."
+      ],
+      "quickWinIds": [
+        "entry-luu-so-truc-bao-ho-cong-dan-vao-ba-cho-va-luu",
+        "entry-truoc-khi-mua-ve-tra-khuyen-cao-cua-bo-ngoai-giao-kiem"
+      ]
+    },
+    {
+      "num": 22,
+      "pillarId": "nang-luong-thoi-gian",
+      "deck": "Tách bạch nguyên tắc an toàn nơi vui chơi và các cách vận động, hít thở có bằng chứng giúp hạ căng thẳng thực chất.",
+      "highlights": [
+        "Vào karaoke hay quán bar, hãy kiểm tra hai lối thoát hiểm mở được trước khi ngồi.",
+        "Đi bộ nhanh hoặc chạy đều giúp giảm triệu chứng trầm cảm theo tổng hợp nghiên cứu.",
+        "Đội mũ bảo hiểm khi đi xe đạp điện và tránh xông hơi sau khi uống rượu."
+      ],
+      "quickWinIds": [
+        "entry-nguoi-du-tieu-chuan-tram-cam-di-bo-nhanh-hoac-chay-tinh",
+        "entry-dap-xe-xe-dap-dien-patin-truot-van-doi-mu-bao-hiem"
+      ]
+    },
+    {
+      "num": 23,
+      "pillarId": "nang-luong-thoi-gian",
+      "deck": "Đánh giá đúng giá trị bằng cấp, quyền lợi học nghề và áp dụng phương pháp tự kiểm tra giúp việc học sinh lời thật.",
+      "highlights": [
+        "Gấp sách tự trả lời và chia buổi học ra nhiều ngày giúp nhớ lâu hơn đọc lại.",
+        "Trước khi mua chứng chỉ, hỏi rõ đơn vị cấp, văn bản quy định và nơi tra cứu.",
+        "Người đang hưởng trợ cấp thất nghiệp được quỹ hỗ trợ tối đa 4,5 triệu đồng học phí."
+      ],
+      "quickWinIds": [
+        "entry-hoc-xong-mot-bai-thi-gap-sach-lai-tu-tra-loi-dung",
+        "entry-cung-chung-ay-gio-chia-ra-nhieu-ngay-thay-vi-hoc-mot"
+      ]
+    },
+    {
+      "num": 24,
+      "pillarId": "suc-khoe-tuoi-tho",
+      "deck": "Hiểu đúng mức hưởng bảo hiểm theo cấp bệnh viện, quyền cấp cứu và hồ sơ bệnh án giúp bạn đi khám chủ động hơn.",
+      "highlights": [
+        "Khám tại trạm y tế hưởng 100%; tự vào nội trú chuyên sâu còn 40% mức hưởng.",
+        "Đang cấp cứu luôn được xử trí trước kể cả khi chưa kịp mang tiền hay giấy tờ.",
+        "Viết đơn giữ bản sao hồ sơ bệnh án và xin bảng kê chi phí khi ra viện."
+      ],
+      "quickWinIds": [
+        "entry-khong-tien-khong-giay-to-khong-noi-duoc-minh-la-ai-cap",
+        "entry-truoc-khi-dong-y-lam-rang-xin-bang-gia-ghi-tung-buoc"
+      ]
+    }
+  ]
+}

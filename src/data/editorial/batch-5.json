@@ -1,0 +1,88 @@
+{
+  "chapters": [
+    {
+      "num": 25,
+      "pillarId": "khan-cap-bien-co",
+      "deck": "Giữa tuần đầu tang gia rối bời, trình tự pháp lý đúng giúp giữ hiện trường, khai tử kịp hạn và tránh mất tiền oan.",
+      "highlights": [
+        "Xác định chết bình thường hay bất thường trước khi gọi y tế hoặc công an.",
+        "Khai tử trong 15 ngày tại xã nơi cư trú cuối cùng trước khi chia di sản.",
+        "Xin bảng giá niêm yết trước khi đặt cọc; chỉ trả nợ trong phạm vi di sản."
+      ],
+      "quickWinIds": [
+        "entry-trong-nha-co-nguoi-mat-xac-dinh-chet-binh-thuong-hay-bat",
+        "entry-giay-bao-tu-va-trich-luc-khai-tu-ai-cap-xin-o"
+      ]
+    },
+    {
+      "num": 26,
+      "pillarId": "tien-bac-su-nghiep",
+      "deck": "Xây website hay nền tảng bền vững cần chốt đúng giấy phép, dòng tiền và nghĩa vụ dữ liệu ngay trước khi viết mã.",
+      "highlights": [
+        "Không tự giữ tiền hộ người bán khi chưa có giấy phép trung gian thanh toán.",
+        "Mở mạng xã hội, livestream hay sàn bán hàng đều phải xin phép trước khi chạy.",
+        "Báo lộ dữ liệu trong 72 giờ và nhắc trước 07 ngày làm việc khi gia hạn."
+      ],
+      "quickWinIds": [
+        "entry-ban-goi-tu-dong-gia-han-nhac-truoc-khi-het-han-nhac",
+        "entry-dung-de-tien-cua-nguoi-mua-di-qua-tai-khoan-cua-ban"
+      ]
+    },
+    {
+      "num": 27,
+      "pillarId": "tinh-yeu-gia-dinh",
+      "deck": "Bảo vệ mẹ và bé từ trước lúc thụ thai đến sau sinh bằng lịch khám chuẩn, dấu hiệu gọi 115 và thủ tục đúng.",
+      "highlights": [
+        "Uống axit folic trước khi có thai ít nhất 3 tháng; kiêng tuyệt đối rượu, thuốc lá.",
+        "Khám thai tối thiểu 6 lần, xét nghiệm HIV, giang mai, viêm gan B từ lần đầu.",
+        "Vỡ ối, chảy máu hoặc thai máy giảm gọi 115; khai sinh trong 60 ngày."
+      ],
+      "quickWinIds": [
+        "entry-uong-axit-folic-tu-truoc-khi-co-thai-khong-phai-tu-luc",
+        "entry-suot-thai-ky-khong-hut-thuoc-khong-uong-ruou-bia-va-nguoi"
+      ]
+    },
+    {
+      "num": 28,
+      "pillarId": "suc-khoe-tuoi-tho",
+      "deck": "Làm đẹp và giữ dáng an toàn bắt đầu từ soi giấy phép cơ sở, tránh thuốc trôi nổi và không nhịn ăn cực đoan.",
+      "highlights": [
+        "Không nhịn ăn hay móc họng giảm cân; hãy kiểm soát cân bằng tăng vận động.",
+        "Chỉ tiêm chất làm đầy tại bệnh viện hoặc phòng khám có giấy phép đúng phạm vi.",
+        "Tránh sản phẩm giảm cân rao nhanh và tra phiếu công bố mỹ phẩm trước khi bôi."
+      ],
+      "quickWinIds": [
+        "entry-dung-giam-can-bang-cach-an-qua-it-nhin-an-hay-moc",
+        "entry-dung-mua-ca-phe-keo-tra-enzyme-rao-la-giam-can-nhanh"
+      ]
+    },
+    {
+      "num": 29,
+      "pillarId": "khan-cap-bien-co",
+      "deck": "Đi qua những tuần đầu sau biến cố lớn bằng cách không ở một mình, giữ nhịp sinh hoạt và hoãn quyết định lớn.",
+      "highlights": [
+        "Không ngủ một mình sau mất người thân; đi lấy kết quả nặng cùng một người.",
+        "Hoãn bán nhà, nghỉ việc hay quyết định không lấy lại được trong ba tháng đầu.",
+        "Nộp trợ cấp thất nghiệp trong 3 tháng, giữ bảo hiểm y tế, tránh dựa vào rượu."
+      ],
+      "quickWinIds": [
+        "entry-nhung-ngay-dau-sau-khi-nguoi-than-mat-dung-ngu-mot-minh",
+        "entry-tuan-nhan-chan-doan-nang-dung-di-lay-ket-qua-mot-minh"
+      ]
+    },
+    {
+      "num": 30,
+      "pillarId": "tinh-yeu-gia-dinh",
+      "deck": "Đồng hành cùng con tuổi đi học từ xử trí cấp cứu trong ngày, giữ mắt sáng đến kỷ luật không đòn roi.",
+      "highlights": [
+        "Đau cấp cứu đưa đi viện ngay; báo trường bằng văn bản khi con bị bắt nạt.",
+        "Cho con ra ngoài trời mỗi ngày ngừa cận thị và trám bít răng hàm vừa mọc.",
+        "Không đánh mắng con, dạy vùng riêng tư và gọi tổng đài 111 khi cần hỗ trợ."
+      ],
+      "quickWinIds": [
+        "entry-day-con-thi-dung-danh-cung-dung-mang-con-la-dot-tre",
+        "entry-cho-tre-ra-ngoai-troi-moi-ngay-them-40-phut-moi-ngay"
+      ]
+    }
+  ]
+}

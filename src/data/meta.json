@@ -1,0 +1,31 @@
+{
+  "syncedAt": "2026-11-26T21:52:31.119Z",
+  "sources": {
+    "upstream": {
+      "repo": "eternity4719/HowToLiveBetter",
+      "url": "https://github.com/eternity4719/HowToLiveBetter"
+    },
+    "quangpao": {
+      "repo": "quangpao/HowToLiveBetter",
+      "url": "https://github.com/quangpao/HowToLiveBetter",
+      "sha": "e25fd8958aea137fcb75a54ef60acf943c3c017f",
+      "date": "2026-11-07T14:10:16+07:00"
+    },
+    "luonglb": {
+      "repo": "luonglb/song-dang-tien",
+      "url": "https://github.com/luonglb/song-dang-tien",
+      "sha": "113ff0598c0cd6409d5aebb6446f921085d0bd64",
+      "date": "2026-11-07T10:56:52+07:00"
+    }
+  },
+  "counts": {
+    "chapters": 36,
+    "entries": 785,
+    "essays": 10,
+    "gradeA": 129,
+    "gradeB": 545,
+    "gradeC": 111,
+    "freeEntries": 448,
+    "selfcheckQuestions": 62
+  }
+}

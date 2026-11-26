@@ -1,0 +1,88 @@
+{
+  "chapters": [
+    {
+      "num": 13,
+      "pillarId": "khan-cap-bien-co",
+      "deck": "Nhớ đúng số cấp cứu Việt Nam và bước xử trí đầu tiên giúp bạn kịp thời cứu người trước khi xe tới.",
+      "highlights": [
+        "Ghi nhớ bốn số Việt Nam: 115 cấp cứu, 113 công an, 114 cứu hỏa, 112 cứu nạn.",
+        "Gặp người ngừng thở gọi 115 và ép tim ngay; nghi đột quỵ đừng chờ, đừng tự chở.",
+        "Rửa bỏng bằng nước sạch chảy 20 phút, không bôi kem đánh răng hay nước mắm."
+      ],
+      "quickWinIds": [
+        "entry-nguoi-guc-goi-khong-tinh-khong-tho-binh-thuong-ep-tim-ngoai",
+        "entry-bong-lam-mat-bang-nuoc-sach-chay-20-phut-khong-boi-kem"
+      ]
+    },
+    {
+      "num": 14,
+      "pillarId": "phap-luat-an-toan",
+      "deck": "Mười phút siết chặt bảo mật hôm nay giúp bạn giữ an toàn tài khoản, tiền bạc và quyền dữ liệu cá nhân.",
+      "highlights": [
+        "Bật xác thực hai lớp trên máy thay vì tin nhắn; đặt mật khẩu riêng cho hộp thư.",
+        "Mất điện thoại phải khóa SIM trước, rồi khóa ngân hàng; thẻ bị trừ lạ gọi khóa ngay.",
+        "Từ 01/01/2026, bạn có quyền gửi email yêu cầu xem, sửa hoặc xóa dữ liệu cá nhân."
+      ],
+      "quickWinIds": [
+        "entry-mat-khau-dung-ma-van-mat-tai-khoan-bat-xac-thuc-hai",
+        "entry-vao-muc-thiet-bi-va-ung-dung-ben-thu-ba-dang-xuat"
+      ]
+    },
+    {
+      "num": 15,
+      "pillarId": "tien-bac-su-nghiep",
+      "deck": "Kiểm tra đúng giấy tờ trước khi ký và giữ chứng từ thanh toán giúp bạn bảo vệ khoản chi lớn nhất đời.",
+      "highlights": [
+        "Ghi rõ tiền cọc, hạn trả cọc trong hợp đồng và chỉ chuyển cho người đứng tên.",
+        "Trước khi đặt bút mua nhà, tự kiểm tra trang thay đổi sổ, giải chấp và quy hoạch.",
+        "Mua nhà hình thành trong tương lai chỉ đặt cọc tối đa 5% và phải có bảo lãnh."
+      ],
+      "quickWinIds": [
+        "entry-nha-bi-ban-khi-dang-thue-hop-dong-thue-di-theo-nha",
+        "entry-hop-dong-mau-va-phu-luc-in-ban-da-cong-khai-ra"
+      ]
+    },
+    {
+      "num": 16,
+      "pillarId": "suc-khoe-tuoi-tho",
+      "deck": "Hiểu đúng quyền lợi bảo hiểm y tế, giữ đơn dài ngày và theo dõi chỉ số giúp bạn kiểm soát bệnh mạn tính.",
+      "highlights": [
+        "Bệnh mạn tính ổn định thuộc danh mục được kê đơn tới 90 ngày, lĩnh trong 5 ngày.",
+        "Khám tại trạm y tế xã hưởng 100% BHYT và giữ hồ sơ theo dõi bệnh mạn tính.",
+        "Không bỏ thuốc theo đơn để thử thực phẩm bảo vệ sức khỏe; giữ sổ ghi chỉ số."
+      ],
+      "quickWinIds": [
+        "entry-tiem-chung-va-kham-suc-khoe-dinh-ky-nguoi-co-benh-man",
+        "entry-kham-dinh-ky-o-tram-y-te-xa-huong-100-chi-phi"
+      ]
+    },
+    {
+      "num": 17,
+      "pillarId": "tinh-yeu-gia-dinh",
+      "deck": "Lo sớm giấy tờ, khóa chặt tiền dưỡng già và nhận biết dấu hiệu bệnh giúp bạn bảo vệ cha mẹ khi tuổi cao.",
+      "highlights": [
+        "Lập giấy ủy quyền ghi rõ thời hạn và viết di chúc khi cha mẹ còn minh mẫn.",
+        "Mở tài khoản đồng sở hữu hai tên để giữ tiền dưỡng già, tránh lời mời lãi cao.",
+        "Quên việc mới xảy ra hay lạc đường cần đi khám chuyên khoa, đừng coi là lẫn."
+      ],
+      "quickWinIds": [
+        "entry-tien-duong-gia-mot-tai-khoan-hai-ten-mo-o-quay-nguyen",
+        "entry-uy-quyen-lam-giay-khi-ong-ba-con-ky-duoc-ghi-ro"
+      ]
+    },
+    {
+      "num": 18,
+      "pillarId": "tinh-yeu-gia-dinh",
+      "deck": "Tính đủ các khoản pháp luật chi trả thay và quỹ thời gian chăm con giúp bạn quyết định bằng con số thực tế.",
+      "highlights": [
+        "Kiểm đủ trợ cấp sinh con, mức giảm trừ thuế mới và thẻ BHYT trẻ dưới 6 tuổi.",
+        "Mẹ nghỉ thai sản 6 tháng, con thứ hai 7 tháng; luật cấm sa thải khi mang thai.",
+        "Miễn học phí công lập đến hết phổ thông, nhưng cần tính kỹ quỹ thời gian chăm con."
+      ],
+      "quickWinIds": [
+        "entry-nam-khoan-phap-luat-tra-thay-khi-sinh-con-va-muc-dang",
+        "entry-mang-thai-khong-phai-ly-do-de-bi-sa-thai-cat-luong"
+      ]
+    }
+  ]
+}

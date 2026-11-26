@@ -1,0 +1,88 @@
+{
+  "chapters": [
+    {
+      "num": 7,
+      "pillarId": "tien-bac-su-nghiep",
+      "deck": "Khi thu nhập đứt gãy, đi đúng thứ tự thủ tục giúp bạn giữ trọn quyền lợi bảo hiểm, trợ giúp và việc làm.",
+      "highlights": [
+        "Nộp hồ sơ thất nghiệp trong 3 tháng để nhận trợ cấp và thẻ BHYT.",
+        "Kiện đòi lương được miễn án phí; tra cứu trợ giúp pháp lý nếu thuộc diện.",
+        "Tận dụng quỹ học nghề miễn phí; từ chối chỗ giữ giấy tờ, đòi đặt cọc."
+      ],
+      "quickWinIds": [
+        "entry-tim-viec-co-phuong-phap-hoc-ky-nang-dat-muc-tieu-nho",
+        "entry-mat-viec-thi-nop-ho-so-tro-cap-that-nghiep-ngay-han"
+      ]
+    },
+    {
+      "num": 8,
+      "pillarId": "phap-luat-an-toan",
+      "deck": "Hiểu đúng ranh giới pháp luật Việt Nam giúp bạn giữ trọn tiền bạc, tài sản và tự do trước rủi ro.",
+      "highlights": [
+        "Nghi bị lừa chuyển tiền hãy gọi 113 ngay; luôn cúp máy gọi lại số cũ.",
+        "Đọc kỹ trước khi ký giấy, ghi âm chuyện tiền bạc, gọi luật sư nếu bị giữ.",
+        "Dừng lại cứu người khi tai nạn, tuyệt đối không lái xe sau khi uống cồn."
+      ],
+      "quickWinIds": [
+        "entry-moi-nam-tu-kiem-tra-bao-cao-tin-dung-mot-lan-tim",
+        "entry-doc-het-to-giay-truoc-khi-ky-khong-ky-ho-khong-ky"
+      ]
+    },
+    {
+      "num": 9,
+      "pillarId": "phap-luat-an-toan",
+      "deck": "Nhiều thói quen tưởng vô hại trên mạng hay ngoài đời đều mang mức phạt nặng hoặc án tù rõ ràng.",
+      "highlights": [
+        "Không chuyển tiếp tin chưa kiểm chứng, ảnh chế xúc phạm hay lưu tài liệu cấm.",
+        "Không cho thuê thẻ ngân hàng, căn cước hay đứng tên làm hồ sơ vay hộ.",
+        "Tránh đánh bạc từ 5 triệu đồng, giữ người đòi nợ hay cất công cụ hỗ trợ."
+      ],
+      "quickWinIds": [
+        "entry-tin-bao-dich-cong-an-khong-ro-that-gia-thi-khong-chuyen",
+        "entry-viec-nhe-luong-cao-ma-bat-ban-dung-the-cua-minh-de"
+      ]
+    },
+    {
+      "num": 10,
+      "pillarId": "tinh-yeu-gia-dinh",
+      "deck": "Nhìn hôn nhân qua dữ liệu quan hệ, thời gian việc nhà và luật tài sản giúp bạn lựa chọn tỉnh táo.",
+      "highlights": [
+        "Chất lượng quan hệ đo bằng cảm giác được tôn trọng, không qua lý lịch đối phương.",
+        "Thỏa thuận rõ việc nhà, tài sản riêng, tiền cho tặng và nợ trước khi cưới.",
+        "Tổ chức đám cưới vẫn phải đăng ký kết hôn; bế tắc nên đi trị liệu cặp đôi."
+      ],
+      "quickWinIds": [
+        "entry-quan-he-tot-hay-xau-thi-do-bang-cam-giac-cua-chinh",
+        "entry-gio-lam-viec-nha-la-mot-khoan-tien-dem-truoc-chia-truoc"
+      ]
+    },
+    {
+      "num": 11,
+      "pillarId": "phap-luat-an-toan",
+      "deck": "Một đoạn mã chạy trơn tru vẫn có thể thành chứng cứ nếu người làm kỹ thuật vượt ranh giới pháp luật.",
+      "highlights": [
+        "Hỏi rõ nguồn tiền, mục đích trước khi nhận việc; tránh app cờ bạc, lừa đảo.",
+        "Không cào dữ liệu sau đăng nhập hay kiểm thử hệ thống khi chưa có văn bản.",
+        "Nghỉ việc phải bàn giao tài khoản, không mang mã nguồn đi, tuân thủ giấy phép GPL."
+      ],
+      "quickWinIds": [
+        "entry-truoc-khi-nhan-lam-hoi-ro-ai-tra-tien-san-pham-dung",
+        "entry-nghi-viec-thi-ban-giao-quyen-truy-cap-khong-xoa-du-lieu"
+      ]
+    },
+    {
+      "num": 12,
+      "pillarId": "tien-bac-su-nghiep",
+      "deck": "Biết rõ giới hạn trách nhiệm, nghĩa vụ thuế và cách rút lui giúp người kinh doanh nhỏ tránh mất trắng.",
+      "highlights": [
+        "Chỉ bỏ vốn chấp nhận mất, không bảo lãnh cá nhân và chọn đúng loại hình.",
+        "Khai thuế đúng hạn, xuất hóa đơn thật và ký hợp đồng lao động bằng văn bản.",
+        "Giữ hóa đơn nhập hàng, không nói thực phẩm chữa bệnh, giải thể đúng luật khi đóng."
+      ],
+      "quickWinIds": [
+        "entry-chi-bo-vao-viec-kinh-doanh-so-tien-mat-het-van-con",
+        "entry-khong-ky-bao-lanh-ca-nhan-cho-khoan-vay-cua-cong-ty"
+      ]
+    }
+  ]
+}

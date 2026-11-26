@@ -1,0 +1,176 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import essays from '@/data/essays.json';
+import editorial from '@/data/editorial.json';
+import { withBase } from '@/lib/paths';
+import { prepareHtml } from '@/lib/render';
+
+export function getStaticPaths() {
+  return essays.map((essay, idx) => ({
+    params: { slug: essay.slug },
+    props: {
+      essay,
+      prevEssay: idx > 0 ? essays[idx - 1] : null,
+      nextEssay: idx < essays.length - 1 ? essays[idx + 1] : null,
+    },
+  }));
+}
+
+const { essay, prevEssay, nextEssay } = Astro.props;
+const meta = (editorial.essays as Record<string, { deck: string; tag: string }>)[essay.slug] || {
+  deck: '',
+  tag: 'Chuyên đề dài',
+};
+
+const sourceUrl =
+  essay.sourceRepo === 'quangpao/HowToLiveBetter'
+    ? `https://github.com/quangpao/HowToLiveBetter/blob/main/${essay.sourceFile}`
+    : `https://github.com/luonglb/song-dang-tien/blob/main/${essay.sourceFile}`;
+---
+
+<BaseLayout
+  title={`${essay.title} · Chuyên đề · Sống Đáng Giá`}
+  description={meta.deck || essay.title}
+  showProgressBar={true}
+>
+  <div class="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-12">
+    <nav aria-label="Breadcrumb" class="mb-6 flex flex-wrap items-center gap-2 text-xs text-[var(--ink-muted)]">
+      <a href={withBase('/')} class="hover:text-[var(--ink)] no-underline">Trang chủ</a>
+      <span aria-hidden="true">/</span>
+      <a href={withBase('/#chuyen-de')} class="hover:text-[var(--ink)] no-underline">Chuyên đề dài</a>
+      <span aria-hidden="true">/</span>
+      <span class="text-[var(--ink-secondary)] truncate max-w-[38ch]">{essay.title}</span>
+    </nav>
+
+    <div class="grid gap-10 lg:grid-cols-12 items-start">
+      <!-- Sticky Desktop TOC -->
+      <aside class="hidden lg:block lg:col-span-3 lg:sticky lg:top-20 space-y-4">
+        <div class="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4">
+          <p class="text-xs font-semibold text-[var(--ink)] mb-3">Trong bài viết này</p>
+          <ul class="space-y-2 text-xs text-[var(--ink-secondary)] max-h-[62vh] overflow-y-auto pr-1">
+            {essay.headings.map((h) => (
+              <li class={h.level === 3 ? 'pl-3' : ''}>
+                <a
+                  href={`#${h.id}`}
+                  data-toc-link={h.id}
+                  class="block py-0.5 leading-snug no-underline hover:text-[var(--accent)] transition-colors"
+                >
+                  {h.text}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </aside>
+
+      <!-- Reading Column -->
+      <article class="lg:col-span-9 max-w-[66ch]">
+        <header class="border-b border-[var(--border)] pb-7">
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+            <div class="flex flex-wrap items-center gap-2 text-xs">
+              <span class="rounded-md bg-[var(--accent-soft)] px-2.5 py-1 font-medium text-[var(--accent)]">
+                {meta.tag}
+              </span>
+              <span class="font-mono-num text-[var(--ink-muted)]">
+                ~{essay.readingMinutes} phút đọc
+              </span>
+            </div>
+
+            <div class="flex items-center gap-1 rounded-lg border border-[var(--border)] bg-[var(--surface)] p-0.5 text-xs" role="group" aria-label="Cỡ chữ đọc">
+              <button type="button" data-font-btn="sm" class="rounded px-2 py-1 text-[var(--ink-secondary)] hover:text-[var(--ink)] cursor-pointer">A-</button>
+              <button type="button" data-font-btn="md" class="rounded px-2 py-1 text-[var(--ink-secondary)] hover:text-[var(--ink)] cursor-pointer">A</button>
+              <button type="button" data-font-btn="lg" class="rounded px-2 py-1 text-[var(--ink-secondary)] hover:text-[var(--ink)] cursor-pointer">A+</button>
+            </div>
+          </div>
+
+          <h1 class="font-display text-3xl sm:text-5xl font-semibold tracking-tight text-[var(--ink)] leading-[1.12] text-balance">
+            {essay.title}
+          </h1>
+
+          {meta.deck && (
+            <p class="mt-4 text-lg text-[var(--ink-secondary)] leading-relaxed">
+              {meta.deck}
+            </p>
+          )}
+
+          <p class="mt-4 text-xs text-[var(--ink-muted)]">
+            Nguồn bản dịch: <a href={sourceUrl} target="_blank" rel="noopener noreferrer" class="underline hover:text-[var(--accent)]">{essay.sourceRepo}</a> (CC BY 4.0)
+          </p>
+        </header>
+
+        {essay.headings.length > 0 && (
+          <details class="lg:hidden mt-6 rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4">
+            <summary class="cursor-pointer text-sm font-medium text-[var(--ink)]">
+              Mục lục bài viết ({essay.headings.length} phần)
+            </summary>
+            <ul class="mt-3 space-y-2 text-xs text-[var(--ink-secondary)] border-t border-[var(--border)] pt-3">
+              {essay.headings.map((h) => (
+                <li class={h.level === 3 ? 'pl-3' : ''}>
+                  <a href={`#${h.id}`} class="block py-0.5 no-underline hover:text-[var(--accent)]">
+                    {h.text}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </details>
+        )}
+
+        <div class="essay-prose mt-8" set:html={prepareHtml(essay.html)} />
+
+        <nav aria-label="Chuyển bài chuyên đề" class="mt-14 grid gap-4 border-t border-[var(--border)] pt-8 sm:grid-cols-2">
+          {prevEssay ? (
+            <a
+              href={withBase(`/chuyen-de/${prevEssay.slug}`)}
+              class="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 no-underline hover:border-[var(--accent)] transition-colors"
+            >
+              <span class="text-xs text-[var(--ink-muted)]">Bài trước</span>
+              <p class="mt-1 font-medium text-sm text-[var(--ink)]">{prevEssay.title}</p>
+            </a>
+          ) : (
+            <div></div>
+          )}
+
+          {nextEssay && (
+            <a
+              href={withBase(`/chuyen-de/${nextEssay.slug}`)}
+              class="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 text-right no-underline hover:border-[var(--accent)] transition-colors"
+            >
+              <span class="text-xs text-[var(--ink-muted)]">Bài tiếp theo</span>
+              <p class="mt-1 font-medium text-sm text-[var(--ink)]">{nextEssay.title}</p>
+            </a>
+          )}
+        </nav>
+      </article>
+    </div>
+  </div>
+</BaseLayout>
+
+<script>
+  import { FONT_KEY, type FontSizeMode } from '@/lib/storage';
+
+  function initEssayControls() {
+    function syncFontButtons() {
+      const cur = (document.documentElement.getAttribute('data-font-size') as FontSizeMode) || 'md';
+      document.querySelectorAll<HTMLButtonElement>('[data-font-btn]').forEach((btn) => {
+        const act = btn.dataset.fontBtn === cur;
+        btn.className = `rounded px-2 py-1 cursor-pointer transition-colors ${
+          act ? 'bg-[var(--accent)] text-[var(--accent-ink)] font-semibold' : 'text-[var(--ink-secondary)] hover:text-[var(--ink)]'
+        }`;
+      });
+    }
+    syncFontButtons();
+    document.querySelectorAll<HTMLButtonElement>('[data-font-btn]').forEach((btn) => {
+      btn.onclick = () => {
+        const size = btn.dataset.fontBtn as FontSizeMode;
+        if (!size) return;
+        document.documentElement.setAttribute('data-font-size', size);
+        try {
+          localStorage.setItem(FONT_KEY, size);
+        } catch {}
+        syncFontButtons();
+      };
+    });
+  }
+
+  document.addEventListener('astro:page-load', initEssayControls);
+</script>

@@ -1,0 +1,152 @@
+---
+import { ClientRouter } from 'astro:transitions';
+import TopNav from '@/components/TopNav.astro';
+import Footer from '@/components/Footer.astro';
+import SearchModal from '@/components/SearchModal.astro';
+import '@/styles/global.css';
+
+interface Props {
+  title: string;
+  description?: string;
+  showProgressBar?: boolean;
+}
+
+const {
+  title,
+  description = 'Cẩm nang Sống Đáng Giá (HowToLiveBetter tiếng Việt) — 785 lời khuyên có dẫn chứng khoa học, đối chiếu pháp luật Việt Nam và 10 chuyên đề thực tiễn.',
+  showProgressBar = false,
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="vi" data-theme="light" data-font-size="md">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#F6F4EF" />
+    <link rel="icon" type="image/svg+xml" href={`data:image/svg+xml,${encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#1B4D3E"/><path d="M20 20h10c3 0 5 2 5 5v21c-2-1.5-4.5-2-7-2h-8V20Zm24 0H34c-3 0-5 2-5 5v21c2-1.5 4.5-2 7-2h8V20Z" fill="none" stroke="#FDFCF9" stroke-width="3" stroke-linejoin="round"/></svg>')}`} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap"
+      rel="stylesheet"
+    />
+    <ClientRouter />
+    <script is:inline>
+      (function () {
+        function applyPrefs() {
+          try {
+            var t = localStorage.getItem('htlb-theme-v1');
+            if (!t) {
+              t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            }
+            if (t === 'light' || t === 'sepia' || t === 'dark') {
+              document.documentElement.setAttribute('data-theme', t);
+            }
+            var fs = localStorage.getItem('htlb-fontsize-v1');
+            if (fs === 'sm' || fs === 'md' || fs === 'lg') {
+              document.documentElement.setAttribute('data-font-size', fs);
+            }
+          } catch (e) {}
+        }
+        applyPrefs();
+        document.addEventListener('astro:after-swap', applyPrefs);
+      })();
+    </script>
+  </head>
+  <body class="flex flex-col min-h-screen antialiased">
+    <a
+      href="#main-content"
+      class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:px-4 focus:py-2 focus:rounded-lg focus:bg-[var(--accent)] focus:text-[var(--accent-ink)] focus:text-sm focus:font-medium"
+    >
+      Chuyển tới nội dung chính
+    </a>
+
+    {showProgressBar && (
+      <div
+        id="reading-progress-track"
+        aria-hidden="true"
+        class="fixed top-0 left-0 right-0 h-[2.5px] z-50 pointer-events-none bg-transparent"
+      >
+        <div
+          id="reading-progress-bar"
+          class="h-full w-0 bg-[var(--accent)] transition-[width] duration-75"
+        ></div>
+      </div>
+    )}
+
+    <TopNav />
+
+    <main id="main-content" class="flex-1">
+      <slot />
+    </main>
+
+    <Footer />
+    <SearchModal />
+
+    <script>
+      import { THEME_KEY, type ThemeMode } from '@/lib/storage';
+
+      function setupGlobalControls() {
+        const order: ThemeMode[] = ['light', 'sepia', 'dark'];
+        const labels: Record<ThemeMode, string> = {
+          light: 'Giấy sáng',
+          sepia: 'Giấy ấm',
+          dark: 'Đêm sâu',
+        };
+
+        function updateThemeButtons(theme: ThemeMode) {
+          document.querySelectorAll<HTMLElement>('[data-theme-label]').forEach((el) => {
+            el.textContent = labels[theme];
+          });
+          document.querySelectorAll<HTMLButtonElement>('[data-set-theme]').forEach((btn) => {
+            const active = btn.dataset.setTheme === theme;
+            btn.setAttribute('aria-pressed', String(active));
+          });
+        }
+
+        function setTheme(next: ThemeMode) {
+          document.documentElement.setAttribute('data-theme', next);
+          try {
+            localStorage.setItem(THEME_KEY, next);
+          } catch {}
+          updateThemeButtons(next);
+        }
+
+        const current = (document.documentElement.getAttribute('data-theme') as ThemeMode) || 'light';
+        updateThemeButtons(current);
+
+        document.querySelectorAll<HTMLButtonElement>('[data-cycle-theme]').forEach((btn) => {
+          btn.onclick = () => {
+            const cur = (document.documentElement.getAttribute('data-theme') as ThemeMode) || 'light';
+            const next = order[(order.indexOf(cur) + 1) % order.length];
+            setTheme(next);
+          };
+        });
+
+        document.querySelectorAll<HTMLButtonElement>('[data-set-theme]').forEach((btn) => {
+          btn.onclick = () => {
+            const target = btn.dataset.setTheme as ThemeMode;
+            if (target) setTheme(target);
+          };
+        });
+
+        const progressBar = document.getElementById('reading-progress-bar');
+        if (progressBar) {
+          const updateBar = () => {
+            const doc = document.documentElement;
+            const scrollable = doc.scrollHeight - doc.clientHeight;
+            const pct = scrollable > 0 ? Math.min(100, Math.max(0, (window.scrollY / scrollable) * 100)) : 0;
+            progressBar.style.width = `${pct.toFixed(1)}%`;
+          };
+          updateBar();
+          window.addEventListener('scroll', updateBar, { passive: true });
+        }
+      }
+
+      document.addEventListener('astro:page-load', setupGlobalControls);
+    </script>
+  </body>
+</html>

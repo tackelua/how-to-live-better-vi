@@ -1,0 +1,631 @@
+{
+  "num": 4,
+  "slug": "04-dung-lang-phi-thoi-gian",
+  "title": "Đừng lãng phí thời gian",
+  "sourceFile": "book/04-dung-lang-phi-thoi-gian.md",
+  "introHtml": "<p>Chương này chỉ tính <strong>thời gian</strong>. Thước đo là mỗi ngày, mỗi tuần, mỗi năm lấy lại được bao nhiêu giờ — hoặc tỉ lệ làm xong đúng hạn của một việc tăng lên bao nhiêu. Ở đây không quy thời gian ra tuổi thọ, cũng không quy ra tiền; chỗ nào có tiền thì chỉ đưa cách tính, không đưa kết luận.</p>\n\n<p>Trong 18 mục, <strong>2 mục xếp A</strong> — <a href=\"/chuong/04-dung-lang-phi-thoi-gian#entry-muon-chac-minh-lam-thi-dat-tien-cuoc-vao-nhung-dat-dung\">mục 11</a> (ba thử nghiệm thực địa có nhóm đối chứng về cam kết) và <a href=\"/chuong/04-dung-lang-phi-thoi-gian#entry-tri-hoan-da-anh-huong-toi-cuoc-song-thi-dung-tai-lieu\">mục 13</a> (thử nghiệm ngẫu nhiên về tài liệu tự trợ giúp) — <strong>15 mục xếp B</strong>, và <strong>1 mục xếp C</strong> là <a href=\"/chuong/04-dung-lang-phi-thoi-gian#entry-khong-xem-truyen-hinh-va-khong-doc-tin-cuon-tin-can-thi\">mục 16</a> (chỉ có số đo tổng thời gian, không có thử nghiệm). Chương này dễ bị đọc thành những lời khuyên quản lý thời gian nghe hợp lý mà không có bằng chứng, nên chỗ nào bằng chứng yếu thì sách nói thẳng ngay trong mục — kể cả một mục mà bài nghiên cứu nổi tiếng nhất vừa bị rút (<a href=\"/chuong/04-dung-lang-phi-thoi-gian#entry-viec-khong-co-han-chot-ben-ngoai-thi-tu-dat-mot-ngay\">mục 8</a>).</p>\n",
+  "groupsHtml": [],
+  "entriesCount": 18,
+  "gradeCounts": {
+    "A": 3,
+    "B": 13,
+    "C": 2
+  },
+  "freeCount": 14,
+  "readingMinutes": 44,
+  "entries": [
+    {
+      "id": "entry-viet-dinh-lam-thanh-may-gio-o-dau-gap-chuyen-gi-thi",
+      "legacyId": "4-1",
+      "chapterNum": 4,
+      "chapterSlug": "04-dung-lang-phi-thoi-gian",
+      "n": 1,
+      "title": "Viết \"định làm\" thành \"mấy giờ, ở đâu, gặp chuyện gì thì làm gì\"",
+      "tags": {
+        "money": "0",
+        "time": "ít",
+        "will": "ít",
+        "benefit": "lớn",
+        "lens": "thời-gian"
+      },
+      "grade": "A",
+      "cost": "Không tốn tiền. Mỗi việc mất 1 đến 2 phút để viết một câu, ví dụ \"8 giờ sáng thứ Ba, ngồi vào bàn làm việc thì mở file báo cáo ra viết đoạn mở đầu\". Cái khó là phải chọn một mốc thời gian và một địa điểm cụ thể, thay vì để chung chung.",
+      "costHtml": "Không tốn tiền. Mỗi việc mất 1 đến 2 phút để viết một câu, ví dụ &quot;8 giờ sáng thứ Ba, ngồi vào bàn làm việc thì mở file báo cáo ra viết đoạn mở đầu&quot;. Cái khó là phải chọn một mốc thời gian và một địa điểm cụ thể, thay vì để chung chung.",
+      "plain": "Viết sẵn một câu: \"Nếu gặp tình huống này, tôi sẽ làm việc kia\". Cách lập kế hoạch này giúp bạn thực hiện mục tiêu tốt hơn so với chỉ nói sẽ cố gắng; không cần mua thêm dụng cụ.",
+      "plainHtml": "Viết sẵn một câu: &quot;Nếu gặp tình huống này, tôi sẽ làm việc kia&quot;. Cách lập kế hoạch này giúp bạn thực hiện mục tiêu tốt hơn so với chỉ nói sẽ cố gắng; không cần mua thêm dụng cụ.",
+      "benefit": "Phân tích gộp **94 phép kiểm định độc lập** cho thấy biến ý định thành câu \"nếu gặp tình huống Y thì tôi sẽ làm X\" có tác dụng **d = 0,65** (cỡ trung bình đến lớn) lên việc hoàn thành mục tiêu. Bài gốc tách ra bốn chỗ có ích, chứ không phải một: **khởi động** đúng lúc, **chống bị cuốn sang việc khác** khi đang làm, **rút ra** khỏi những việc đằng nào cũng không xong, và **giữ sức** cho mục tiêu sau. Cơ chế cũng được kiểm: viết như vậy làm mình dễ **nhận ra cơ hội** hơn (cái điện thoại, cái bàn, khung giờ trở thành dấu hiệu) và làm phản ứng **tự động** hơn, nên lúc vào việc không phải quyết định lại từ đầu.",
+      "benefitHtml": "Phân tích gộp <strong>94 phép kiểm định độc lập</strong> cho thấy biến ý định thành câu &quot;nếu gặp tình huống Y thì tôi sẽ làm X&quot; có tác dụng <strong>d = 0,65</strong> (cỡ trung bình đến lớn) lên việc hoàn thành mục tiêu. Bài gốc tách ra bốn chỗ có ích, chứ không phải một: <strong>khởi động</strong> đúng lúc, <strong>chống bị cuốn sang việc khác</strong> khi đang làm, <strong>rút ra</strong> khỏi những việc đằng nào cũng không xong, và <strong>giữ sức</strong> cho mục tiêu sau. Cơ chế cũng được kiểm: viết như vậy làm mình dễ <strong>nhận ra cơ hội</strong> hơn (cái điện thoại, cái bàn, khung giờ trở thành dấu hiệu) và làm phản ứng <strong>tự động</strong> hơn, nên lúc vào việc không phải quyết định lại từ đầu.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Gollwitzer, P. M., & Sheeran, P. (2006). Implementation intentions and goal achievement: A meta-analysis of effects and processes. Advances in Experimental Social Psychology 38:69–119. <https://doi.org/10.1016/S0065-2601(06)38002-1>.",
+        "html": "Gollwitzer, P. M., &amp; Sheeran, P. (2006). Implementation intentions and goal achievement: A meta-analysis of effects and processes. Advances in Experimental Social Psychology 38:69–119. <a href=\"https://doi.org/10.1016/S0065-2601(06)38002-1\">https://doi.org/10.1016/S0065-2601(06)38002-1</a>.",
+        "urls": [
+          "https://doi.org/10.1016/S0065-2601(06)38002-1"
+        ]
+      },
+      "note": "Câu phải cụ thể thì mới có tác dụng: **mấy giờ, ở đâu, và hành động đầu tiên là gì**. \"Sáng mai cố gắng hơn\" là câu vô dụng; \"6 giờ sáng mai, bật đèn bàn, xỏ giày rồi ra khỏi cửa\" là câu có tác dụng — vì nó buộc vào một dấu hiệu nhìn thấy được. Ba giới hạn phải nói rõ: phần lớn nghiên cứu trong phân tích gộp làm trên **sinh viên** và trên **hành vi sức khỏe** (tập thể dục, ăn uống, đi khám), nên chuyển sang việc công sở không phải lúc nào cũng giữ nguyên cỡ hiệu ứng; câu này chỉ hiệu quả với việc **bản thân bạn thật sự muốn làm**, còn mục tiêu do người khác áp thì viết bao nhiêu câu cũng vô ích; và nó giúp **bắt đầu** và **giữ nhịp**, không giúp bạn giỏi lên. Ở Việt Nam, chỗ dùng được ngay là những việc hay bị Zalo và họp chen ngang: thay vì \"tuần này phải viết xong báo cáo\", viết \"9 giờ sáng thứ Tư, mở laptop, tắt Zalo trên máy tính, viết phần kết luận trước\". Cùng một câu đó dùng được cho việc khó chịu: \"về tới nhà, để túi xuống là thay đồ đi bộ 20 phút\" — dấu hiệu là cái túi, không phải ý chí.",
+      "noteHtml": "<p>Câu phải cụ thể thì mới có tác dụng: <strong>mấy giờ, ở đâu, và hành động đầu tiên là gì</strong>. &quot;Sáng mai cố gắng hơn&quot; là câu vô dụng; &quot;6 giờ sáng mai, bật đèn bàn, xỏ giày rồi ra khỏi cửa&quot; là câu có tác dụng — vì nó buộc vào một dấu hiệu nhìn thấy được. Ba giới hạn phải nói rõ: phần lớn nghiên cứu trong phân tích gộp làm trên <strong>sinh viên</strong> và trên <strong>hành vi sức khỏe</strong> (tập thể dục, ăn uống, đi khám), nên chuyển sang việc công sở không phải lúc nào cũng giữ nguyên cỡ hiệu ứng; câu này chỉ hiệu quả với việc <strong>bản thân bạn thật sự muốn làm</strong>, còn mục tiêu do người khác áp thì viết bao nhiêu câu cũng vô ích; và nó giúp <strong>bắt đầu</strong> và <strong>giữ nhịp</strong>, không giúp bạn giỏi lên. Ở Việt Nam, chỗ dùng được ngay là những việc hay bị Zalo và họp chen ngang: thay vì &quot;tuần này phải viết xong báo cáo&quot;, viết &quot;9 giờ sáng thứ Tư, mở laptop, tắt Zalo trên máy tính, viết phần kết luận trước&quot;. Cùng một câu đó dùng được cho việc khó chịu: &quot;về tới nhà, để túi xuống là thay đồ đi bộ 20 phút&quot; — dấu hiệu là cái túi, không phải ý chí.</p>\n"
+    },
+    {
+      "id": "entry-truoc-khi-bat-tay-vao-viec-thi-viet-san-dieu-kien-dung",
+      "legacyId": "4-2",
+      "chapterNum": 4,
+      "chapterSlug": "04-dung-lang-phi-thoi-gian",
+      "n": 2,
+      "title": "Trước khi bắt tay vào việc thì viết sẵn điều kiện dừng",
+      "tags": {
+        "money": "0",
+        "time": "ít",
+        "will": "có",
+        "benefit": "lớn",
+        "lens": "thời-gian"
+      },
+      "grade": "B",
+      "cost": "Không tốn tiền, mất khoảng 5 phút lúc bắt đầu. Cái khó không nằm ở lúc viết mà ở lúc đến ngày phải nhận: dừng giữa đường, trước mặt người khác, là việc khó chịu.",
+      "costHtml": "Không tốn tiền, mất khoảng 5 phút lúc bắt đầu. Cái khó không nằm ở lúc viết mà ở lúc đến ngày phải nhận: dừng giữa đường, trước mặt người khác, là việc khó chịu.",
+      "plain": "Viết sẵn một câu trước khi bắt tay: đến ngày nào, chỉ số nào không đạt thì dừng. Người viết sẵn câu đó rút ra khỏi việc đang thua nhiều hơn; còn người đã đổ tiền vào thì tự thấy việc mình làm dễ thành hơn thực tế. Nên điều kiện dừng phải viết trước, lúc còn tỉnh táo.",
+      "plainHtml": "Viết sẵn một câu trước khi bắt tay: đến ngày nào, chỉ số nào không đạt thì dừng. Người viết sẵn câu đó rút ra khỏi việc đang thua nhiều hơn; còn người đã đổ tiền vào thì tự thấy việc mình làm dễ thành hơn thực tế. Nên điều kiện dừng phải viết trước, lúc còn tỉnh táo.",
+      "benefit": "Henderson, Gollwitzer & Oettingen (2007) làm **2 thí nghiệm**: người được yêu cầu viết sẵn câu \"nếu tình huống xấu này lặp lại thì tôi đổi cách làm\" có tỉ lệ **rút ra khỏi việc đang thất bại** cao hơn nhóm chỉ có ý định chung chung; và khi kết quả trước đó là **tốt**, chỉ nhóm viết sẵn **hành động** giữ được tỉ lệ đó, còn nhóm chỉ viết sẵn việc **suy nghĩ lại** thì mất tác dụng. Đây là một nhánh của phân tích gộp **94 thử nghiệm** đã dẫn ở [mục 1](04-dung-lang-phi-thoi-gian.md#entry-viet-dinh-lam-thanh-may-gio-o-dau-gap-chuyen-gi-thi): cùng một cơ chế \"nếu… thì…\", nhưng dùng để dừng chứ không phải để bắt đầu. Vì sao phải viết trước: Arkes & Blumer (1985) cho thấy người đã bỏ tiền, công sức hoặc thời gian vào một việc thì **có xu hướng làm tiếp** nhiều hơn, và còn **đánh giá khả năng thành công cao hơn** chính những người chưa bỏ gì vào cùng dự án đó; trong một nghiên cứu thực địa, người mua vé mùa nhà hát với giá cao hơn thì đi xem nhiều buổi hơn trong **6 tháng** sau — dù vé đã trả rồi, đi hay không đi cũng không lấy lại được tiền.",
+      "benefitHtml": "Henderson, Gollwitzer &amp; Oettingen (2007) làm <strong>2 thí nghiệm</strong>: người được yêu cầu viết sẵn câu &quot;nếu tình huống xấu này lặp lại thì tôi đổi cách làm&quot; có tỉ lệ <strong>rút ra khỏi việc đang thất bại</strong> cao hơn nhóm chỉ có ý định chung chung; và khi kết quả trước đó là <strong>tốt</strong>, chỉ nhóm viết sẵn <strong>hành động</strong> giữ được tỉ lệ đó, còn nhóm chỉ viết sẵn việc <strong>suy nghĩ lại</strong> thì mất tác dụng. Đây là một nhánh của phân tích gộp <strong>94 thử nghiệm</strong> đã dẫn ở <a href=\"/chuong/04-dung-lang-phi-thoi-gian#entry-viet-dinh-lam-thanh-may-gio-o-dau-gap-chuyen-gi-thi\">mục 1</a>: cùng một cơ chế &quot;nếu… thì…&quot;, nhưng dùng để dừng chứ không phải để bắt đầu. Vì sao phải viết trước: Arkes &amp; Blumer (1985) cho thấy người đã bỏ tiền, công sức hoặc thời gian vào một việc thì <strong>có xu hướng làm tiếp</strong> nhiều hơn, và còn <strong>đánh giá khả năng thành công cao hơn</strong> chính những người chưa bỏ gì vào cùng dự án đó; trong một nghiên cứu thực địa, người mua vé mùa nhà hát với giá cao hơn thì đi xem nhiều buổi hơn trong <strong>6 tháng</strong> sau — dù vé đã trả rồi, đi hay không đi cũng không lấy lại được tiền.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Henderson, M. D., Gollwitzer, P. M., & Oettingen, G. (2007). Implementation intentions and disengagement from a failing course of action. Journal of Behavioral Decision Making 20(1):81–102. <https://doi.org/10.1002/bdm.553>; Arkes, H. R., & Blumer, C. (1985). The psychology of sunk cost. Organizational Behavior and Human Decision Processes 35(1):124–140. <https://doi.org/10.1016/0749-5978(85)90049-4>; Gollwitzer & Sheeran (2006) như mục 1.",
+        "html": "Henderson, M. D., Gollwitzer, P. M., &amp; Oettingen, G. (2007). Implementation intentions and disengagement from a failing course of action. Journal of Behavioral Decision Making 20(1):81–102. <a href=\"https://doi.org/10.1002/bdm.553\">https://doi.org/10.1002/bdm.553</a>; Arkes, H. R., &amp; Blumer, C. (1985). The psychology of sunk cost. Organizational Behavior and Human Decision Processes 35(1):124–140. <a href=\"https://doi.org/10.1016/0749-5978(85)90049-4\">https://doi.org/10.1016/0749-5978(85)90049-4</a>; Gollwitzer &amp; Sheeran (2006) như mục 1.",
+        "urls": [
+          "https://doi.org/10.1002/bdm.553",
+          "https://doi.org/10.1016/0749-5978(85)90049-4"
+        ]
+      },
+      "note": "Một điều kiện dừng dùng được phải có đủ **bốn** phần, thiếu một phần là câu nói suông: **mốc thời gian tuyệt đối** (ngày 30 tháng 6, không phải \"sau một thời gian\"), **chỉ số đo được** (doanh thu, số học viên, số lỗi, cân nặng), **hành động cụ thể khi chạm điều kiện** (dừng hẳn, đổi cách làm, chuyển cho người khác), và **một người thứ hai biết câu đó** để sau này không tự thương lượng lại với mình. Viết \"nếu thấy không ổn thì tính\" là vô nghĩa — vì lúc đang thua thì cảm giác \"không ổn\" luôn bị đọc thành \"sắp khác đi\". Ba tình huống ở Việt Nam hay cần câu này nhất: **quán ăn nhỏ mới mở** (ví dụ: đến hết tháng thứ 6 mà trung bình mỗi ngày dưới 40 suất thì sang mặt bằng nhỏ hơn, không vay thêm), **khóa học hay chứng chỉ** (hết học kỳ 1 mà điểm giữa kỳ dưới mức đã định thì bỏ, không đóng tiếp), và **máy móc, thiết bị đã mua** (sửa lần thứ ba mà vẫn hỏng cùng một lỗi thì thay, chứ không sửa nữa). Cảnh báo ngược lại: đừng dùng điều kiện dừng như cái cớ bỏ sớm — điều kiện viết lúc bắt đầu, khi chưa có lợi ích gì để bám vào, mới là điều kiện thật.",
+      "noteHtml": "<p>Một điều kiện dừng dùng được phải có đủ <strong>bốn</strong> phần, thiếu một phần là câu nói suông: <strong>mốc thời gian tuyệt đối</strong> (ngày 30 tháng 6, không phải &quot;sau một thời gian&quot;), <strong>chỉ số đo được</strong> (doanh thu, số học viên, số lỗi, cân nặng), <strong>hành động cụ thể khi chạm điều kiện</strong> (dừng hẳn, đổi cách làm, chuyển cho người khác), và <strong>một người thứ hai biết câu đó</strong> để sau này không tự thương lượng lại với mình. Viết &quot;nếu thấy không ổn thì tính&quot; là vô nghĩa — vì lúc đang thua thì cảm giác &quot;không ổn&quot; luôn bị đọc thành &quot;sắp khác đi&quot;. Ba tình huống ở Việt Nam hay cần câu này nhất: <strong>quán ăn nhỏ mới mở</strong> (ví dụ: đến hết tháng thứ 6 mà trung bình mỗi ngày dưới 40 suất thì sang mặt bằng nhỏ hơn, không vay thêm), <strong>khóa học hay chứng chỉ</strong> (hết học kỳ 1 mà điểm giữa kỳ dưới mức đã định thì bỏ, không đóng tiếp), và <strong>máy móc, thiết bị đã mua</strong> (sửa lần thứ ba mà vẫn hỏng cùng một lỗi thì thay, chứ không sửa nữa). Cảnh báo ngược lại: đừng dùng điều kiện dừng như cái cớ bỏ sớm — điều kiện viết lúc bắt đầu, khi chưa có lợi ích gì để bám vào, mới là điều kiện thật.</p>\n"
+    },
+    {
+      "id": "entry-quyet-dinh-lam-tiep-hay-dung-thi-chi-tinh-phan-phai-bo",
+      "legacyId": "4-3",
+      "chapterNum": 4,
+      "chapterSlug": "04-dung-lang-phi-thoi-gian",
+      "n": 3,
+      "title": "Quyết định làm tiếp hay dừng thì chỉ tính phần phải bỏ thêm và phần thu về, đừng tính phần đã bỏ vào",
+      "tags": {
+        "money": "0",
+        "time": "ít",
+        "will": "có",
+        "benefit": "lớn",
+        "lens": "thời-gian"
+      },
+      "grade": "B",
+      "cost": "Không tốn tiền, mất khoảng 10 phút lấy giấy viết hai cột: \"từ giờ phải bỏ thêm gì\" và \"từ giờ thu về gì\". Cái khó là chịu cảm giác tiếc phần đã bỏ — cảm giác đó không mất đi, chỉ cần không để nó tham gia vào phép tính.",
+      "costHtml": "Không tốn tiền, mất khoảng 10 phút lấy giấy viết hai cột: &quot;từ giờ phải bỏ thêm gì&quot; và &quot;từ giờ thu về gì&quot;. Cái khó là chịu cảm giác tiếc phần đã bỏ — cảm giác đó không mất đi, chỉ cần không để nó tham gia vào phép tính.",
+      "plain": "Câu hỏi đúng không phải \"mình đã bỏ vào bao nhiêu\" mà \"từ giờ tới lúc xong phải bỏ thêm bao nhiêu, và được gì\". Phần đã bỏ thì bỏ rồi, tính hay không tính cũng không lấy lại được. Nếu hôm nay là người mới, không biết gì về quá khứ, bạn có bắt đầu việc này không?",
+      "plainHtml": "Câu hỏi đúng không phải &quot;mình đã bỏ vào bao nhiêu&quot; mà &quot;từ giờ tới lúc xong phải bỏ thêm bao nhiêu, và được gì&quot;. Phần đã bỏ thì bỏ rồi, tính hay không tính cũng không lấy lại được. Nếu hôm nay là người mới, không biết gì về quá khứ, bạn có bắt đầu việc này không?",
+      "benefit": "Arkes & Ayton (1999) rà soát toàn bộ tranh luận về \"bẫy chi phí đã bỏ\" và kết luận: có rất nhiều bằng chứng ở **người**, nhưng **không có trường hợp rõ ràng nào ở loài khác** — nghĩa là đây không phải quy luật tự nhiên của việc ra quyết định, mà là thiên lệch của cách con người tự biện minh cho mình, nên **có thể sửa được**. Cách sửa có bằng chứng riêng: Dai, Milkman & Riis (2014) cho thấy **mốc thời gian** làm người ta tách khỏi \"mình của quá khứ\" và hành động theo hướng mới — so với mức nền, mối quan tâm tới chuyện ăn kiêng tăng **14,4%** vào đầu tuần mới, **82,1%** vào đầu năm mới; và xác suất đi tập gym tăng **33,4%** vào đầu tuần, **47,1%** vào đầu học kỳ. Đó chính là chỗ dùng được cho quyết định khó: đặt một mốc (đầu tháng, sau Tết, sau sinh nhật, sau khi đổi việc) rồi đánh giá lại việc đang làm **như thể hôm nay là ngày đầu tiên**.",
+      "benefitHtml": "Arkes &amp; Ayton (1999) rà soát toàn bộ tranh luận về &quot;bẫy chi phí đã bỏ&quot; và kết luận: có rất nhiều bằng chứng ở <strong>người</strong>, nhưng <strong>không có trường hợp rõ ràng nào ở loài khác</strong> — nghĩa là đây không phải quy luật tự nhiên của việc ra quyết định, mà là thiên lệch của cách con người tự biện minh cho mình, nên <strong>có thể sửa được</strong>. Cách sửa có bằng chứng riêng: Dai, Milkman &amp; Riis (2014) cho thấy <strong>mốc thời gian</strong> làm người ta tách khỏi &quot;mình của quá khứ&quot; và hành động theo hướng mới — so với mức nền, mối quan tâm tới chuyện ăn kiêng tăng <strong>14,4%</strong> vào đầu tuần mới, <strong>82,1%</strong> vào đầu năm mới; và xác suất đi tập gym tăng <strong>33,4%</strong> vào đầu tuần, <strong>47,1%</strong> vào đầu học kỳ. Đó chính là chỗ dùng được cho quyết định khó: đặt một mốc (đầu tháng, sau Tết, sau sinh nhật, sau khi đổi việc) rồi đánh giá lại việc đang làm <strong>như thể hôm nay là ngày đầu tiên</strong>.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Arkes, H. R., & Ayton, P. (1999). The sunk cost and Concorde effects: Are humans less rational than lower animals? Psychological Bulletin 125(5):591–600. <https://doi.org/10.1037/0033-2909.125.5.591>; Dai, H., Milkman, K. L., & Riis, J. (2014). The fresh start effect: Temporal landmarks motivate aspirational behavior. Management Science 60(10):2563–2582. <https://doi.org/10.1287/mnsc.2014.1901>; Arkes & Blumer (1985) như mục 2.",
+        "html": "Arkes, H. R., &amp; Ayton, P. (1999). The sunk cost and Concorde effects: Are humans less rational than lower animals? Psychological Bulletin 125(5):591–600. <a href=\"https://doi.org/10.1037/0033-2909.125.5.591\">https://doi.org/10.1037/0033-2909.125.5.591</a>; Dai, H., Milkman, K. L., &amp; Riis, J. (2014). The fresh start effect: Temporal landmarks motivate aspirational behavior. Management Science 60(10):2563–2582. <a href=\"https://doi.org/10.1287/mnsc.2014.1901\">https://doi.org/10.1287/mnsc.2014.1901</a>; Arkes &amp; Blumer (1985) như mục 2.",
+        "urls": [
+          "https://doi.org/10.1037/0033-2909.125.5.591",
+          "https://doi.org/10.1287/mnsc.2014.1901"
+        ]
+      },
+      "note": "Phép tính có ba dòng, viết ra giấy chứ đừng tính trong đầu: (1) **còn phải bỏ thêm** bao nhiêu thời gian, tiền, công; (2) **thu về** được gì nếu xong, và xác suất xong là bao nhiêu; (3) **nếu hôm nay mới bắt đầu**, với đúng hiểu biết hiện tại, mình có bắt đầu không. Dòng thứ ba là dòng quyết định. **Cảnh báo ngược lại, và đây là chỗ nhiều người hiểu sai**: nguyên tắc này **không** có nghĩa là \"thấy khó thì bỏ\". Việc đã gần xong là **thông tin thật** về chi phí còn lại, không phải thiên lệch — nếu còn 1 giờ nữa là xong thì con số đúng là 1 giờ, không phải \"đã bỏ 20 giờ nên phải bỏ thêm\". Sai ở chỗ khác: dùng 20 giờ đã bỏ để **biện minh** cho việc bỏ thêm 200 giờ nữa. Ba tình huống ở Việt Nam: **hợp đồng thuê mặt bằng** còn 8 tháng nhưng khách không tới (đã trả 8 tháng tiền nhà, nhưng phần phải tính là 8 tháng *còn lại*); **dự án phần mềm** đã viết 6 tháng mà kiến trúc sai (phần đã viết là bài học, không phải lý do giữ kiến trúc); **một mối quan hệ hay một khóa học** đã đầu tư nhiều năm. Và một câu để tự kiểm: nếu số tiền và thời gian đó là **của người khác** đưa cho mình làm hộ, mình có làm tiếp không?",
+      "noteHtml": "<p>Phép tính có ba dòng, viết ra giấy chứ đừng tính trong đầu: (1) <strong>còn phải bỏ thêm</strong> bao nhiêu thời gian, tiền, công; (2) <strong>thu về</strong> được gì nếu xong, và xác suất xong là bao nhiêu; (3) <strong>nếu hôm nay mới bắt đầu</strong>, với đúng hiểu biết hiện tại, mình có bắt đầu không. Dòng thứ ba là dòng quyết định. <strong>Cảnh báo ngược lại, và đây là chỗ nhiều người hiểu sai</strong>: nguyên tắc này <strong>không</strong> có nghĩa là &quot;thấy khó thì bỏ&quot;. Việc đã gần xong là <strong>thông tin thật</strong> về chi phí còn lại, không phải thiên lệch — nếu còn 1 giờ nữa là xong thì con số đúng là 1 giờ, không phải &quot;đã bỏ 20 giờ nên phải bỏ thêm&quot;. Sai ở chỗ khác: dùng 20 giờ đã bỏ để <strong>biện minh</strong> cho việc bỏ thêm 200 giờ nữa. Ba tình huống ở Việt Nam: <strong>hợp đồng thuê mặt bằng</strong> còn 8 tháng nhưng khách không tới (đã trả 8 tháng tiền nhà, nhưng phần phải tính là 8 tháng <em>còn lại</em>); <strong>dự án phần mềm</strong> đã viết 6 tháng mà kiến trúc sai (phần đã viết là bài học, không phải lý do giữ kiến trúc); <strong>một mối quan hệ hay một khóa học</strong> đã đầu tư nhiều năm. Và một câu để tự kiểm: nếu số tiền và thời gian đó là <strong>của người khác</strong> đưa cho mình làm hộ, mình có làm tiếp không?</p>\n"
+    },
+    {
+      "id": "entry-uoc-thoi-gian-theo-viec-tuong-tu-minh-da-lam-that-dung",
+      "legacyId": "4-4",
+      "chapterNum": 4,
+      "chapterSlug": "04-dung-lang-phi-thoi-gian",
+      "n": 4,
+      "title": "Ước thời gian theo việc tương tự mình đã làm thật, đừng ước theo kế hoạch",
+      "tags": {
+        "money": "0",
+        "time": "ít",
+        "will": "có",
+        "benefit": "lớn",
+        "lens": "thời-gian"
+      },
+      "grade": "B",
+      "cost": "Không tốn tiền. Tốn 15 phút một lần để mở lại lịch sử và ghi ra ba việc tương tự đã làm cùng thời gian thật của chúng; sau đó mỗi lần ước chỉ mất vài phút tra lại.",
+      "costHtml": "Không tốn tiền. Tốn 15 phút một lần để mở lại lịch sử và ghi ra ba việc tương tự đã làm cùng thời gian thật của chúng; sau đó mỗi lần ước chỉ mất vài phút tra lại.",
+      "plain": "Sinh viên được hỏi bao giờ xong khóa luận: đoán trung bình 33,9 ngày, thực tế 55,5 ngày, chỉ 29,7% xong đúng hạn. Kể cả khi được yêu cầu tính trường hợp xấu nhất, họ đoán 48,6 ngày, vẫn ít hơn thực tế. Nên đừng ước theo kế hoạch, hãy ước theo việc tương tự đã làm thật.",
+      "plainHtml": "Sinh viên được hỏi bao giờ xong khóa luận: đoán trung bình 33,9 ngày, thực tế 55,5 ngày, chỉ 29,7% xong đúng hạn. Kể cả khi được yêu cầu tính trường hợp xấu nhất, họ đoán 48,6 ngày, vẫn ít hơn thực tế. Nên đừng ước theo kế hoạch, hãy ước theo việc tương tự đã làm thật.",
+      "benefit": "Buehler, Griffin & Ross (1994) theo dõi sinh viên làm khóa luận từ lúc còn chưa bắt đầu tới lúc nộp thật. Ước lượng \"sẽ xong\" trung bình **33,9 ngày**, thực tế **55,5 ngày** — chậm gần gấp đôi, và chỉ **29,7%** nộp đúng hạn. Đáng chú ý nhất là nhóm được yêu cầu tính **trường hợp xấu nhất**: họ đoán **48,6 ngày**, vẫn ít hơn thực tế, và chỉ **48,7%** trong nhóm đó xong đúng hạn — nghĩa là **cố tình bi quan vẫn chưa đủ**. Nguyên nhân được kiểm trong cùng bài: người ta dựng kịch bản theo **kế hoạch** trong đầu (mọi việc suôn sẻ) và **bỏ qua kinh nghiệm quá khứ** của chính mình; đổi sang ước cho **người khác** thì lại chính xác hơn, vì lúc đó mới nhìn vào việc tương tự. Dự đoán vẫn có ích: tương quan giữa đoán và thực tế là **0,77**, tức là thứ tự việc nào lâu hơn việc nào thì mình biết khá đúng — cái sai nằm ở **mức độ**, không phải ở thứ tự.",
+      "benefitHtml": "Buehler, Griffin &amp; Ross (1994) theo dõi sinh viên làm khóa luận từ lúc còn chưa bắt đầu tới lúc nộp thật. Ước lượng &quot;sẽ xong&quot; trung bình <strong>33,9 ngày</strong>, thực tế <strong>55,5 ngày</strong> — chậm gần gấp đôi, và chỉ <strong>29,7%</strong> nộp đúng hạn. Đáng chú ý nhất là nhóm được yêu cầu tính <strong>trường hợp xấu nhất</strong>: họ đoán <strong>48,6 ngày</strong>, vẫn ít hơn thực tế, và chỉ <strong>48,7%</strong> trong nhóm đó xong đúng hạn — nghĩa là <strong>cố tình bi quan vẫn chưa đủ</strong>. Nguyên nhân được kiểm trong cùng bài: người ta dựng kịch bản theo <strong>kế hoạch</strong> trong đầu (mọi việc suôn sẻ) và <strong>bỏ qua kinh nghiệm quá khứ</strong> của chính mình; đổi sang ước cho <strong>người khác</strong> thì lại chính xác hơn, vì lúc đó mới nhìn vào việc tương tự. Dự đoán vẫn có ích: tương quan giữa đoán và thực tế là <strong>0,77</strong>, tức là thứ tự việc nào lâu hơn việc nào thì mình biết khá đúng — cái sai nằm ở <strong>mức độ</strong>, không phải ở thứ tự.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Buehler, R., Griffin, D., & Ross, M. (1994). Exploring the \"planning fallacy\": Why people underestimate their task completion times. Journal of Personality and Social Psychology 67(3):366–381. <https://doi.org/10.1037/0022-3514.67.3.366>; Kruger, J., & Evans, M. (2004). If you don't want to be late, enumerate: Unpacking reduces the planning fallacy. Journal of Experimental Social Psychology 40(5):586–598. <https://doi.org/10.1016/j.jesp.2003.11.001>.",
+        "html": "Buehler, R., Griffin, D., &amp; Ross, M. (1994). Exploring the &quot;planning fallacy&quot;: Why people underestimate their task completion times. Journal of Personality and Social Psychology 67(3):366–381. <a href=\"https://doi.org/10.1037/0022-3514.67.3.366\">https://doi.org/10.1037/0022-3514.67.3.366</a>; Kruger, J., &amp; Evans, M. (2004). If you don&#39;t want to be late, enumerate: Unpacking reduces the planning fallacy. Journal of Experimental Social Psychology 40(5):586–598. <a href=\"https://doi.org/10.1016/j.jesp.2003.11.001\">https://doi.org/10.1016/j.jesp.2003.11.001</a>.",
+        "urls": [
+          "https://doi.org/10.1037/0022-3514.67.3.366",
+          "https://doi.org/10.1016/j.jesp.2003.11.001"
+        ]
+      },
+      "note": "Cách làm đúng, ba bước: **(1)** mở lịch, lịch sử chat, sao kê để tìm **ba việc tương tự** đã làm và ghi **thời gian thật** của chúng; **(2)** lấy **trung vị** của ba con số đó, đừng lấy con số đẹp nhất; **(3)** cộng thêm phần **không lường trước** — ốm, chờ người khác trả lời, phải làm lại. Với việc **chưa từng làm** thì đừng tự đoán: hỏi người đã làm, hoặc hỏi thẳng \"lần trước anh làm việc tương tự mất bao lâu\". Cảnh báo về con số hay được truyền miệng \"cứ nhân 2 lần lên\": đó là **quy tắc thực dụng**, không phải kết quả nghiên cứu, và nó sai ở cả hai chiều — có việc chỉ trễ 20%, có việc trễ gấp ba. Ở Việt Nam, ba chỗ hay ước sai nhất: **thời gian chờ thủ tục và chờ duyệt** (không nằm trong tay mình, nên phải tính riêng và tính dư), **việc phải phối hợp nhiều người** (mỗi người một nhịp), và **sửa nhà, sửa văn phòng** — gần như luôn lâu hơn kế hoạch vì phần tháo ra mới thấy hết hỏng. Và một mẹo chống lạc quan rẻ nhất: chia việc thành các bước nhỏ rồi ước từng bước, thay vì ước một cục — bài của Kruger & Evans (2004) cho thấy liệt kê như vậy làm giảm đúng cái thiên lệch này.",
+      "noteHtml": "<p>Cách làm đúng, ba bước: <strong>(1)</strong> mở lịch, lịch sử chat, sao kê để tìm <strong>ba việc tương tự</strong> đã làm và ghi <strong>thời gian thật</strong> của chúng; <strong>(2)</strong> lấy <strong>trung vị</strong> của ba con số đó, đừng lấy con số đẹp nhất; <strong>(3)</strong> cộng thêm phần <strong>không lường trước</strong> — ốm, chờ người khác trả lời, phải làm lại. Với việc <strong>chưa từng làm</strong> thì đừng tự đoán: hỏi người đã làm, hoặc hỏi thẳng &quot;lần trước anh làm việc tương tự mất bao lâu&quot;. Cảnh báo về con số hay được truyền miệng &quot;cứ nhân 2 lần lên&quot;: đó là <strong>quy tắc thực dụng</strong>, không phải kết quả nghiên cứu, và nó sai ở cả hai chiều — có việc chỉ trễ 20%, có việc trễ gấp ba. Ở Việt Nam, ba chỗ hay ước sai nhất: <strong>thời gian chờ thủ tục và chờ duyệt</strong> (không nằm trong tay mình, nên phải tính riêng và tính dư), <strong>việc phải phối hợp nhiều người</strong> (mỗi người một nhịp), và <strong>sửa nhà, sửa văn phòng</strong> — gần như luôn lâu hơn kế hoạch vì phần tháo ra mới thấy hết hỏng. Và một mẹo chống lạc quan rẻ nhất: chia việc thành các bước nhỏ rồi ước từng bước, thay vì ước một cục — bài của Kruger &amp; Evans (2004) cho thấy liệt kê như vậy làm giảm đúng cái thiên lệch này.</p>\n"
+    },
+    {
+      "id": "entry-hop-thi-gui-chuong-trinh-truoc-dung-duoc-thi-dung",
+      "legacyId": "4-5",
+      "chapterNum": 4,
+      "chapterSlug": "04-dung-lang-phi-thoi-gian",
+      "n": 5,
+      "title": "Họp thì gửi chương trình trước; đứng được thì đứng",
+      "tags": {
+        "money": "0",
+        "time": "ít",
+        "will": "có",
+        "benefit": "vừa",
+        "lens": "thời-gian"
+      },
+      "grade": "B",
+      "cost": "Không tốn tiền. Gửi chương trình trước mất 5 đến 10 phút; họp đứng chỉ cần bỏ bớt ghế hoặc chọn chỗ không có bàn — nhưng phải chấp nhận họp ngắn hơn và ít \"ngồi cho thoải mái\" hơn.",
+      "costHtml": "Không tốn tiền. Gửi chương trình trước mất 5 đến 10 phút; họp đứng chỉ cần bỏ bớt ghế hoặc chọn chỗ không có bàn — nhưng phải chấp nhận họp ngắn hơn và ít &quot;ngồi cho thoải mái&quot; hơn.",
+      "plain": "Cho 111 nhóm năm người họp cùng một loại việc, một nửa ngồi, một nửa đứng: nhóm ngồi họp lâu hơn 34% mà quyết định không tốt hơn. Nên nếu cuộc họp không cần ngồi lâu, hãy đứng — thời gian tiết kiệm là thật, chất lượng không mất.",
+      "plainHtml": "Cho 111 nhóm năm người họp cùng một loại việc, một nửa ngồi, một nửa đứng: nhóm ngồi họp lâu hơn 34% mà quyết định không tốt hơn. Nên nếu cuộc họp không cần ngồi lâu, hãy đứng — thời gian tiết kiệm là thật, chất lượng không mất.",
+      "benefit": "Bluedorn, Turban & Love (1999) so **56 nhóm** họp theo kiểu đứng với **55 nhóm** họp theo kiểu ngồi (tổng **111** nhóm, mỗi nhóm 5 người, cùng loại nhiệm vụ): họp ngồi **dài hơn 34%**, nhưng **không ra quyết định tốt hơn**. Khác biệt có ý nghĩa còn xuất hiện ở mức độ hài lòng với cuộc họp và ở việc **dùng thông tin trong lúc họp**, nhưng **không** ở sự đồng thuận hay mức cam kết với quyết định. Tức là kiểu đứng chủ yếu mua **thời gian**, không mua chất lượng — và đó chính là thứ chương này đang tính.",
+      "benefitHtml": "Bluedorn, Turban &amp; Love (1999) so <strong>56 nhóm</strong> họp theo kiểu đứng với <strong>55 nhóm</strong> họp theo kiểu ngồi (tổng <strong>111</strong> nhóm, mỗi nhóm 5 người, cùng loại nhiệm vụ): họp ngồi <strong>dài hơn 34%</strong>, nhưng <strong>không ra quyết định tốt hơn</strong>. Khác biệt có ý nghĩa còn xuất hiện ở mức độ hài lòng với cuộc họp và ở việc <strong>dùng thông tin trong lúc họp</strong>, nhưng <strong>không</strong> ở sự đồng thuận hay mức cam kết với quyết định. Tức là kiểu đứng chủ yếu mua <strong>thời gian</strong>, không mua chất lượng — và đó chính là thứ chương này đang tính.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Bluedorn, A. C., Turban, D. B., & Love, M. S. (1999). The effects of stand-up and sit-down meeting formats on meeting outcomes. Journal of Applied Psychology 84(2):277–285. <https://doi.org/10.1037/0021-9010.84.2.277>.",
+        "html": "Bluedorn, A. C., Turban, D. B., &amp; Love, M. S. (1999). The effects of stand-up and sit-down meeting formats on meeting outcomes. Journal of Applied Psychology 84(2):277–285. <a href=\"https://doi.org/10.1037/0021-9010.84.2.277\">https://doi.org/10.1037/0021-9010.84.2.277</a>.",
+        "urls": [
+          "https://doi.org/10.1037/0021-9010.84.2.277"
+        ]
+      },
+      "note": "Phải tách hai nửa của mục này ra, vì chúng **không cùng độ chắc**. Nửa **họp đứng** có thí nghiệm so sánh trực tiếp và con số 34% — dùng được. Nửa **gửi chương trình trước** thì tôi giữ như **quy ước rẻ**, không phải kết quả nghiên cứu: nó buộc người gọi họp phải viết ra \"họp để quyết cái gì\", và câu hỏi đó tự nó loại được một phần cuộc họp không cần tồn tại. Muốn có bằng chứng thì phải tra riêng, và tôi chưa tra. Ba điều kiện để \"đứng\" có tác dụng đúng: cuộc họp **ngắn** (dưới 15 đến 20 phút), **không cần ghi chép nhiều**, và **không có người không đứng được** — người đang mang thai, người đau lưng, người vừa phẫu thuật, người khuyết tật vận động; bắt họ đứng là biến một mẹo tiết kiệm thời gian thành việc loại người ra khỏi cuộc họp. Ở Việt Nam, chỗ dùng được ngay là **họp giao ban đầu ngày** và **họp chốt tiến độ**: đứng ở hành lang, 10 phút, ba câu mỗi người — hôm qua làm gì, hôm nay làm gì, đang vướng gì. Còn họp có khách, họp giải quyết mâu thuẫn, họp cần xem tài liệu dài thì cứ ngồi, đừng biến mẹo thành giáo điều.",
+      "noteHtml": "<p>Phải tách hai nửa của mục này ra, vì chúng <strong>không cùng độ chắc</strong>. Nửa <strong>họp đứng</strong> có thí nghiệm so sánh trực tiếp và con số 34% — dùng được. Nửa <strong>gửi chương trình trước</strong> thì tôi giữ như <strong>quy ước rẻ</strong>, không phải kết quả nghiên cứu: nó buộc người gọi họp phải viết ra &quot;họp để quyết cái gì&quot;, và câu hỏi đó tự nó loại được một phần cuộc họp không cần tồn tại. Muốn có bằng chứng thì phải tra riêng, và tôi chưa tra. Ba điều kiện để &quot;đứng&quot; có tác dụng đúng: cuộc họp <strong>ngắn</strong> (dưới 15 đến 20 phút), <strong>không cần ghi chép nhiều</strong>, và <strong>không có người không đứng được</strong> — người đang mang thai, người đau lưng, người vừa phẫu thuật, người khuyết tật vận động; bắt họ đứng là biến một mẹo tiết kiệm thời gian thành việc loại người ra khỏi cuộc họp. Ở Việt Nam, chỗ dùng được ngay là <strong>họp giao ban đầu ngày</strong> và <strong>họp chốt tiến độ</strong>: đứng ở hành lang, 10 phút, ba câu mỗi người — hôm qua làm gì, hôm nay làm gì, đang vướng gì. Còn họp có khách, họp giải quyết mâu thuẫn, họp cần xem tài liệu dài thì cứ ngồi, đừng biến mẹo thành giáo điều.</p>\n"
+    },
+    {
+      "id": "entry-cat-bot-so-cuoc-hop-viec-gi-giai-quyet-bang-van-ban",
+      "legacyId": "4-6",
+      "chapterNum": 4,
+      "chapterSlug": "04-dung-lang-phi-thoi-gian",
+      "n": 6,
+      "title": "Cắt bớt số cuộc họp; việc gì giải quyết bằng văn bản được thì đừng họp",
+      "tags": {
+        "money": "0",
+        "time": "ít",
+        "will": "có",
+        "benefit": "vừa",
+        "lens": "thời-gian"
+      },
+      "grade": "B",
+      "cost": "Không tốn tiền, nhưng tốn một lần nói trước: \"việc này em gửi văn bản, cần quyết thì báo em trong ngày\". Cái khó là chịu cảm giác bị coi là thiếu hợp tác.",
+      "costHtml": "Không tốn tiền, nhưng tốn một lần nói trước: &quot;việc này em gửi văn bản, cần quyết thì báo em trong ngày&quot;. Cái khó là chịu cảm giác bị coi là thiếu hợp tác.",
+      "plain": "Càng nhiều cuộc họp trong ngày thì cuối ngày càng mệt và càng thấy quá tải — đó là kết quả theo dõi nhật ký của người đi làm trong một tuần. Nên việc gì viết ra là xong thì đừng họp; họp để quyết, không phải để thông báo.",
+      "plainHtml": "Càng nhiều cuộc họp trong ngày thì cuối ngày càng mệt và càng thấy quá tải — đó là kết quả theo dõi nhật ký của người đi làm trong một tuần. Nên việc gì viết ra là xong thì đừng họp; họp để quyết, không phải để thông báo.",
+      "benefit": "Luong & Rogelberg (2005) cho người đi làm ghi **nhật ký công việc hằng ngày trong 1 tuần**, kèm tự đánh giá sức khỏe tinh thần mỗi ngày; phân tích cho thấy **số cuộc họp trong ngày càng nhiều thì mức mệt mỏi cuối ngày càng cao và khối lượng công việc tự cảm nhận càng lớn**. Nghiên cứu tiếp theo của Rogelberg và cộng sự (2006) khảo sát hai lần trên người làm từ 35 giờ mỗi tuần trở lên — **676 người** cho tuần điển hình và **304 người** cho ngày hôm đó: quan hệ giữa lượng thời gian họp và thái độ với công việc **không đơn giản một chiều**, nó phụ thuộc vào mức phụ thuộc lẫn nhau giữa các việc, chất lượng trải nghiệm cuộc họp, và tính cách của người tham dự; chính bài đó cũng lưu ý kết quả thay đổi theo khung thời gian và theo cách đo. Nói gọn: **họp nhiều thì mệt hơn** là quan sát khá vững, còn \"họp làm hỏng việc\" thì không phải lúc nào cũng đúng.",
+      "benefitHtml": "Luong &amp; Rogelberg (2005) cho người đi làm ghi <strong>nhật ký công việc hằng ngày trong 1 tuần</strong>, kèm tự đánh giá sức khỏe tinh thần mỗi ngày; phân tích cho thấy <strong>số cuộc họp trong ngày càng nhiều thì mức mệt mỏi cuối ngày càng cao và khối lượng công việc tự cảm nhận càng lớn</strong>. Nghiên cứu tiếp theo của Rogelberg và cộng sự (2006) khảo sát hai lần trên người làm từ 35 giờ mỗi tuần trở lên — <strong>676 người</strong> cho tuần điển hình và <strong>304 người</strong> cho ngày hôm đó: quan hệ giữa lượng thời gian họp và thái độ với công việc <strong>không đơn giản một chiều</strong>, nó phụ thuộc vào mức phụ thuộc lẫn nhau giữa các việc, chất lượng trải nghiệm cuộc họp, và tính cách của người tham dự; chính bài đó cũng lưu ý kết quả thay đổi theo khung thời gian và theo cách đo. Nói gọn: <strong>họp nhiều thì mệt hơn</strong> là quan sát khá vững, còn &quot;họp làm hỏng việc&quot; thì không phải lúc nào cũng đúng.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Luong, A., & Rogelberg, S. G. (2005). Meetings and more meetings: The relationship between meeting load and the daily well-being of employees. Group Dynamics: Theory, Research, and Practice 9(1):58–67. <https://doi.org/10.1037/1089-2699.9.1.58>; Rogelberg, S. G., Leach, D. J., Warr, P. B., & Burnfield, J. L. (2006). \"Not another meeting!\" Are meeting time demands related to employee well-being? Journal of Applied Psychology 91(1):83–96. <https://doi.org/10.1037/0021-9010.91.1.83>.",
+        "html": "Luong, A., &amp; Rogelberg, S. G. (2005). Meetings and more meetings: The relationship between meeting load and the daily well-being of employees. Group Dynamics: Theory, Research, and Practice 9(1):58–67. <a href=\"https://doi.org/10.1037/1089-2699.9.1.58\">https://doi.org/10.1037/1089-2699.9.1.58</a>; Rogelberg, S. G., Leach, D. J., Warr, P. B., &amp; Burnfield, J. L. (2006). &quot;Not another meeting!&quot; Are meeting time demands related to employee well-being? Journal of Applied Psychology 91(1):83–96. <a href=\"https://doi.org/10.1037/0021-9010.91.1.83\">https://doi.org/10.1037/0021-9010.91.1.83</a>.",
+        "urls": [
+          "https://doi.org/10.1037/1089-2699.9.1.58",
+          "https://doi.org/10.1037/0021-9010.91.1.83"
+        ]
+      },
+      "note": "Ba câu hỏi trước khi bấm nút gọi họp, mất 30 giây: **cần quyết cái gì**, **ai là người quyết**, và **ai chỉ cần biết**. Nếu không có câu trả lời cho câu thứ nhất thì đừng họp. Nếu chỉ có câu thứ ba thì **gửi văn bản** — đây là chỗ tiết kiệm nhiều nhất và cũng là chỗ tôi giữ như **quy ước**, không phải kết quả nghiên cứu: chưa có thử nghiệm nào đo \"gửi văn bản thay vì họp thì tiết kiệm bao nhiêu giờ\". Ba việc rẻ làm được ngay: đặt **30 phút** làm mặc định thay vì 60, ghi **biên bản ba dòng** ngay sau họp (quyết gì, ai làm, hạn nào), và **không dùng họp để thông báo** — thông báo thì Zalo hay email làm xong. Nhưng đừng cắt sạch: họp còn là chỗ **gỡ mâu thuẫn** và **xây lòng tin**, những việc mà văn bản làm rất kém; và nếu cắt hết họp, người **ít nói, ít viết** sẽ mất luôn kênh duy nhất để được nghe. Ở Việt Nam, cuộc họp đắt nhất thường là họp **định kỳ không có nội dung mới**: giữ nhịp, đọc lại số cũ. Thay bằng một tin nhắn nhóm có số liệu và một câu hỏi \"ai có gì cần chặn lại không\" là đủ.",
+      "noteHtml": "<p>Ba câu hỏi trước khi bấm nút gọi họp, mất 30 giây: <strong>cần quyết cái gì</strong>, <strong>ai là người quyết</strong>, và <strong>ai chỉ cần biết</strong>. Nếu không có câu trả lời cho câu thứ nhất thì đừng họp. Nếu chỉ có câu thứ ba thì <strong>gửi văn bản</strong> — đây là chỗ tiết kiệm nhiều nhất và cũng là chỗ tôi giữ như <strong>quy ước</strong>, không phải kết quả nghiên cứu: chưa có thử nghiệm nào đo &quot;gửi văn bản thay vì họp thì tiết kiệm bao nhiêu giờ&quot;. Ba việc rẻ làm được ngay: đặt <strong>30 phút</strong> làm mặc định thay vì 60, ghi <strong>biên bản ba dòng</strong> ngay sau họp (quyết gì, ai làm, hạn nào), và <strong>không dùng họp để thông báo</strong> — thông báo thì Zalo hay email làm xong. Nhưng đừng cắt sạch: họp còn là chỗ <strong>gỡ mâu thuẫn</strong> và <strong>xây lòng tin</strong>, những việc mà văn bản làm rất kém; và nếu cắt hết họp, người <strong>ít nói, ít viết</strong> sẽ mất luôn kênh duy nhất để được nghe. Ở Việt Nam, cuộc họp đắt nhất thường là họp <strong>định kỳ không có nội dung mới</strong>: giữ nhịp, đọc lại số cũ. Thay bằng một tin nhắn nhóm có số liệu và một câu hỏi &quot;ai có gì cần chặn lại không&quot; là đủ.</p>\n"
+    },
+    {
+      "id": "entry-chia-viec-lon-thanh-viec-con-roi-moi-uoc-thoi-gian-va",
+      "legacyId": "4-7",
+      "chapterNum": 4,
+      "chapterSlug": "04-dung-lang-phi-thoi-gian",
+      "n": 7,
+      "title": "Chia việc lớn thành việc con rồi mới ước thời gian và bắt tay làm",
+      "tags": {
+        "money": "0",
+        "time": "ít",
+        "will": "có",
+        "benefit": "lớn",
+        "lens": "thời-gian"
+      },
+      "grade": "B",
+      "cost": "Không tốn tiền, mất 15 đến 30 phút để viết danh sách bước. Cái khó là phải viết ra chứ không giữ trong đầu — việc chia nhỏ mà chỉ nghĩ trong đầu, không viết ra giấy thì không có tác dụng gì.",
+      "costHtml": "Không tốn tiền, mất 15 đến 30 phút để viết danh sách bước. Cái khó là phải viết ra chứ không giữ trong đầu — việc chia nhỏ mà chỉ nghĩ trong đầu, không viết ra giấy thì không có tác dụng gì.",
+      "plain": "Cho 40 em nhỏ học kém toán học theo ba cách: chia thành bước nhỏ, đặt mục tiêu lớn chung chung, hoặc không đặt gì. Nhóm chia bước nhỏ tiến bộ nhanh và tự tin hơn hẳn; nhóm mục tiêu lớn gần như không khác nhóm không làm gì. Với người lớn, chia nhỏ cũng làm con số ước thời gian sát hơn.",
+      "plainHtml": "Cho 40 em nhỏ học kém toán học theo ba cách: chia thành bước nhỏ, đặt mục tiêu lớn chung chung, hoặc không đặt gì. Nhóm chia bước nhỏ tiến bộ nhanh và tự tin hơn hẳn; nhóm mục tiêu lớn gần như không khác nhóm không làm gì. Với người lớn, chia nhỏ cũng làm con số ước thời gian sát hơn.",
+      "benefit": "Bandura & Schunk (1981) cho **40 em** 7 đến 10 tuổi, đang kém và chán toán, tự học theo một trong ba cách: **chia thành bước nhỏ** (mỗi buổi một cụm phép tính), **mục tiêu lớn chung chung** (học hết chương trình), hoặc **không đặt mục tiêu**. Nhóm chia bước nhỏ **tiến bộ nhanh**, nắm được khá vững các phép tính, và tự tin hơn cùng hứng thú hơn với môn toán; còn **mục tiêu lớn không có tác dụng đo được nào**. Vế thứ hai — dùng việc con để ước thời gian — có bằng chứng riêng ở người lớn: Kruger & Evans (2004) cho thấy khi được yêu cầu **liệt kê các bước con** trước khi ước (mua sắm ngày lễ, chuẩn bị đi hẹn, định dạng một tài liệu), người ta ước **sát hơn**; lý do là bình thường mình ước trên một khối mơ hồ chứ không trên danh sách việc thật.",
+      "benefitHtml": "Bandura &amp; Schunk (1981) cho <strong>40 em</strong> 7 đến 10 tuổi, đang kém và chán toán, tự học theo một trong ba cách: <strong>chia thành bước nhỏ</strong> (mỗi buổi một cụm phép tính), <strong>mục tiêu lớn chung chung</strong> (học hết chương trình), hoặc <strong>không đặt mục tiêu</strong>. Nhóm chia bước nhỏ <strong>tiến bộ nhanh</strong>, nắm được khá vững các phép tính, và tự tin hơn cùng hứng thú hơn với môn toán; còn <strong>mục tiêu lớn không có tác dụng đo được nào</strong>. Vế thứ hai — dùng việc con để ước thời gian — có bằng chứng riêng ở người lớn: Kruger &amp; Evans (2004) cho thấy khi được yêu cầu <strong>liệt kê các bước con</strong> trước khi ước (mua sắm ngày lễ, chuẩn bị đi hẹn, định dạng một tài liệu), người ta ước <strong>sát hơn</strong>; lý do là bình thường mình ước trên một khối mơ hồ chứ không trên danh sách việc thật.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Bandura, A., & Schunk, D. H. (1981). Cultivating competence, self-efficacy, and intrinsic interest through proximal self-motivation. Journal of Personality and Social Psychology 41(3):586–598. <https://doi.org/10.1037/0022-3514.41.3.586>; Kruger, J., & Evans, M. (2004) như mục 4.",
+        "html": "Bandura, A., &amp; Schunk, D. H. (1981). Cultivating competence, self-efficacy, and intrinsic interest through proximal self-motivation. Journal of Personality and Social Psychology 41(3):586–598. <a href=\"https://doi.org/10.1037/0022-3514.41.3.586\">https://doi.org/10.1037/0022-3514.41.3.586</a>; Kruger, J., &amp; Evans, M. (2004) như mục 4.",
+        "urls": [
+          "https://doi.org/10.1037/0022-3514.41.3.586"
+        ]
+      },
+      "note": "Cách chia dùng được, ba quy tắc: mỗi bước **làm gọn trong một buổi** (không quá 2 đến 3 giờ), bước **đầu tiên dưới 15 phút** để hôm nay bắt tay được ngay, và mỗi bước phải **kiểm tra được là xong hay chưa** — \"tìm hiểu về X\" không kiểm được, \"đọc xong 20 trang và ghi 5 dòng tóm tắt\" thì kiểm được. Ước thời gian thì ước **từng bước rồi cộng**, đừng ước cả khối ([mục 4](04-dung-lang-phi-thoi-gian.md#entry-uoc-thoi-gian-theo-viec-tuong-tu-minh-da-lam-that-dung)). Hai cảnh báo: **đừng chia quá nhỏ** — danh sách 60 bước cho một việc nửa ngày là cách trì hoãn mới, vì lập kế hoạch trở thành việc dễ chịu thay cho việc thật; và **kết quả của Bandura là trên trẻ em học kém toán**, đừng suy rộng thành \"mục tiêu lớn luôn vô dụng\" — với người đã có kỹ năng, mục tiêu lớn vẫn có giá trị, chỉ là nó không đủ để bắt đầu. Ở Việt Nam, việc hay bị kẹt vì \"không biết bắt đầu từ đâu\": **viết báo cáo tổng kết**, **ôn thi chứng chỉ**, **dọn nhà**, **làm hồ sơ vay** — cả bốn đều giải được bằng cách chia bước và làm bước 15 phút đầu tiên ngay hôm nay.",
+      "noteHtml": "<p>Cách chia dùng được, ba quy tắc: mỗi bước <strong>làm gọn trong một buổi</strong> (không quá 2 đến 3 giờ), bước <strong>đầu tiên dưới 15 phút</strong> để hôm nay bắt tay được ngay, và mỗi bước phải <strong>kiểm tra được là xong hay chưa</strong> — &quot;tìm hiểu về X&quot; không kiểm được, &quot;đọc xong 20 trang và ghi 5 dòng tóm tắt&quot; thì kiểm được. Ước thời gian thì ước <strong>từng bước rồi cộng</strong>, đừng ước cả khối (<a href=\"/chuong/04-dung-lang-phi-thoi-gian#entry-uoc-thoi-gian-theo-viec-tuong-tu-minh-da-lam-that-dung\">mục 4</a>). Hai cảnh báo: <strong>đừng chia quá nhỏ</strong> — danh sách 60 bước cho một việc nửa ngày là cách trì hoãn mới, vì lập kế hoạch trở thành việc dễ chịu thay cho việc thật; và <strong>kết quả của Bandura là trên trẻ em học kém toán</strong>, đừng suy rộng thành &quot;mục tiêu lớn luôn vô dụng&quot; — với người đã có kỹ năng, mục tiêu lớn vẫn có giá trị, chỉ là nó không đủ để bắt đầu. Ở Việt Nam, việc hay bị kẹt vì &quot;không biết bắt đầu từ đâu&quot;: <strong>viết báo cáo tổng kết</strong>, <strong>ôn thi chứng chỉ</strong>, <strong>dọn nhà</strong>, <strong>làm hồ sơ vay</strong> — cả bốn đều giải được bằng cách chia bước và làm bước 15 phút đầu tiên ngay hôm nay.</p>\n"
+    },
+    {
+      "id": "entry-viec-khong-co-han-chot-ben-ngoai-thi-tu-dat-mot-ngay",
+      "legacyId": "4-8",
+      "chapterNum": 4,
+      "chapterSlug": "04-dung-lang-phi-thoi-gian",
+      "n": 8,
+      "title": "Việc không có hạn chót bên ngoài thì tự đặt một ngày — nhưng đừng trông vào cái ngày đó",
+      "tags": {
+        "money": "0",
+        "time": "ít",
+        "will": "có",
+        "benefit": "vừa",
+        "lens": "thời-gian"
+      },
+      "grade": "C",
+      "cost": "Không tốn tiền, mất 2 phút chọn ngày và ghi vào lịch. Cái mất là cảm giác an tâm giả tạo nếu bạn tin rằng có ngày rồi thì sẽ xong.",
+      "costHtml": "Không tốn tiền, mất 2 phút chọn ngày và ghi vào lịch. Cái mất là cảm giác an tâm giả tạo nếu bạn tin rằng có ngày rồi thì sẽ xong.",
+      "plain": "Việc lớn không có hạn thì nên tự đặt một ngày cụ thể, ghi vào lịch. Nhưng đừng trông vào cái ngày đó: nghiên cứu nổi tiếng nhất về hạn chót vừa bị rút vì dữ liệu bị can thiệp, và bản lặp lại không tìm thấy tác dụng. Đặt ngày để có mốc kiểm tra, không phải để giao việc cho tờ lịch.",
+      "plainHtml": "Việc lớn không có hạn thì nên tự đặt một ngày cụ thể, ghi vào lịch. Nhưng đừng trông vào cái ngày đó: nghiên cứu nổi tiếng nhất về hạn chót vừa bị rút vì dữ liệu bị can thiệp, và bản lặp lại không tìm thấy tác dụng. Đặt ngày để có mốc kiểm tra, không phải để giao việc cho tờ lịch.",
+      "benefit": "Đây là mục phải nói ngược lại điều tôi định viết. Bài được trích nhiều nhất về chuyện hạn chót giúp giảm trì hoãn — Ariely & Wertenbroch, *Psychological Science*, **2002** — đã **bị rút vào tháng 9 năm 2026**, sau khi một nhóm kiểm tra lại dữ liệu gốc và kết luận dữ liệu **đã bị can thiệp** (hai bài phân tích của Data Colada ngày 31/8 và 2/9/2026; chính đồng tác giả Wertenbroch là người yêu cầu rút). Bản **lặp lại** công bố tháng **7 năm 2026** trên cùng tạp chí, làm lại thí nghiệm 2 với người lớn ở một trường đại học công lớn của Mỹ, cho kết quả: thay đổi hạn chót **ảnh hưởng không đáng kể** tới cả ba chỉ số hiệu suất, và hạn chót **do người khác áp đặt, chia đều** cũng **không nổi bật** về hiệu quả. Nghĩa là lời khuyên \"tự đặt hạn là xong\" không còn chỗ dựa thực nghiệm vững như sách tự giúp việc vẫn nói.",
+      "benefitHtml": "Đây là mục phải nói ngược lại điều tôi định viết. Bài được trích nhiều nhất về chuyện hạn chót giúp giảm trì hoãn — Ariely &amp; Wertenbroch, <em>Psychological Science</em>, <strong>2002</strong> — đã <strong>bị rút vào tháng 9 năm 2026</strong>, sau khi một nhóm kiểm tra lại dữ liệu gốc và kết luận dữ liệu <strong>đã bị can thiệp</strong> (hai bài phân tích của Data Colada ngày 31/8 và 2/9/2026; chính đồng tác giả Wertenbroch là người yêu cầu rút). Bản <strong>lặp lại</strong> công bố tháng <strong>7 năm 2026</strong> trên cùng tạp chí, làm lại thí nghiệm 2 với người lớn ở một trường đại học công lớn của Mỹ, cho kết quả: thay đổi hạn chót <strong>ảnh hưởng không đáng kể</strong> tới cả ba chỉ số hiệu suất, và hạn chót <strong>do người khác áp đặt, chia đều</strong> cũng <strong>không nổi bật</strong> về hiệu quả. Nghĩa là lời khuyên &quot;tự đặt hạn là xong&quot; không còn chỗ dựa thực nghiệm vững như sách tự giúp việc vẫn nói.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Thông báo rút bài: *Psychological Science* (2026), <https://doi.org/10.1177/09567976261488042>; Bisin, A., & Hyndman, K. (2026). Bản lặp lại thí nghiệm 2 của Ariely & Wertenbroch. *Psychological Science*. <https://doi.org/10.1177/09567976261460772>; Steel, P. (2007). The nature of procrastination: A meta-analytic and theoretical review. *Psychological Bulletin* 133(1):65–94. <https://doi.org/10.1037/0033-2909.133.1.65>.",
+        "html": "Thông báo rút bài: <em>Psychological Science</em> (2026), <a href=\"https://doi.org/10.1177/09567976261488042\">https://doi.org/10.1177/09567976261488042</a>; Bisin, A., &amp; Hyndman, K. (2026). Bản lặp lại thí nghiệm 2 của Ariely &amp; Wertenbroch. <em>Psychological Science</em>. <a href=\"https://doi.org/10.1177/09567976261460772\">https://doi.org/10.1177/09567976261460772</a>; Steel, P. (2007). The nature of procrastination: A meta-analytic and theoretical review. <em>Psychological Bulletin</em> 133(1):65–94. <a href=\"https://doi.org/10.1037/0033-2909.133.1.65\">https://doi.org/10.1037/0033-2909.133.1.65</a>.",
+        "urls": [
+          "https://doi.org/10.1177/09567976261488042",
+          "https://doi.org/10.1177/09567976261460772",
+          "https://doi.org/10.1037/0033-2909.133.1.65"
+        ]
+      },
+      "note": "Vậy còn làm gì? Đặt ngày vẫn **đáng làm**, vì nó rẻ và vì ba lý do không phụ thuộc vào nghiên cứu vừa bị rút: một ngày cụ thể **buộc phải ước lượng** ([mục 4](04-dung-lang-phi-thoi-gian.md#entry-uoc-thoi-gian-theo-viec-tuong-tu-minh-da-lam-that-dung)), nó tạo **mốc để kiểm tra** thay vì để việc lơ lửng, và nó cho bạn **một câu trả lời** khi có người hỏi \"bao giờ xong\". Nhưng đừng để cái ngày làm bạn yên tâm: trong cùng chương này, thứ có bằng chứng mạnh hơn hẳn là **chia bước nhỏ** ([mục 7](04-dung-lang-phi-thoi-gian.md#entry-chia-viec-lon-thanh-viec-con-roi-moi-uoc-thoi-gian-va)) và **cam kết có ràng buộc** ([mục 11](04-dung-lang-phi-thoi-gian.md#entry-muon-chac-minh-lam-thi-dat-tien-cuoc-vao-nhung-dat-dung)). Thêm một việc rẻ mà tôi giữ như **quy ước**, không phải kết quả nghiên cứu: **nói cái ngày đó với một người cụ thể** và hẹn kiểm tra lại — hẹn với người khác khác với hẹn với chính mình ở chỗ có người sẽ hỏi. Ở Việt Nam, ba việc hay bị bỏ lơ vì \"không ai giục\": **đi khám sức khỏe định kỳ**, **làm hộ chiếu, gia hạn giấy tờ**, và **dọn đồ, thanh lý đồ cũ**. Với cả ba việc, hãy ấn định ngày làm và nhờ một người hỏi lại tiến độ.",
+      "noteHtml": "<p>Vậy còn làm gì? Đặt ngày vẫn <strong>đáng làm</strong>, vì nó rẻ và vì ba lý do không phụ thuộc vào nghiên cứu vừa bị rút: một ngày cụ thể <strong>buộc phải ước lượng</strong> (<a href=\"/chuong/04-dung-lang-phi-thoi-gian#entry-uoc-thoi-gian-theo-viec-tuong-tu-minh-da-lam-that-dung\">mục 4</a>), nó tạo <strong>mốc để kiểm tra</strong> thay vì để việc lơ lửng, và nó cho bạn <strong>một câu trả lời</strong> khi có người hỏi &quot;bao giờ xong&quot;. Nhưng đừng để cái ngày làm bạn yên tâm: trong cùng chương này, thứ có bằng chứng mạnh hơn hẳn là <strong>chia bước nhỏ</strong> (<a href=\"/chuong/04-dung-lang-phi-thoi-gian#entry-chia-viec-lon-thanh-viec-con-roi-moi-uoc-thoi-gian-va\">mục 7</a>) và <strong>cam kết có ràng buộc</strong> (<a href=\"/chuong/04-dung-lang-phi-thoi-gian#entry-muon-chac-minh-lam-thi-dat-tien-cuoc-vao-nhung-dat-dung\">mục 11</a>). Thêm một việc rẻ mà tôi giữ như <strong>quy ước</strong>, không phải kết quả nghiên cứu: <strong>nói cái ngày đó với một người cụ thể</strong> và hẹn kiểm tra lại — hẹn với người khác khác với hẹn với chính mình ở chỗ có người sẽ hỏi. Ở Việt Nam, ba việc hay bị bỏ lơ vì &quot;không ai giục&quot;: <strong>đi khám sức khỏe định kỳ</strong>, <strong>làm hộ chiếu, gia hạn giấy tờ</strong>, và <strong>dọn đồ, thanh lý đồ cũ</strong>. Với cả ba việc, hãy ấn định ngày làm và nhờ một người hỏi lại tiến độ.</p>\n"
+    },
+    {
+      "id": "entry-coi-tri-hoan-la-dang-ne-mot-cam-giac-kho-chiu-dung",
+      "legacyId": "4-9",
+      "chapterNum": 4,
+      "chapterSlug": "04-dung-lang-phi-thoi-gian",
+      "n": 9,
+      "title": "Coi trì hoãn là đang né một cảm giác khó chịu, đừng coi là thiếu ý chí",
+      "tags": {
+        "money": "0",
+        "time": "ít",
+        "will": "có",
+        "benefit": "vừa",
+        "lens": "thời-gian"
+      },
+      "grade": "B",
+      "cost": "Không tốn tiền, mất vài phút mỗi lần: gọi tên cảm giác đang né, rồi hạ ngưỡng bắt đầu xuống 5 phút. Cái khó là bỏ cách tự trách — với nhiều người, tự trách là thứ duy nhất họ tin là có tác dụng.",
+      "costHtml": "Không tốn tiền, mất vài phút mỗi lần: gọi tên cảm giác đang né, rồi hạ ngưỡng bắt đầu xuống 5 phút. Cái khó là bỏ cách tự trách — với nhiều người, tự trách là thứ duy nhất họ tin là có tác dụng.",
+      "plain": "Khi trì hoãn, hãy xem mình đang né cảm giác khó chịu nào. Trong nghiên cứu, sinh viên tự tha thứ cho lần trì hoãn trước thường trì hoãn ít hơn ở lần sau. Tập xử lý cảm giác đó, đừng chỉ tự trách mình lười.",
+      "plainHtml": "Khi trì hoãn, hãy xem mình đang né cảm giác khó chịu nào. Trong nghiên cứu, sinh viên tự tha thứ cho lần trì hoãn trước thường trì hoãn ít hơn ở lần sau. Tập xử lý cảm giác đó, đừng chỉ tự trách mình lười.",
+      "benefit": "Sirois & Kitner (2015) gộp **15 mẫu** với **4.357 người**: trì hoãn tương quan **dương với cách đối phó kém thích ứng (r = 0,31)** và **âm với cách đối phó thích ứng (r = −0,24)**; phân tích tiếp cho thấy chính nhánh **đối phó kém thích ứng** giải thích đường đi từ trì hoãn tới căng thẳng — tức là người trì hoãn không phải \"không muốn làm\", mà đang dùng một cách xử lý cảm giác và cách đó đắt hơn. Bằng chứng can thiệp, tuy nhỏ: Wohl, Pychyl & Bennett (2010) theo **119 sinh viên** năm nhất qua **hai bài thi giữa kỳ**; ai **tự tha thứ** cho việc trì hoãn ở bài thứ nhất thì **trì hoãn ít hơn** ở bài thứ hai, và phân tích trung gian cho thấy tác dụng đi qua việc **giảm cảm xúc tiêu cực** — đúng như mô hình \"sửa tâm trạng trước, làm việc sau\" của Sirois & Pychyl (2013).",
+      "benefitHtml": "Sirois &amp; Kitner (2015) gộp <strong>15 mẫu</strong> với <strong>4.357 người</strong>: trì hoãn tương quan <strong>dương với cách đối phó kém thích ứng (r = 0,31)</strong> và <strong>âm với cách đối phó thích ứng (r = −0,24)</strong>; phân tích tiếp cho thấy chính nhánh <strong>đối phó kém thích ứng</strong> giải thích đường đi từ trì hoãn tới căng thẳng — tức là người trì hoãn không phải &quot;không muốn làm&quot;, mà đang dùng một cách xử lý cảm giác và cách đó đắt hơn. Bằng chứng can thiệp, tuy nhỏ: Wohl, Pychyl &amp; Bennett (2010) theo <strong>119 sinh viên</strong> năm nhất qua <strong>hai bài thi giữa kỳ</strong>; ai <strong>tự tha thứ</strong> cho việc trì hoãn ở bài thứ nhất thì <strong>trì hoãn ít hơn</strong> ở bài thứ hai, và phân tích trung gian cho thấy tác dụng đi qua việc <strong>giảm cảm xúc tiêu cực</strong> — đúng như mô hình &quot;sửa tâm trạng trước, làm việc sau&quot; của Sirois &amp; Pychyl (2013).",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Sirois, F. M., & Kitner, R. (2015). Less adaptive or more maladaptive? A meta-analytic investigation of procrastination and coping. European Journal of Personality 29(4):433–444. <https://doi.org/10.1002/per.1985>; Wohl, M. J. A., Pychyl, T. A., & Bennett, S. H. (2010). I forgive myself, now I can study: How self-forgiveness for procrastinating can reduce future procrastination. Personality and Individual Differences 48(7):803–808. <https://doi.org/10.1016/j.paid.2010.01.029>; Sirois, F., & Pychyl, T. (2013). Procrastination and the priority of short-term mood repair: Effects on future self. Social and Personality Psychology Compass 7(2):115–127. <https://doi.org/10.1111/spc3.12011>.",
+        "html": "Sirois, F. M., &amp; Kitner, R. (2015). Less adaptive or more maladaptive? A meta-analytic investigation of procrastination and coping. European Journal of Personality 29(4):433–444. <a href=\"https://doi.org/10.1002/per.1985\">https://doi.org/10.1002/per.1985</a>; Wohl, M. J. A., Pychyl, T. A., &amp; Bennett, S. H. (2010). I forgive myself, now I can study: How self-forgiveness for procrastinating can reduce future procrastination. Personality and Individual Differences 48(7):803–808. <a href=\"https://doi.org/10.1016/j.paid.2010.01.029\">https://doi.org/10.1016/j.paid.2010.01.029</a>; Sirois, F., &amp; Pychyl, T. (2013). Procrastination and the priority of short-term mood repair: Effects on future self. Social and Personality Psychology Compass 7(2):115–127. <a href=\"https://doi.org/10.1111/spc3.12011\">https://doi.org/10.1111/spc3.12011</a>.",
+        "urls": [
+          "https://doi.org/10.1002/per.1985",
+          "https://doi.org/10.1016/j.paid.2010.01.029",
+          "https://doi.org/10.1111/spc3.12011"
+        ]
+      },
+      "note": "Cách dùng, ba bước, mỗi bước vài phút. **(1) Gọi tên cái cảm giác đang né**: không phải \"lười\" mà là \"sợ bài này dở\", \"ngại gọi điện cho người đó\", \"không biết bắt đầu từ đâu nên sợ\". Câu hỏi cụ thể: *nếu bắt đầu ngay bây giờ thì cảm giác khó chịu nhất là gì?* **(2) Hạ ngưỡng bắt đầu**: không phải \"làm xong báo cáo\" mà \"mở file, viết ba dòng xấu nhất có thể\" — vì cái làm mình né là cảm giác phải làm cho tốt, không phải việc phải làm. **(3) Tha cho lần trước**: câu tự trách \"mình lười thật\" vừa không đúng vừa làm lần sau khó hơn, và đây là chỗ có thí nghiệm nhỏ nhưng đúng hướng. **Cảnh báo**: mục này **không** nói trì hoãn là bệnh hay là \"không phải lỗi của bạn\" — nó vẫn là lỗi tự điều chỉnh, chỉ khác ở chỗ sửa bằng cách xử lý cảm giác thì hiệu quả hơn sửa bằng cách tự mắng. Và nếu trì hoãn đã làm hỏng việc, mất việc, hỏng quan hệ nhiều năm thì đó là việc phải đi khám ([mục 13](04-dung-lang-phi-thoi-gian.md#entry-tri-hoan-da-anh-huong-toi-cuoc-song-thi-dung-tai-lieu)). Ở Việt Nam, ba cái cớ hay được gọi là \"thư giãn\" nhưng thực ra là né: **lướt điện thoại trước khi mở máy tính**, **dọn nhà trước khi làm việc**, **nhận thêm việc phụ để khỏi làm việc chính**.",
+      "noteHtml": "<p>Cách dùng, ba bước, mỗi bước vài phút. <strong>(1) Gọi tên cái cảm giác đang né</strong>: không phải &quot;lười&quot; mà là &quot;sợ bài này dở&quot;, &quot;ngại gọi điện cho người đó&quot;, &quot;không biết bắt đầu từ đâu nên sợ&quot;. Câu hỏi cụ thể: <em>nếu bắt đầu ngay bây giờ thì cảm giác khó chịu nhất là gì?</em> <strong>(2) Hạ ngưỡng bắt đầu</strong>: không phải &quot;làm xong báo cáo&quot; mà &quot;mở file, viết ba dòng xấu nhất có thể&quot; — vì cái làm mình né là cảm giác phải làm cho tốt, không phải việc phải làm. <strong>(3) Tha cho lần trước</strong>: câu tự trách &quot;mình lười thật&quot; vừa không đúng vừa làm lần sau khó hơn, và đây là chỗ có thí nghiệm nhỏ nhưng đúng hướng. <strong>Cảnh báo</strong>: mục này <strong>không</strong> nói trì hoãn là bệnh hay là &quot;không phải lỗi của bạn&quot; — nó vẫn là lỗi tự điều chỉnh, chỉ khác ở chỗ sửa bằng cách xử lý cảm giác thì hiệu quả hơn sửa bằng cách tự mắng. Và nếu trì hoãn đã làm hỏng việc, mất việc, hỏng quan hệ nhiều năm thì đó là việc phải đi khám (<a href=\"/chuong/04-dung-lang-phi-thoi-gian#entry-tri-hoan-da-anh-huong-toi-cuoc-song-thi-dung-tai-lieu\">mục 13</a>). Ở Việt Nam, ba cái cớ hay được gọi là &quot;thư giãn&quot; nhưng thực ra là né: <strong>lướt điện thoại trước khi mở máy tính</strong>, <strong>dọn nhà trước khi làm việc</strong>, <strong>nhận thêm việc phụ để khỏi làm việc chính</strong>.</p>\n"
+    },
+    {
+      "id": "entry-do-can-dung-de-trong-tam-tay-do-khong-muon-dung-thi",
+      "legacyId": "4-10",
+      "chapterNum": 4,
+      "chapterSlug": "04-dung-lang-phi-thoi-gian",
+      "n": 10,
+      "title": "Đồ cần dùng để trong tầm tay, đồ không muốn đụng thì cất xa — đừng trông vào việc nhịn lúc đó",
+      "tags": {
+        "money": "0",
+        "time": "ít",
+        "will": "có",
+        "benefit": "vừa",
+        "lens": "thời-gian"
+      },
+      "grade": "B",
+      "cost": "Gần như bằng 0, chỉ một lần sắp lại bàn làm việc và điện thoại. Cái mất là vài giây mỗi lần với tay — và đó chính là điểm: chính sự bất tiện đó khiến bạn bớt dùng.",
+      "costHtml": "Gần như bằng 0, chỉ một lần sắp lại bàn làm việc và điện thoại. Cái mất là vài giây mỗi lần với tay — và đó chính là điểm: chính sự bất tiện đó khiến bạn bớt dùng.",
+      "plain": "Để đồ ăn vặt xa hơn có thể giúp bạn ăn ít hơn vì phải tốn công lấy. Thay đổi môi trường chỉ là một cách hỗ trợ: hiệu quả thường nhỏ, và kết luận còn tranh luận do cách các nghiên cứu được công bố.",
+      "plainHtml": "Để đồ ăn vặt xa hơn có thể giúp bạn ăn ít hơn vì phải tốn công lấy. Thay đổi môi trường chỉ là một cách hỗ trợ: hiệu quả thường nhỏ, và kết luận còn tranh luận do cách các nghiên cứu được công bố.",
+      "benefit": "Maas, de Ridder, de Vet & de Wit (2012) làm **2 thí nghiệm ngẫu nhiên có đối chứng** về khoảng cách tới đồ ăn nhẹ: để **xa hơn** thì **ăn ít hơn**, kể cả khi vẫn có món ngon ở gần; cơ chế được kiểm là **công sức cảm nhận** tăng, chứ **không phải** món ăn bớt nổi bật — nghĩa là cái tác dụng nằm ở **số bước phải làm**, không nằm ở ý chí. Ở mức rộng hơn, Mertens và cộng sự (2022) gộp **447 cỡ hiệu ứng từ 212 công bố** (tổng **2.148.439** người tham gia) và ra **d = 0,43** (khoảng tin cậy 95%: 0,38–0,48) — đây là số **sau bản đính chính năm 2022** của chính PNAS (bản trước đính chính ghi 214 công bố, 455 cỡ hiệu ứng, 2.149.683 người, d = 0,45) — cỡ nhỏ đến trung bình, nhưng có thật. Điều phải nói kèm: Maier và cộng sự (2022) phân tích lại chính bộ dữ liệu đó và cho rằng **sau khi sửa thiên lệch công bố thì không còn bằng chứng** về hiệu quả; đây là tranh luận chưa ngã ngũ, nên đừng xây cả đời sống quanh nó.",
+      "benefitHtml": "Maas, de Ridder, de Vet &amp; de Wit (2012) làm <strong>2 thí nghiệm ngẫu nhiên có đối chứng</strong> về khoảng cách tới đồ ăn nhẹ: để <strong>xa hơn</strong> thì <strong>ăn ít hơn</strong>, kể cả khi vẫn có món ngon ở gần; cơ chế được kiểm là <strong>công sức cảm nhận</strong> tăng, chứ <strong>không phải</strong> món ăn bớt nổi bật — nghĩa là cái tác dụng nằm ở <strong>số bước phải làm</strong>, không nằm ở ý chí. Ở mức rộng hơn, Mertens và cộng sự (2022) gộp <strong>447 cỡ hiệu ứng từ 212 công bố</strong> (tổng <strong>2.148.439</strong> người tham gia) và ra <strong>d = 0,43</strong> (khoảng tin cậy 95%: 0,38–0,48) — đây là số <strong>sau bản đính chính năm 2022</strong> của chính PNAS (bản trước đính chính ghi 214 công bố, 455 cỡ hiệu ứng, 2.149.683 người, d = 0,45) — cỡ nhỏ đến trung bình, nhưng có thật. Điều phải nói kèm: Maier và cộng sự (2022) phân tích lại chính bộ dữ liệu đó và cho rằng <strong>sau khi sửa thiên lệch công bố thì không còn bằng chứng</strong> về hiệu quả; đây là tranh luận chưa ngã ngũ, nên đừng xây cả đời sống quanh nó.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Maas, J., de Ridder, D. T. D., de Vet, E., & de Wit, J. B. F. (2012). Do distant foods decrease intake? The effect of food accessibility on eating behaviour. Psychology & Health 27(S2):59–73. <https://doi.org/10.1080/08870446.2011.565341>; Mertens, S., Herberz, M., Hahnel, U. J. J., & Brosch, T. (2022). The effectiveness of nudging: A meta-analysis of choice architecture interventions across behavioral domains. PNAS 119(1):e2107346118. <https://doi.org/10.1073/pnas.2107346118>; Maier, M., Bartoš, F., Stanley, T. D., et al. (2022). No evidence for nudging after adjusting for publication bias. PNAS 119(31):e2200300119. <https://doi.org/10.1073/pnas.2200300119>.",
+        "html": "Maas, J., de Ridder, D. T. D., de Vet, E., &amp; de Wit, J. B. F. (2012). Do distant foods decrease intake? The effect of food accessibility on eating behaviour. Psychology &amp; Health 27(S2):59–73. <a href=\"https://doi.org/10.1080/08870446.2011.565341\">https://doi.org/10.1080/08870446.2011.565341</a>; Mertens, S., Herberz, M., Hahnel, U. J. J., &amp; Brosch, T. (2022). The effectiveness of nudging: A meta-analysis of choice architecture interventions across behavioral domains. PNAS 119(1):e2107346118. <a href=\"https://doi.org/10.1073/pnas.2107346118\">https://doi.org/10.1073/pnas.2107346118</a>; Maier, M., Bartoš, F., Stanley, T. D., et al. (2022). No evidence for nudging after adjusting for publication bias. PNAS 119(31):e2200300119. <a href=\"https://doi.org/10.1073/pnas.2200300119\">https://doi.org/10.1073/pnas.2200300119</a>.",
+        "urls": [
+          "https://doi.org/10.1080/08870446.2011.565341",
+          "https://doi.org/10.1073/pnas.2107346118",
+          "https://doi.org/10.1073/pnas.2200300119"
+        ]
+      },
+      "note": "Nguyên tắc chỉ có một: **đừng để cuộc chiến xảy ra lúc bạn yếu nhất**. Ba chỗ sửa được trong 10 phút: **(1)** thứ muốn làm — để **mở sẵn và trong tầm mắt** (file đang mở, sách trên gối, giày chạy trước cửa); **(2)** thứ không muốn — thêm **một bước** là đủ (đăng xuất app thay vì chỉ tắt thông báo, để điện thoại ở phòng khác khi ngủ, cất đồ ăn vặt ở ngăn cao nhất); **(3)** đồ ăn, thuốc lá, điện thoại — **không để trong tầm tay ở nơi làm việc**. Điều **không** nên làm: tăng ma sát quá tay tới mức bỏ luôn việc tốt — khóa tủ lạnh, xóa hẳn app cần dùng, cất luôn giày chạy. Và đừng đọc mục này thành \"không cần kỷ luật\": hiệu ứng cỡ **0,43** là thật nhưng **nhỏ**, và đang bị tranh luận; nó là thứ **cộng thêm** vào việc chia bước ([mục 7](04-dung-lang-phi-thoi-gian.md#entry-chia-viec-lon-thanh-viec-con-roi-moi-uoc-thoi-gian-va)), không thay được. Ở Việt Nam, ba chỗ đáng sửa nhất: **điện thoại trên bàn khi làm việc**, **đồ ăn vặt mua sẵn trong nhà**, và **tủ lạnh đặt ngay lối đi** — ba thứ này quyết định phần lớn số lần \"tự thưởng\" trong ngày.",
+      "noteHtml": "<p>Nguyên tắc chỉ có một: <strong>đừng để cuộc chiến xảy ra lúc bạn yếu nhất</strong>. Ba chỗ sửa được trong 10 phút: <strong>(1)</strong> thứ muốn làm — để <strong>mở sẵn và trong tầm mắt</strong> (file đang mở, sách trên gối, giày chạy trước cửa); <strong>(2)</strong> thứ không muốn — thêm <strong>một bước</strong> là đủ (đăng xuất app thay vì chỉ tắt thông báo, để điện thoại ở phòng khác khi ngủ, cất đồ ăn vặt ở ngăn cao nhất); <strong>(3)</strong> đồ ăn, thuốc lá, điện thoại — <strong>không để trong tầm tay ở nơi làm việc</strong>. Điều <strong>không</strong> nên làm: tăng ma sát quá tay tới mức bỏ luôn việc tốt — khóa tủ lạnh, xóa hẳn app cần dùng, cất luôn giày chạy. Và đừng đọc mục này thành &quot;không cần kỷ luật&quot;: hiệu ứng cỡ <strong>0,43</strong> là thật nhưng <strong>nhỏ</strong>, và đang bị tranh luận; nó là thứ <strong>cộng thêm</strong> vào việc chia bước (<a href=\"/chuong/04-dung-lang-phi-thoi-gian#entry-chia-viec-lon-thanh-viec-con-roi-moi-uoc-thoi-gian-va\">mục 7</a>), không thay được. Ở Việt Nam, ba chỗ đáng sửa nhất: <strong>điện thoại trên bàn khi làm việc</strong>, <strong>đồ ăn vặt mua sẵn trong nhà</strong>, và <strong>tủ lạnh đặt ngay lối đi</strong> — ba thứ này quyết định phần lớn số lần &quot;tự thưởng&quot; trong ngày.</p>\n"
+    },
+    {
+      "id": "entry-muon-chac-minh-lam-thi-dat-tien-cuoc-vao-nhung-dat-dung",
+      "legacyId": "4-11",
+      "chapterNum": 4,
+      "chapterSlug": "04-dung-lang-phi-thoi-gian",
+      "n": 11,
+      "title": "Muốn chắc mình làm thì đặt tiền cược vào — nhưng đặt đúng chỗ",
+      "tags": {
+        "money": "ít",
+        "time": "ít",
+        "will": "có",
+        "benefit": "vừa",
+        "lens": "thời-gian"
+      },
+      "grade": "A",
+      "cost": "Số tiền cược của bạn, mất hẳn nếu không làm. Không cần nhiều: đủ để thấy tiếc, không đủ để thành vấn đề. Thêm một người giữ tiền hoặc xác nhận kết quả — mất công nhờ một lần.",
+      "costHtml": "Số tiền cược của bạn, mất hẳn nếu không làm. Không cần nhiều: đủ để thấy tiếc, không đủ để thành vấn đề. Thêm một người giữ tiền hoặc xác nhận kết quả — mất công nhờ một lần.",
+      "plain": "Người Philippines được mời mở tài khoản tiết kiệm có điều kiện rút thì sau 12 tháng số dư tiết kiệm cao hơn khoảng 81%; người hút thuốc được mời gửi tiền cược thì bỏ thuốc cao hơn 3 điểm phần trăm. Nhưng chỉ 11% người được mời nhận lời — công cụ này dùng được với người đã muốn làm.",
+      "plainHtml": "Người Philippines được mời mở tài khoản tiết kiệm có điều kiện rút thì sau 12 tháng số dư tiết kiệm cao hơn khoảng 81%; người hút thuốc được mời gửi tiền cược thì bỏ thuốc cao hơn 3 điểm phần trăm. Nhưng chỉ 11% người được mời nhận lời — công cụ này dùng được với người đã muốn làm.",
+      "benefit": "Ba thử nghiệm thực địa có nhóm đối chứng. **Ashraf, Karlan & Yin (2006)**, Philippines: sản phẩm tiết kiệm cam kết (không rút được tới một ngày hoặc một mức tiền) — sau **12 tháng**, **số dư tiết kiệm trung bình** của nhóm được mời **cao hơn khoảng 81%** so với nhóm đối chứng — con số này là **số dư**, không phải tỷ lệ người tiết kiệm; abstract gốc viết \"increased by 81 percentage points\", cách viết dễ đọc nhầm thành 81% **số người**. **Giné, Karlan & Zinman (2010)**, Philippines: sản phẩm CARES — gửi tiền **6 tháng**, sau đó thử nước tiểu; qua thì trả lại tiền, không qua thì mất vào quỹ từ thiện; **11%** người được mời nhận lời, và nhóm được mời **qua bài kiểm tra ở mốc 6 tháng cao hơn 3 điểm phần trăm**; quan trọng hơn, khác biệt vẫn còn ở lần thử **bất ngờ lúc 12 tháng**, tức là bỏ thuốc thật chứ không phải chỉ qua đợt kiểm tra. **Kaur, Kremer & Mullainathan (2015)**, thử nghiệm **1 năm** với công nhân nhập liệu toàn thời gian: công nhân **tự chọn** loại hợp đồng chỉ phạt làm dưới mức, làm giỏi cũng không thưởng thêm, và **sản lượng tăng** — nỗ lực cũng tăng khi gần ngày trả lương. Nghĩa là một hợp đồng bất lợi trên giấy vẫn có tác dụng, miễn là người ta **tự chọn** nó.",
+      "benefitHtml": "Ba thử nghiệm thực địa có nhóm đối chứng. <strong>Ashraf, Karlan &amp; Yin (2006)</strong>, Philippines: sản phẩm tiết kiệm cam kết (không rút được tới một ngày hoặc một mức tiền) — sau <strong>12 tháng</strong>, <strong>số dư tiết kiệm trung bình</strong> của nhóm được mời <strong>cao hơn khoảng 81%</strong> so với nhóm đối chứng — con số này là <strong>số dư</strong>, không phải tỷ lệ người tiết kiệm; abstract gốc viết &quot;increased by 81 percentage points&quot;, cách viết dễ đọc nhầm thành 81% <strong>số người</strong>. <strong>Giné, Karlan &amp; Zinman (2010)</strong>, Philippines: sản phẩm CARES — gửi tiền <strong>6 tháng</strong>, sau đó thử nước tiểu; qua thì trả lại tiền, không qua thì mất vào quỹ từ thiện; <strong>11%</strong> người được mời nhận lời, và nhóm được mời <strong>qua bài kiểm tra ở mốc 6 tháng cao hơn 3 điểm phần trăm</strong>; quan trọng hơn, khác biệt vẫn còn ở lần thử <strong>bất ngờ lúc 12 tháng</strong>, tức là bỏ thuốc thật chứ không phải chỉ qua đợt kiểm tra. <strong>Kaur, Kremer &amp; Mullainathan (2015)</strong>, thử nghiệm <strong>1 năm</strong> với công nhân nhập liệu toàn thời gian: công nhân <strong>tự chọn</strong> loại hợp đồng chỉ phạt làm dưới mức, làm giỏi cũng không thưởng thêm, và <strong>sản lượng tăng</strong> — nỗ lực cũng tăng khi gần ngày trả lương. Nghĩa là một hợp đồng bất lợi trên giấy vẫn có tác dụng, miễn là người ta <strong>tự chọn</strong> nó.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Ashraf, N., Karlan, D., & Yin, W. (2006). Tying Odysseus to the mast: Evidence from a commitment savings product in the Philippines. Quarterly Journal of Economics 121(2):635–672. <https://doi.org/10.1162/qjec.2006.121.2.635>; Giné, X., Karlan, D., & Zinman, J. (2010). Put your money where your butt is: A commitment contract for smoking cessation. American Economic Journal: Applied Economics 2(4):213–235. <https://doi.org/10.1257/app.2.4.213>; Kaur, S., Kremer, M., & Mullainathan, S. (2015). Self-control at work. Journal of Political Economy 123(6):1227–1277. <https://doi.org/10.1086/683822>.",
+        "html": "Ashraf, N., Karlan, D., &amp; Yin, W. (2006). Tying Odysseus to the mast: Evidence from a commitment savings product in the Philippines. Quarterly Journal of Economics 121(2):635–672. <a href=\"https://doi.org/10.1162/qjec.2006.121.2.635\">https://doi.org/10.1162/qjec.2006.121.2.635</a>; Giné, X., Karlan, D., &amp; Zinman, J. (2010). Put your money where your butt is: A commitment contract for smoking cessation. American Economic Journal: Applied Economics 2(4):213–235. <a href=\"https://doi.org/10.1257/app.2.4.213\">https://doi.org/10.1257/app.2.4.213</a>; Kaur, S., Kremer, M., &amp; Mullainathan, S. (2015). Self-control at work. Journal of Political Economy 123(6):1227–1277. <a href=\"https://doi.org/10.1086/683822\">https://doi.org/10.1086/683822</a>.",
+        "urls": [
+          "https://doi.org/10.1162/qjec.2006.121.2.635",
+          "https://doi.org/10.1257/app.2.4.213",
+          "https://doi.org/10.1086/683822"
+        ]
+      },
+      "note": "Điều kiện để một vụ cược có tác dụng — năm điều, thiếu một là thành trò chơi: **(1)** kết quả **kiểm chứng được** (không phải \"chăm chỉ hơn\" mà \"nộp xong 5 bài, gửi 5 ảnh\"); **(2)** **người khác giữ tiền**, không phải bạn tự giữ; **(3)** mất tiền phải **thấy tiếc** nhưng không tới mức bạn không dám nhận cược; **(4)** hạn **ngắn** — một đến bốn tuần, không phải một năm; **(5)** **không cược vào thứ không kiểm được** như \"bớt lướt điện thoại\" mà không có số phút. Cảnh báo thật: **11% nhận lời** trong thử nghiệm bỏ thuốc là con số đáng nhớ — công cụ này chỉ dùng được với người **đã muốn làm**; nếu bạn chưa muốn, đặt cược chỉ tạo thêm một khoản nợ cảm giác. Và tuyệt đối không biến nó thành **cá độ** hay vay tiền để cược. Ở Việt Nam, cách làm rẻ nhất là **chuyển khoản trước cho một người bạn** kèm câu \"quá hạn mà tao không gửi bằng chứng thì mày giữ\", hoặc **quỹ nhóm**: mỗi người góp một số tiền nhỏ, ai không xong thì mất phần đó. Đừng dùng hình thức phức tạp hơn — càng nhiều thủ tục thì càng dễ bỏ ngay từ bước đặt cược.",
+      "noteHtml": "<p>Điều kiện để một vụ cược có tác dụng — năm điều, thiếu một là thành trò chơi: <strong>(1)</strong> kết quả <strong>kiểm chứng được</strong> (không phải &quot;chăm chỉ hơn&quot; mà &quot;nộp xong 5 bài, gửi 5 ảnh&quot;); <strong>(2)</strong> <strong>người khác giữ tiền</strong>, không phải bạn tự giữ; <strong>(3)</strong> mất tiền phải <strong>thấy tiếc</strong> nhưng không tới mức bạn không dám nhận cược; <strong>(4)</strong> hạn <strong>ngắn</strong> — một đến bốn tuần, không phải một năm; <strong>(5)</strong> <strong>không cược vào thứ không kiểm được</strong> như &quot;bớt lướt điện thoại&quot; mà không có số phút. Cảnh báo thật: <strong>11% nhận lời</strong> trong thử nghiệm bỏ thuốc là con số đáng nhớ — công cụ này chỉ dùng được với người <strong>đã muốn làm</strong>; nếu bạn chưa muốn, đặt cược chỉ tạo thêm một khoản nợ cảm giác. Và tuyệt đối không biến nó thành <strong>cá độ</strong> hay vay tiền để cược. Ở Việt Nam, cách làm rẻ nhất là <strong>chuyển khoản trước cho một người bạn</strong> kèm câu &quot;quá hạn mà tao không gửi bằng chứng thì mày giữ&quot;, hoặc <strong>quỹ nhóm</strong>: mỗi người góp một số tiền nhỏ, ai không xong thì mất phần đó. Đừng dùng hình thức phức tạp hơn — càng nhiều thủ tục thì càng dễ bỏ ngay từ bước đặt cược.</p>\n"
+    },
+    {
+      "id": "entry-thoi-quen-moi-thi-tinh-theo-thang-dung-tinh-theo-21-ngay",
+      "legacyId": "4-12",
+      "chapterNum": 4,
+      "chapterSlug": "04-dung-lang-phi-thoi-gian",
+      "n": 12,
+      "title": "Thói quen mới thì tính theo tháng, đừng tính theo \"21 ngày\"",
+      "tags": {
+        "money": "0",
+        "time": "ít",
+        "will": "có",
+        "benefit": "vừa",
+        "lens": "thời-gian"
+      },
+      "grade": "B",
+      "cost": "Không tốn tiền, tốn sự kiên nhẫn: 2 đến 8 tháng làm đều một việc nhỏ trong cùng một bối cảnh. Cái mất là niềm tin \"21 ngày là xong\" — thứ làm rất nhiều người bỏ cuộc ở ngày thứ 30 vì tưởng mình hỏng.",
+      "costHtml": "Không tốn tiền, tốn sự kiên nhẫn: 2 đến 8 tháng làm đều một việc nhỏ trong cùng một bối cảnh. Cái mất là niềm tin &quot;21 ngày là xong&quot; — thứ làm rất nhiều người bỏ cuộc ở ngày thứ 30 vì tưởng mình hỏng.",
+      "plain": "96 người tự chọn một việc nhỏ làm hằng ngày 12 tuần; trong 39 người khớp mô hình tốt, thời gian thành tự động là 18–254 ngày, trung vị 66 ngày — dài hơn \"21 ngày\" rất nhiều. Bỏ lỡ một ngày không làm hỏng thói quen.",
+      "plainHtml": "96 người tự chọn một việc nhỏ làm hằng ngày 12 tuần; trong 39 người khớp mô hình tốt, thời gian thành tự động là 18–254 ngày, trung vị 66 ngày — dài hơn &quot;21 ngày&quot; rất nhiều. Bỏ lỡ một ngày không làm hỏng thói quen.",
+      "benefit": "Lally, van Jaarsveld, Potts & Wardle (2010) cho **96 người** chọn một hành vi ăn, uống hoặc vận động và làm hằng ngày **trong cùng một bối cảnh** (ví dụ \"sau bữa sáng\") suốt **12 tuần**; mỗi ngày tự chấm mức tự động. Trong **96 người** đó, **82 người** cho đủ dữ liệu để phân tích, mô hình khớp được với **62 người**, và **39 người** khớp tốt — con số trung vị **66 ngày** là tính trên **39 người này**, không phải cả 96. Ở nhóm đó, thời gian để đạt **95% mức tự động cuối cùng** dao động **từ 18 đến 254 ngày** — chênh nhau hơn chục lần. Hai phát hiện phụ đáng giá hơn cả con số trung bình: **làm càng đều thì đường cong càng khớp**, và **bỏ sót một lần không ảnh hưởng đáng kể** tới quá trình hình thành. Nghĩa là \"21 ngày\" không phải một mốc khoa học, và một ngày lỡ không phải bằng chứng rằng bạn không làm được.",
+      "benefitHtml": "Lally, van Jaarsveld, Potts &amp; Wardle (2010) cho <strong>96 người</strong> chọn một hành vi ăn, uống hoặc vận động và làm hằng ngày <strong>trong cùng một bối cảnh</strong> (ví dụ &quot;sau bữa sáng&quot;) suốt <strong>12 tuần</strong>; mỗi ngày tự chấm mức tự động. Trong <strong>96 người</strong> đó, <strong>82 người</strong> cho đủ dữ liệu để phân tích, mô hình khớp được với <strong>62 người</strong>, và <strong>39 người</strong> khớp tốt — con số trung vị <strong>66 ngày</strong> là tính trên <strong>39 người này</strong>, không phải cả 96. Ở nhóm đó, thời gian để đạt <strong>95% mức tự động cuối cùng</strong> dao động <strong>từ 18 đến 254 ngày</strong> — chênh nhau hơn chục lần. Hai phát hiện phụ đáng giá hơn cả con số trung bình: <strong>làm càng đều thì đường cong càng khớp</strong>, và <strong>bỏ sót một lần không ảnh hưởng đáng kể</strong> tới quá trình hình thành. Nghĩa là &quot;21 ngày&quot; không phải một mốc khoa học, và một ngày lỡ không phải bằng chứng rằng bạn không làm được.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., & Wardle, J. (2010). How are habits formed: Modelling habit formation in the real world. European Journal of Social Psychology 40(6):998–1009. <https://doi.org/10.1002/ejsp.674>.",
+        "html": "Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., &amp; Wardle, J. (2010). How are habits formed: Modelling habit formation in the real world. European Journal of Social Psychology 40(6):998–1009. <a href=\"https://doi.org/10.1002/ejsp.674\">https://doi.org/10.1002/ejsp.674</a>.",
+        "urls": [
+          "https://doi.org/10.1002/ejsp.674"
+        ]
+      },
+      "note": "Ba điều rút ra dùng được. **(1) Đừng đặt mốc 21 ngày**; đặt mốc **2 tháng** rồi xem lại, vì mốc ngắn tạo cảm giác thất bại sai chỗ. **(2) Bối cảnh quan trọng hơn số ngày**: cùng một chỗ, cùng một thời điểm, cùng một việc đứng trước — đây là phần được kiểm trong nghiên cứu, và cũng là phần dễ bỏ nhất khi bắt đầu. **(3) Lỡ một ngày thì làm tiếp ngày mai**, không \"tính lại từ đầu\" — chính bài này đo được rằng một lần sót không phá quá trình; thứ phá là bỏ luôn sau khi sót. **Cảnh báo**: đây là nghiên cứu trên **hành vi nhỏ, đơn giản, làm hằng ngày**; nó không nói gì về việc bỏ thuốc lá, bỏ rượu hay tập luyện nặng — những thứ khó hơn nhiều và cần cách khác (chương 2). Ở Việt Nam, ba thói quen hay bị bỏ ở tuần thứ ba vì tưởng đã hỏng: **đi bộ buổi sáng**, **uống nước thay nước ngọt**, **học 15 phút tiếng Anh mỗi tối** — cả ba đều nên tính theo tháng.",
+      "noteHtml": "<p>Ba điều rút ra dùng được. <strong>(1) Đừng đặt mốc 21 ngày</strong>; đặt mốc <strong>2 tháng</strong> rồi xem lại, vì mốc ngắn tạo cảm giác thất bại sai chỗ. <strong>(2) Bối cảnh quan trọng hơn số ngày</strong>: cùng một chỗ, cùng một thời điểm, cùng một việc đứng trước — đây là phần được kiểm trong nghiên cứu, và cũng là phần dễ bỏ nhất khi bắt đầu. <strong>(3) Lỡ một ngày thì làm tiếp ngày mai</strong>, không &quot;tính lại từ đầu&quot; — chính bài này đo được rằng một lần sót không phá quá trình; thứ phá là bỏ luôn sau khi sót. <strong>Cảnh báo</strong>: đây là nghiên cứu trên <strong>hành vi nhỏ, đơn giản, làm hằng ngày</strong>; nó không nói gì về việc bỏ thuốc lá, bỏ rượu hay tập luyện nặng — những thứ khó hơn nhiều và cần cách khác (chương 2). Ở Việt Nam, ba thói quen hay bị bỏ ở tuần thứ ba vì tưởng đã hỏng: <strong>đi bộ buổi sáng</strong>, <strong>uống nước thay nước ngọt</strong>, <strong>học 15 phút tiếng Anh mỗi tối</strong> — cả ba đều nên tính theo tháng.</p>\n"
+    },
+    {
+      "id": "entry-tri-hoan-da-anh-huong-toi-cuoc-song-thi-dung-tai-lieu",
+      "legacyId": "4-13",
+      "chapterNum": 4,
+      "chapterSlug": "04-dung-lang-phi-thoi-gian",
+      "n": 13,
+      "title": "Trì hoãn đã ảnh hưởng tới cuộc sống thì dùng tài liệu tự trợ giúp có thử nghiệm ngẫu nhiên chứng minh — không nhất thiết phải tìm chuyên gia",
+      "tags": {
+        "money": "ít",
+        "time": "nhiều",
+        "will": "có",
+        "benefit": "lớn",
+        "lens": "thời-gian"
+      },
+      "grade": "A",
+      "cost": "Một cuốn sách vài trăm nghìn đồng, có bản miễn phí. Đắt hơn là thời gian: khoảng **10 tuần**, mỗi tuần một bài và một bài tập — và phải làm thật, không chỉ đọc.",
+      "costHtml": "Một cuốn sách vài trăm nghìn đồng, có bản miễn phí. Đắt hơn là thời gian: khoảng <strong>10 tuần</strong>, mỗi tuần một bài và một bài tập — và phải làm thật, không chỉ đọc.",
+      "plain": "Tài liệu tự trợ giúp dựa trên liệu pháp nhận thức hành vi có thể giúp giảm trì hoãn. Một thử nghiệm thấy cả người tự học và người có hướng dẫn đều cải thiện; chưa thấy hai cách khác nhau rõ rệt.",
+      "plainHtml": "Tài liệu tự trợ giúp dựa trên liệu pháp nhận thức hành vi có thể giúp giảm trì hoãn. Một thử nghiệm thấy cả người tự học và người có hướng dẫn đều cải thiện; chưa thấy hai cách khác nhau rõ rệt.",
+      "benefit": "Rozental và cộng sự (2015) chia ngẫu nhiên **150 người** thành ba nhóm: tự trợ giúp **có người hướng dẫn**, tự trợ giúp **tự làm**, và **danh sách chờ**; chương trình **8 bài trong 10 tuần** theo liệu pháp nhận thức — hành vi. So với nhóm chờ, trên thang trì hoãn thuần: nhóm có hướng dẫn **d = 0,70** (khoảng tin cậy 95%: 0,29–1,10), nhóm tự làm **d = 0,50** (0,10–0,90); trên thang trì hoãn phi lý: **0,81** (0,40–1,22) và **0,69** (0,29–1,09). Tỉ lệ đạt mức cải thiện có ý nghĩa lâm sàng: **31,3–40,0%** ở nhóm có hướng dẫn và **24,0–36,0%** ở nhóm tự làm. Điểm quyết định cho túi tiền của bạn: **hai nhóm điều trị không hơn kém nhau ở bất kỳ kết cục nào** (p > 0,19) — nên trả thêm tiền cho người kèm không mua thêm hiệu quả trong thử nghiệm này.",
+      "benefitHtml": "Rozental và cộng sự (2015) chia ngẫu nhiên <strong>150 người</strong> thành ba nhóm: tự trợ giúp <strong>có người hướng dẫn</strong>, tự trợ giúp <strong>tự làm</strong>, và <strong>danh sách chờ</strong>; chương trình <strong>8 bài trong 10 tuần</strong> theo liệu pháp nhận thức — hành vi. So với nhóm chờ, trên thang trì hoãn thuần: nhóm có hướng dẫn <strong>d = 0,70</strong> (khoảng tin cậy 95%: 0,29–1,10), nhóm tự làm <strong>d = 0,50</strong> (0,10–0,90); trên thang trì hoãn phi lý: <strong>0,81</strong> (0,40–1,22) và <strong>0,69</strong> (0,29–1,09). Tỉ lệ đạt mức cải thiện có ý nghĩa lâm sàng: <strong>31,3–40,0%</strong> ở nhóm có hướng dẫn và <strong>24,0–36,0%</strong> ở nhóm tự làm. Điểm quyết định cho túi tiền của bạn: <strong>hai nhóm điều trị không hơn kém nhau ở bất kỳ kết cục nào</strong> (p &gt; 0,19) — nên trả thêm tiền cho người kèm không mua thêm hiệu quả trong thử nghiệm này.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Rozental, A., Forsell, E., Svensson, A., Andersson, G., & Carlbring, P. (2015). Internet-based cognitive-behavior therapy for procrastination: A randomized controlled trial. Journal of Consulting and Clinical Psychology 83(4):808–824. <https://doi.org/10.1037/ccp0000023>.",
+        "html": "Rozental, A., Forsell, E., Svensson, A., Andersson, G., &amp; Carlbring, P. (2015). Internet-based cognitive-behavior therapy for procrastination: A randomized controlled trial. Journal of Consulting and Clinical Psychology 83(4):808–824. <a href=\"https://doi.org/10.1037/ccp0000023\">https://doi.org/10.1037/ccp0000023</a>.",
+        "urls": [
+          "https://doi.org/10.1037/ccp0000023"
+        ]
+      },
+      "note": "Nội dung của chương trình chỉ là những thứ đã có trong chương này: **kích hoạt hành vi** (làm một việc nhỏ trước), **thí nghiệm hành vi** (thử một cách làm khác để xem mình đoán đúng hay sai), **kiểm soát kích thích** ([mục 10](04-dung-lang-phi-thoi-gian.md#entry-do-can-dung-de-trong-tam-tay-do-khong-muon-dung-thi) — dời thứ gây phân tâm ra xa), và phần giảng về **động lực và cách làm việc**. Nếu không mua được bản dịch, tự lắp bốn thứ đó theo tuần cũng đi đúng hướng — nhưng phải **viết ra và làm bài tập**, vì đọc suông là thứ mà cả ba nhóm trong thử nghiệm đều không làm. **Giới hạn phải nói rõ**: người tham gia là **người lớn ở Thụy Điển**, tài liệu bằng **tiếng Thụy Điển**, tự nguyện đăng ký vì thấy mình trì hoãn — Việt Nam **chưa có bộ tài liệu nào được thử nghiệm tương đương**, nên hãy dùng **cấu trúc** (8 tuần đến 10 tuần, mỗi tuần một bài + một bài tập), đừng tin quảng cáo \"khóa học chữa trì hoãn\" không dẫn được thử nghiệm nào. Nếu trì hoãn đi kèm **buồn rõ rệt hoặc lo âu kéo dài**, xử lý cái đó trước ([chương 3 mục 18](03-dung-lang-phi-suc-luc.md#entry-tam-trang-xuong-thap-thi-lam-5-viec-re-nhat-truoc-van): vận động, ra nắng, ngủ đúng giờ, nói với người thân, gọi **115** khi có ý nghĩ tự hại). Và nếu đã mất việc, nợ nần, hỏng quan hệ vì trì hoãn nhiều năm thì đi khám chuyên khoa tâm thần — tự trợ giúp là cho mức trung bình, không phải cho mức đã sụp.",
+      "noteHtml": "<p>Nội dung của chương trình chỉ là những thứ đã có trong chương này: <strong>kích hoạt hành vi</strong> (làm một việc nhỏ trước), <strong>thí nghiệm hành vi</strong> (thử một cách làm khác để xem mình đoán đúng hay sai), <strong>kiểm soát kích thích</strong> (<a href=\"/chuong/04-dung-lang-phi-thoi-gian#entry-do-can-dung-de-trong-tam-tay-do-khong-muon-dung-thi\">mục 10</a> — dời thứ gây phân tâm ra xa), và phần giảng về <strong>động lực và cách làm việc</strong>. Nếu không mua được bản dịch, tự lắp bốn thứ đó theo tuần cũng đi đúng hướng — nhưng phải <strong>viết ra và làm bài tập</strong>, vì đọc suông là thứ mà cả ba nhóm trong thử nghiệm đều không làm. <strong>Giới hạn phải nói rõ</strong>: người tham gia là <strong>người lớn ở Thụy Điển</strong>, tài liệu bằng <strong>tiếng Thụy Điển</strong>, tự nguyện đăng ký vì thấy mình trì hoãn — Việt Nam <strong>chưa có bộ tài liệu nào được thử nghiệm tương đương</strong>, nên hãy dùng <strong>cấu trúc</strong> (8 tuần đến 10 tuần, mỗi tuần một bài + một bài tập), đừng tin quảng cáo &quot;khóa học chữa trì hoãn&quot; không dẫn được thử nghiệm nào. Nếu trì hoãn đi kèm <strong>buồn rõ rệt hoặc lo âu kéo dài</strong>, xử lý cái đó trước (<a href=\"/chuong/03-dung-lang-phi-suc-luc#entry-tam-trang-xuong-thap-thi-lam-5-viec-re-nhat-truoc-van\">chương 3 mục 18</a>: vận động, ra nắng, ngủ đúng giờ, nói với người thân, gọi <strong>115</strong> khi có ý nghĩ tự hại). Và nếu đã mất việc, nợ nần, hỏng quan hệ vì trì hoãn nhiều năm thì đi khám chuyên khoa tâm thần — tự trợ giúp là cho mức trung bình, không phải cho mức đã sụp.</p>\n"
+    },
+    {
+      "id": "entry-dung-luong-gio-cua-minh-de-quyet-dinh-viec-nha-nao-thue",
+      "legacyId": "4-14",
+      "chapterNum": 4,
+      "chapterSlug": "04-dung-lang-phi-thoi-gian",
+      "n": 14,
+      "title": "Dùng lương giờ của mình để quyết định việc nhà nào thuê ngoài",
+      "tags": {
+        "money": "nhiều",
+        "time": "ít",
+        "will": "không",
+        "benefit": "lớn",
+        "lens": "thời-gian"
+      },
+      "grade": "B",
+      "cost": "Tiền thuê dịch vụ, và một lần ngồi tính lương giờ của chính mình (5 phút). Với giá Việt Nam hiện nay, đây là **chi tiêu thật**, không phải mẹo tiết kiệm.",
+      "costHtml": "Tiền thuê dịch vụ, và một lần ngồi tính lương giờ của chính mình (5 phút). Với giá Việt Nam hiện nay, đây là <strong>chi tiêu thật</strong>, không phải mẹo tiết kiệm.",
+      "plain": "Gộp 6.271 người ở 4 nước: ai tiêu tiền vào dịch vụ tiết kiệm thời gian thì hài lòng hơn. Nhưng ở Việt Nam, dọn nhà 2 giờ giá 192.000 đồng — 96.000 đồng/giờ, gần 4 lần lương tối thiểu giờ vùng I (25.500 đồng). Nên thuê ngoài là mua thời gian, không phải tiết kiệm tiền.",
+      "plainHtml": "Gộp 6.271 người ở 4 nước: ai tiêu tiền vào dịch vụ tiết kiệm thời gian thì hài lòng hơn. Nhưng ở Việt Nam, dọn nhà 2 giờ giá 192.000 đồng — 96.000 đồng/giờ, gần 4 lần lương tối thiểu giờ vùng I (25.500 đồng). Nên thuê ngoài là mua thời gian, không phải tiết kiệm tiền.",
+      "benefit": "Whillans và cộng sự (2017) khảo sát **6.271** người làm việc ở **4 nước** (Mỹ, Canada, Đan Mạch, Hà Lan): ai **tiêu tiền vào dịch vụ tiết kiệm thời gian** thì **hài lòng với cuộc sống hơn**; và một thí nghiệm thực địa ở Vancouver với **60 người** cho thấy chi **40 đô la** vào thứ tiết kiệm thời gian đem lại cảm giác vui hơn chi cùng số tiền vào một món đồ. Chi tiết đáng nhớ: khi hỏi 98 người khác rằng họ sẽ tiêu 40 đô đó thế nào, chỉ **2,0%** tự nêu ra việc mua thứ tiết kiệm thời gian — tức là **gần như không ai nghĩ tới phương án này** cho tới khi được chỉ ra. Còn giá tại Việt Nam, tra **ngày 2 tháng 11 năm 2026** trên bảng giá công khai của một dịch vụ giúp việc theo giờ: gói **2 giờ 192.000 đồng** (2 phòng, 55 m²), **3 giờ 240.000 đồng**, **4 giờ 304.000 đồng** — quy ra **96.000**, **80.000** và **76.000 đồng/giờ**; giá tự điều chỉnh theo khu vực, cuối tuần, giờ cao điểm và lễ Tết. Để so: **lương tối thiểu giờ vùng I từ 1/1/2026 là 25.500 đồng** (vùng II 22.700, vùng III 20.000, vùng IV 17.800, theo Nghị định 293/2025/NĐ-CP).",
+      "benefitHtml": "Whillans và cộng sự (2017) khảo sát <strong>6.271</strong> người làm việc ở <strong>4 nước</strong> (Mỹ, Canada, Đan Mạch, Hà Lan): ai <strong>tiêu tiền vào dịch vụ tiết kiệm thời gian</strong> thì <strong>hài lòng với cuộc sống hơn</strong>; và một thí nghiệm thực địa ở Vancouver với <strong>60 người</strong> cho thấy chi <strong>40 đô la</strong> vào thứ tiết kiệm thời gian đem lại cảm giác vui hơn chi cùng số tiền vào một món đồ. Chi tiết đáng nhớ: khi hỏi 98 người khác rằng họ sẽ tiêu 40 đô đó thế nào, chỉ <strong>2,0%</strong> tự nêu ra việc mua thứ tiết kiệm thời gian — tức là <strong>gần như không ai nghĩ tới phương án này</strong> cho tới khi được chỉ ra. Còn giá tại Việt Nam, tra <strong>ngày 2 tháng 11 năm 2026</strong> trên bảng giá công khai của một dịch vụ giúp việc theo giờ: gói <strong>2 giờ 192.000 đồng</strong> (2 phòng, 55 m²), <strong>3 giờ 240.000 đồng</strong>, <strong>4 giờ 304.000 đồng</strong> — quy ra <strong>96.000</strong>, <strong>80.000</strong> và <strong>76.000 đồng/giờ</strong>; giá tự điều chỉnh theo khu vực, cuối tuần, giờ cao điểm và lễ Tết. Để so: <strong>lương tối thiểu giờ vùng I từ 1/1/2026 là 25.500 đồng</strong> (vùng II 22.700, vùng III 20.000, vùng IV 17.800, theo Nghị định 293/2025/NĐ-CP).",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Whillans, A. V., Dunn, E. W., Smeets, P., Bekkers, R., & Norton, M. I. (2017). Buying time promotes happiness. PNAS 114(32):8523–8527. <https://doi.org/10.1073/pnas.1706541114>; Nghị định 293/2025/NĐ-CP về mức lương tối thiểu (hiệu lực 1/1/2026), bảng lương công bố tại <https://xaydungchinhsach.chinhphu.vn/tu-1-1-2026-muc-luong-toi-thieu-duoc-tang-bao-nhieu-119251111091442629.htm>; bảng giá dịch vụ giúp việc nhà theo giờ của bTaskee, tra ngày 2/11/2026: <https://www.btaskee.com/vi-VN/giup-viec-nha-theo-gio/>.",
+        "html": "Whillans, A. V., Dunn, E. W., Smeets, P., Bekkers, R., &amp; Norton, M. I. (2017). Buying time promotes happiness. PNAS 114(32):8523–8527. <a href=\"https://doi.org/10.1073/pnas.1706541114\">https://doi.org/10.1073/pnas.1706541114</a>; Nghị định 293/2025/NĐ-CP về mức lương tối thiểu (hiệu lực 1/1/2026), bảng lương công bố tại <a href=\"https://xaydungchinhsach.chinhphu.vn/tu-1-1-2026-muc-luong-toi-thieu-duoc-tang-bao-nhieu-119251111091442629.htm\">https://xaydungchinhsach.chinhphu.vn/tu-1-1-2026-muc-luong-toi-thieu-duoc-tang-bao-nhieu-119251111091442629.htm</a>; bảng giá dịch vụ giúp việc nhà theo giờ của bTaskee, tra ngày 2/11/2026: <a href=\"https://www.btaskee.com/vi-VN/giup-viec-nha-theo-gio/\">https://www.btaskee.com/vi-VN/giup-viec-nha-theo-gio/</a>.",
+        "urls": [
+          "https://doi.org/10.1073/pnas.1706541114",
+          "https://xaydungchinhsach.chinhphu.vn/tu-1-1-2026-muc-luong-toi-thieu-duoc-tang-bao-nhieu-119251111091442629.htm",
+          "https://www.btaskee.com/vi-VN/giup-viec-nha-theo-gio/"
+        ]
+      },
+      "note": "Phép tính gồm hai bước. **(1) Lương giờ của bạn** = thu nhập **sau thuế** một tháng ÷ số giờ **thật sự** làm việc trong tháng (kể cả thời gian chuẩn bị, đi lại vì việc — nếu tính chặt thì con số thấp hơn bạn tưởng). **(2) So với giá thuê**: nếu giá mỗi giờ thuê ngoài **thấp hơn** lương giờ của bạn, thuê là có lời về mặt tiền; nếu **cao hơn**, thì đó không phải quyết định tiền bạc mà là **mua thời gian bằng tiền** — và theo Whillans, cách mua đó vẫn đáng nếu bạn dùng phần thời gian ấy cho việc mình coi trọng hoặc cho nghỉ ngơi thật. Đây là chỗ kết luận **ngược với lời khuyên thường gặp**: với giá Việt Nam hiện tại (**76.000 đến 96.000 đồng/giờ** so với lương tối thiểu **25.500 đồng/giờ** vùng I), thuê giúp việc **hiếm khi \"có lời\"** theo phép tính lương giờ; nó có lời khi giờ của bạn đáng giá hơn thế, hoặc khi có con nhỏ, người ốm, hoặc hai vợ chồng cùng tăng ca. Ba điều kiện để không hối: **trả được bằng thu nhập hiện có** (không vay), **dùng phần thời gian đó cho việc cụ thể** (không phải để lướt điện thoại thêm), và **thuê theo tháng** nếu dùng đều — gói cố định thường rẻ hơn đặt lẻ. Cảnh báo về con số: giá dịch vụ **tăng vào cuối tuần, lễ Tết và giờ cao điểm**, và nhiều nơi tính thêm phí chọn người làm; đừng lấy giá thấp nhất quảng cáo làm chuẩn.",
+      "noteHtml": "<p>Phép tính gồm hai bước. <strong>(1) Lương giờ của bạn</strong> = thu nhập <strong>sau thuế</strong> một tháng ÷ số giờ <strong>thật sự</strong> làm việc trong tháng (kể cả thời gian chuẩn bị, đi lại vì việc — nếu tính chặt thì con số thấp hơn bạn tưởng). <strong>(2) So với giá thuê</strong>: nếu giá mỗi giờ thuê ngoài <strong>thấp hơn</strong> lương giờ của bạn, thuê là có lời về mặt tiền; nếu <strong>cao hơn</strong>, thì đó không phải quyết định tiền bạc mà là <strong>mua thời gian bằng tiền</strong> — và theo Whillans, cách mua đó vẫn đáng nếu bạn dùng phần thời gian ấy cho việc mình coi trọng hoặc cho nghỉ ngơi thật. Đây là chỗ kết luận <strong>ngược với lời khuyên thường gặp</strong>: với giá Việt Nam hiện tại (<strong>76.000 đến 96.000 đồng/giờ</strong> so với lương tối thiểu <strong>25.500 đồng/giờ</strong> vùng I), thuê giúp việc <strong>hiếm khi &quot;có lời&quot;</strong> theo phép tính lương giờ; nó có lời khi giờ của bạn đáng giá hơn thế, hoặc khi có con nhỏ, người ốm, hoặc hai vợ chồng cùng tăng ca. Ba điều kiện để không hối: <strong>trả được bằng thu nhập hiện có</strong> (không vay), <strong>dùng phần thời gian đó cho việc cụ thể</strong> (không phải để lướt điện thoại thêm), và <strong>thuê theo tháng</strong> nếu dùng đều — gói cố định thường rẻ hơn đặt lẻ. Cảnh báo về con số: giá dịch vụ <strong>tăng vào cuối tuần, lễ Tết và giờ cao điểm</strong>, và nhiều nơi tính thêm phí chọn người làm; đừng lấy giá thấp nhất quảng cáo làm chuẩn.</p>\n"
+    },
+    {
+      "id": "entry-dat-gioi-han-cung-cho-video-ngan-va-luot-vo-dinh",
+      "legacyId": "4-15",
+      "chapterNum": 4,
+      "chapterSlug": "04-dung-lang-phi-thoi-gian",
+      "n": 15,
+      "title": "Đặt giới hạn cứng cho video ngắn và lướt vô định",
+      "tags": {
+        "money": "0",
+        "time": "ít",
+        "will": "có",
+        "benefit": "lớn",
+        "lens": "thời-gian"
+      },
+      "grade": "B",
+      "cost": "Không tốn tiền, tốn 10 phút một lần: xóa app khỏi màn hình chính, tắt thông báo, đặt giới hạn thời gian. Cái khó là **giới hạn phải cứng** — mềm là tự nhắc, mà tự nhắc thì thua.",
+      "costHtml": "Không tốn tiền, tốn 10 phút một lần: xóa app khỏi màn hình chính, tắt thông báo, đặt giới hạn thời gian. Cái khó là <strong>giới hạn phải cứng</strong> — mềm là tự nhắc, mà tự nhắc thì thua.",
+      "plain": "Bỏ Facebook 4 tuần trong một thử nghiệm ngẫu nhiên giải phóng 60 phút mỗi ngày, và vài tuần sau người ta vẫn dùng ít hơn 22%. Việt Nam có 85,6 triệu người dùng internet, chiếm 84,2% dân số. Nên giới hạn cứng bằng cách bỏ app khỏi máy, đừng dựa vào tự nhắc.",
+      "plainHtml": "Bỏ Facebook 4 tuần trong một thử nghiệm ngẫu nhiên giải phóng 60 phút mỗi ngày, và vài tuần sau người ta vẫn dùng ít hơn 22%. Việt Nam có 85,6 triệu người dùng internet, chiếm 84,2% dân số. Nên giới hạn cứng bằng cách bỏ app khỏi máy, đừng dựa vào tự nhắc.",
+      "benefit": "Allcott, Braghieri, Eichmeyer & Gentzkow (2020) làm thử nghiệm ngẫu nhiên trước bầu cử giữa kỳ Mỹ 2018: nhóm được yêu cầu **ngừng Facebook 4 tuần** có **60 phút mỗi ngày** được giải phóng, dành thời gian đó cho việc ngoài mạng (ở bên gia đình, bạn bè, xem truyền hình một mình), đồng thời **giảm hoạt động trực tuyến** nói chung; nhóm này còn báo **hạnh phúc chủ quan cao hơn**, giảm phân cực chính trị, và **vài tuần sau khi thử nghiệm kết thúc, mức dùng app Facebook vẫn thấp hơn nhóm đối chứng khoảng 11 phút/ngày (22%)**. Về quy mô ở Việt Nam, báo cáo Digital 2026 dẫn số của Kepios: **85,6 triệu người dùng internet** vào tháng 10/2025, tương đương **84,2% dân số**, và **79,0 triệu** danh tính mạng xã hội (**77,6%** dân số). Còn thời gian dùng internet mỗi ngày: khảo sát GWI quý III/2024 (dẫn trong *Digital 2025 Global Overview Report*, tr. 70) cho Việt Nam **6 giờ 05 phút/ngày** ở người dùng internet từ 16 tuổi — đây là **số khảo sát thị trường của GWI**, không phải thống kê nhà nước, và báo cáo Digital 2026 không công bố lại trị số này.",
+      "benefitHtml": "Allcott, Braghieri, Eichmeyer &amp; Gentzkow (2020) làm thử nghiệm ngẫu nhiên trước bầu cử giữa kỳ Mỹ 2018: nhóm được yêu cầu <strong>ngừng Facebook 4 tuần</strong> có <strong>60 phút mỗi ngày</strong> được giải phóng, dành thời gian đó cho việc ngoài mạng (ở bên gia đình, bạn bè, xem truyền hình một mình), đồng thời <strong>giảm hoạt động trực tuyến</strong> nói chung; nhóm này còn báo <strong>hạnh phúc chủ quan cao hơn</strong>, giảm phân cực chính trị, và <strong>vài tuần sau khi thử nghiệm kết thúc, mức dùng app Facebook vẫn thấp hơn nhóm đối chứng khoảng 11 phút/ngày (22%)</strong>. Về quy mô ở Việt Nam, báo cáo Digital 2026 dẫn số của Kepios: <strong>85,6 triệu người dùng internet</strong> vào tháng 10/2025, tương đương <strong>84,2% dân số</strong>, và <strong>79,0 triệu</strong> danh tính mạng xã hội (<strong>77,6%</strong> dân số). Còn thời gian dùng internet mỗi ngày: khảo sát GWI quý III/2024 (dẫn trong <em>Digital 2025 Global Overview Report</em>, tr. 70) cho Việt Nam <strong>6 giờ 05 phút/ngày</strong> ở người dùng internet từ 16 tuổi — đây là <strong>số khảo sát thị trường của GWI</strong>, không phải thống kê nhà nước, và báo cáo Digital 2026 không công bố lại trị số này.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Allcott, H., Braghieri, L., Eichmeyer, S., & Gentzkow, M. (2020). The welfare effects of social media. American Economic Review 110(3):629–676. <https://doi.org/10.1257/aer.20190658>; DataReportal & Kepios (2026). Digital 2026: Vietnam. <https://datareportal.com/reports/digital-2026-vietnam>; We Are Social & Meltwater (2025). Digital 2025: Global Overview Report, tr. 70 (số giờ dùng internet hằng ngày theo GWI quý III/2024). <https://wearesocial.com/wp-content/uploads/2025/02/GDR-2025-v2.pdf>.",
+        "html": "Allcott, H., Braghieri, L., Eichmeyer, S., &amp; Gentzkow, M. (2020). The welfare effects of social media. American Economic Review 110(3):629–676. <a href=\"https://doi.org/10.1257/aer.20190658\">https://doi.org/10.1257/aer.20190658</a>; DataReportal &amp; Kepios (2026). Digital 2026: Vietnam. <a href=\"https://datareportal.com/reports/digital-2026-vietnam\">https://datareportal.com/reports/digital-2026-vietnam</a>; We Are Social &amp; Meltwater (2025). Digital 2025: Global Overview Report, tr. 70 (số giờ dùng internet hằng ngày theo GWI quý III/2024). <a href=\"https://wearesocial.com/wp-content/uploads/2025/02/GDR-2025-v2.pdf\">https://wearesocial.com/wp-content/uploads/2025/02/GDR-2025-v2.pdf</a>.",
+        "urls": [
+          "https://doi.org/10.1257/aer.20190658",
+          "https://datareportal.com/reports/digital-2026-vietnam",
+          "https://wearesocial.com/wp-content/uploads/2025/02/GDR-2025-v2.pdf"
+        ]
+      },
+      "note": "\"Giới hạn cứng\" nghĩa là **không phụ thuộc vào quyết định tại thời điểm yếu** — bốn mức, xếp từ cứng nhất: **(1)** xóa app khỏi điện thoại, chỉ dùng qua trình duyệt (mỗi lần vào là một lần phải đăng nhập lại); **(2)** đặt giới hạn thời gian của hệ điều hành và **nhờ người khác đặt mã**; **(3)** để điện thoại ở phòng khác trong giờ làm và khi ngủ; **(4)** bật chế độ đơn sắc — mẹo này chưa có thử nghiệm lớn, coi là **mẹo**, không phải bằng chứng. Điều **không** nên làm: đặt mục tiêu kiểu \"mỗi ngày dưới 1 tiếng\" mà không có cơ chế chặn, vì đó chỉ là lời hứa với chính mình — đúng loại lời hứa mà [mục 12](04-dung-lang-phi-thoi-gian.md#entry-thoi-quen-moi-thi-tinh-theo-thang-dung-tinh-theo-21-ngay) của chương này đã cho thấy là yếu. **Cảnh báo cân bằng**: 60 phút tiết kiệm được chỉ có giá trị nếu bạn **đặt việc gì vào chỗ đó**; nếu không, phần lớn thời gian sẽ chảy sang ứng dụng khác, và nghiên cứu của Allcott cũng cho thấy nhóm can thiệp giảm luôn cả hoạt động trực tuyến khác chứ không chuyển sang. Ở Việt Nam, ba chỗ hao nhất thường là **video ngắn trước khi ngủ**, **lướt khi chờ** (chờ xe, chờ cơm, chờ người), và **mở điện thoại ngay khi thức** — ba chỗ này nên bị chặn bằng cơ chế, không bằng ý chí.",
+      "noteHtml": "<p>&quot;Giới hạn cứng&quot; nghĩa là <strong>không phụ thuộc vào quyết định tại thời điểm yếu</strong> — bốn mức, xếp từ cứng nhất: <strong>(1)</strong> xóa app khỏi điện thoại, chỉ dùng qua trình duyệt (mỗi lần vào là một lần phải đăng nhập lại); <strong>(2)</strong> đặt giới hạn thời gian của hệ điều hành và <strong>nhờ người khác đặt mã</strong>; <strong>(3)</strong> để điện thoại ở phòng khác trong giờ làm và khi ngủ; <strong>(4)</strong> bật chế độ đơn sắc — mẹo này chưa có thử nghiệm lớn, coi là <strong>mẹo</strong>, không phải bằng chứng. Điều <strong>không</strong> nên làm: đặt mục tiêu kiểu &quot;mỗi ngày dưới 1 tiếng&quot; mà không có cơ chế chặn, vì đó chỉ là lời hứa với chính mình — đúng loại lời hứa mà <a href=\"/chuong/04-dung-lang-phi-thoi-gian#entry-thoi-quen-moi-thi-tinh-theo-thang-dung-tinh-theo-21-ngay\">mục 12</a> của chương này đã cho thấy là yếu. <strong>Cảnh báo cân bằng</strong>: 60 phút tiết kiệm được chỉ có giá trị nếu bạn <strong>đặt việc gì vào chỗ đó</strong>; nếu không, phần lớn thời gian sẽ chảy sang ứng dụng khác, và nghiên cứu của Allcott cũng cho thấy nhóm can thiệp giảm luôn cả hoạt động trực tuyến khác chứ không chuyển sang. Ở Việt Nam, ba chỗ hao nhất thường là <strong>video ngắn trước khi ngủ</strong>, <strong>lướt khi chờ</strong> (chờ xe, chờ cơm, chờ người), và <strong>mở điện thoại ngay khi thức</strong> — ba chỗ này nên bị chặn bằng cơ chế, không bằng ý chí.</p>\n"
+    },
+    {
+      "id": "entry-khong-xem-truyen-hinh-va-khong-doc-tin-cuon-tin-can-thi",
+      "legacyId": "4-16",
+      "chapterNum": 4,
+      "chapterSlug": "04-dung-lang-phi-thoi-gian",
+      "n": 16,
+      "title": "Không xem truyền hình và không đọc tin cuộn; tin cần thì xem theo khung giờ cố định",
+      "tags": {
+        "money": "0",
+        "time": "ít",
+        "will": "có",
+        "benefit": "vừa",
+        "lens": "thời-gian"
+      },
+      "grade": "C",
+      "cost": "Không tốn tiền. Mất cảm giác \"luôn biết tin mới\", và có thể chậm biết vài việc thật sự ảnh hưởng tới mình — đây là cái giá phải trả, không phải tác dụng phụ.",
+      "costHtml": "Không tốn tiền. Mất cảm giác &quot;luôn biết tin mới&quot;, và có thể chậm biết vài việc thật sự ảnh hưởng tới mình — đây là cái giá phải trả, không phải tác dụng phụ.",
+      "plain": "Ở Mỹ, người từ 15 tuổi xem truyền hình 2,6 giờ mỗi ngày — đúng một nửa trong 5,2 giờ thời gian rảnh. Đây là khoản thời gian lớn nhất trong ngày mà hầu như không ai cố ý tiêu. Chuyển tin tức sang một khung giờ cố định, đừng để TV chạy nền.",
+      "plainHtml": "Ở Mỹ, người từ 15 tuổi xem truyền hình 2,6 giờ mỗi ngày — đúng một nửa trong 5,2 giờ thời gian rảnh. Đây là khoản thời gian lớn nhất trong ngày mà hầu như không ai cố ý tiêu. Chuyển tin tức sang một khung giờ cố định, đừng để TV chạy nền.",
+      "benefit": "Số liệu của Cục Thống kê Lao động Mỹ (khảo sát sử dụng thời gian 2025, công bố 25/6/2026): **95%** người từ 15 tuổi trở lên có hoạt động giải trí trong ngày; trung bình **5,2 giờ** mỗi ngày cho giải trí và thể thao, trong đó **xem truyền hình là hoạt động chiếm nhiều thời gian nhất: 2,6 giờ mỗi ngày, đúng một nửa tổng thời gian giải trí**. Đây là số của **nước Mỹ**, không phải Việt Nam — tôi chưa xác minh được con số tương đương cho người Việt từ nguồn chính thức, nên mục này không gán số Mỹ cho Việt Nam.",
+      "benefitHtml": "Số liệu của Cục Thống kê Lao động Mỹ (khảo sát sử dụng thời gian 2025, công bố 25/6/2026): <strong>95%</strong> người từ 15 tuổi trở lên có hoạt động giải trí trong ngày; trung bình <strong>5,2 giờ</strong> mỗi ngày cho giải trí và thể thao, trong đó <strong>xem truyền hình là hoạt động chiếm nhiều thời gian nhất: 2,6 giờ mỗi ngày, đúng một nửa tổng thời gian giải trí</strong>. Đây là số của <strong>nước Mỹ</strong>, không phải Việt Nam — tôi chưa xác minh được con số tương đương cho người Việt từ nguồn chính thức, nên mục này không gán số Mỹ cho Việt Nam.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "U.S. Bureau of Labor Statistics (2026). American Time Use Survey — 2025 Results, USDL-26-1022. <https://www.bls.gov/news.release/atus.nr0.htm>.",
+        "html": "U.S. Bureau of Labor Statistics (2026). American Time Use Survey — 2025 Results, USDL-26-1022. <a href=\"https://www.bls.gov/news.release/atus.nr0.htm\">https://www.bls.gov/news.release/atus.nr0.htm</a>.",
+        "urls": [
+          "https://www.bls.gov/news.release/atus.nr0.htm"
+        ]
+      },
+      "note": "Đây chỉ là số đo tổng thời gian, **không có thử nghiệm nào** đo \"bỏ TV và tin cuộn thì được bao nhiêu giờ và số giờ đó đi đâu\". Phần \"xem tin theo khung giờ cố định\" là **kinh nghiệm**, không phải kết quả nghiên cứu; tôi ghi rõ để bạn biết mình đang đọc loại bằng chứng nào. Ba việc cụ thể làm được trong 10 phút: **(1) tắt TV nền** — phần lớn thời gian TV chiếm được là loại \"đang làm việc khác mà TV vẫn chạy\"; **(2) chọn một khung giờ tin**, ví dụ 20 phút buổi sáng và 20 phút buổi tối, ngoài khung đó không mở bảng tin; **(3) tắt thông báo đẩy của mọi trang tin** — tin cuộn không phải tin bạn cần, nó là tin được thiết kế để giữ bạn lại. **Cảnh báo ngược, quan trọng**: đừng bỏ tin hoàn toàn. Có loại tin ảnh hưởng trực tiếp tới tiền và an toàn của bạn: bão lũ, dịch bệnh, thay đổi luật và biểu phí, giá điện nước, lịch cắt điện, quy định mới về giấy tờ. Cách đúng là **giảm tần suất, giữ độ chính xác** — một khung giờ mỗi ngày, đọc thẳng nguồn chính thức (cổng thông tin của bộ, ngành, ủy ban nhân dân tỉnh) thay vì đọc bản kể lại trên mạng xã hội.",
+      "noteHtml": "<p>Đây chỉ là số đo tổng thời gian, <strong>không có thử nghiệm nào</strong> đo &quot;bỏ TV và tin cuộn thì được bao nhiêu giờ và số giờ đó đi đâu&quot;. Phần &quot;xem tin theo khung giờ cố định&quot; là <strong>kinh nghiệm</strong>, không phải kết quả nghiên cứu; tôi ghi rõ để bạn biết mình đang đọc loại bằng chứng nào. Ba việc cụ thể làm được trong 10 phút: <strong>(1) tắt TV nền</strong> — phần lớn thời gian TV chiếm được là loại &quot;đang làm việc khác mà TV vẫn chạy&quot;; <strong>(2) chọn một khung giờ tin</strong>, ví dụ 20 phút buổi sáng và 20 phút buổi tối, ngoài khung đó không mở bảng tin; <strong>(3) tắt thông báo đẩy của mọi trang tin</strong> — tin cuộn không phải tin bạn cần, nó là tin được thiết kế để giữ bạn lại. <strong>Cảnh báo ngược, quan trọng</strong>: đừng bỏ tin hoàn toàn. Có loại tin ảnh hưởng trực tiếp tới tiền và an toàn của bạn: bão lũ, dịch bệnh, thay đổi luật và biểu phí, giá điện nước, lịch cắt điện, quy định mới về giấy tờ. Cách đúng là <strong>giảm tần suất, giữ độ chính xác</strong> — một khung giờ mỗi ngày, đọc thẳng nguồn chính thức (cổng thông tin của bộ, ngành, ủy ban nhân dân tỉnh) thay vì đọc bản kể lại trên mạng xã hội.</p>\n"
+    },
+    {
+      "id": "entry-danh-thoi-gian-hoc-phim-tat-va-cach-tu-dong-hoa-phan",
+      "legacyId": "4-17",
+      "chapterNum": 4,
+      "chapterSlug": "04-dung-lang-phi-thoi-gian",
+      "n": 17,
+      "title": "Dành thời gian học phím tắt và cách tự động hóa phần mềm mình dùng hằng ngày",
+      "tags": {
+        "money": "0",
+        "time": "vừa",
+        "will": "có",
+        "benefit": "vừa",
+        "lens": "thời-gian"
+      },
+      "grade": "B",
+      "cost": "Không tốn tiền; tốn vài giờ tới vài chục giờ học. Cái khó là **tuần đầu sẽ chậm hơn dùng chuột**, và hầu hết người ta bỏ đúng ở đoạn đó.",
+      "costHtml": "Không tốn tiền; tốn vài giờ tới vài chục giờ học. Cái khó là <strong>tuần đầu sẽ chậm hơn dùng chuột</strong>, và hầu hết người ta bỏ đúng ở đoạn đó.",
+      "plain": "Hỏi 251 người dùng Word có kinh nghiệm: phần lớn vẫn bấm vào biểu tượng thay vì dùng phím tắt, dù phím tắt nhanh hơn. Học một lần, dùng mỗi ngày — và chỉ học những thao tác bạn làm trên 10 lần một ngày.",
+      "plainHtml": "Hỏi 251 người dùng Word có kinh nghiệm: phần lớn vẫn bấm vào biểu tượng thay vì dùng phím tắt, dù phím tắt nhanh hơn. Học một lần, dùng mỗi ngày — và chỉ học những thao tác bạn làm trên 10 lần một ngày.",
+      "benefit": "Lane, Napier, Peres & Sándor (2005) khảo sát **251 người dùng Microsoft Word có kinh nghiệm** về cách họ ra các lệnh hay dùng nhất; kết quả **ngược với kỳ vọng của chính tác giả**: phần lớn người có kinh nghiệm **ít khi dùng phím tắt**, mà vẫn bấm vào thanh biểu tượng. Nhóm tác giả làm thêm một thí nghiệm so ba cách (menu, biểu tượng, phím tắt) với **6 người**: phím tắt **nhanh nhất**. Vì vậy kết luận của bài là người dùng có kinh nghiệm vẫn làm việc **kém hiệu quả hơn mức họ có thể**, và họ không tự chuyển sang cách nhanh hơn dù đã dùng phần mềm nhiều năm. Cách áp dụng rút ra: **chỉ học thao tác bạn làm trên 10 lần một ngày** — học cả danh sách phím tắt là một cách tiêu thời gian khác.",
+      "benefitHtml": "Lane, Napier, Peres &amp; Sándor (2005) khảo sát <strong>251 người dùng Microsoft Word có kinh nghiệm</strong> về cách họ ra các lệnh hay dùng nhất; kết quả <strong>ngược với kỳ vọng của chính tác giả</strong>: phần lớn người có kinh nghiệm <strong>ít khi dùng phím tắt</strong>, mà vẫn bấm vào thanh biểu tượng. Nhóm tác giả làm thêm một thí nghiệm so ba cách (menu, biểu tượng, phím tắt) với <strong>6 người</strong>: phím tắt <strong>nhanh nhất</strong>. Vì vậy kết luận của bài là người dùng có kinh nghiệm vẫn làm việc <strong>kém hiệu quả hơn mức họ có thể</strong>, và họ không tự chuyển sang cách nhanh hơn dù đã dùng phần mềm nhiều năm. Cách áp dụng rút ra: <strong>chỉ học thao tác bạn làm trên 10 lần một ngày</strong> — học cả danh sách phím tắt là một cách tiêu thời gian khác.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Lane, D. M., Napier, H. A., Peres, S. C., & Sándor, A. (2005). Hidden costs of graphical user interfaces: Failure to make the transition from menus and icon toolbars to keyboard shortcuts. International Journal of Human-Computer Interaction 18(2):133–144. <https://doi.org/10.1207/s15327590ijhc1802_1>.",
+        "html": "Lane, D. M., Napier, H. A., Peres, S. C., &amp; Sándor, A. (2005). Hidden costs of graphical user interfaces: Failure to make the transition from menus and icon toolbars to keyboard shortcuts. International Journal of Human-Computer Interaction 18(2):133–144. <a href=\"https://doi.org/10.1207/s15327590ijhc1802_1\">https://doi.org/10.1207/s15327590ijhc1802_1</a>.",
+        "urls": [
+          "https://doi.org/10.1207/s15327590ijhc1802_1"
+        ]
+      },
+      "note": "Phải nói rõ giới hạn, vì mục này dễ bị bán quá: thí nghiệm so tốc độ chỉ có **6 người**, và bài **không công bố số giây tiết kiệm cho mỗi thao tác** — nên đừng tin bất kỳ con số \"tiết kiệm X giờ mỗi năm\" nào lan truyền trên mạng, kể cả khi nó được gán cho bài này. Cái đứng vững là hai điều: phím tắt nhanh hơn trong thí nghiệm nhỏ, và **phần lớn người có kinh nghiệm không dùng**. Ba nhóm nên học trước, mỗi nhóm 10 phút: **(1) nhóm sửa và tìm** — sao chép, dán, hoàn tác, tìm, thay thế, chuyển cửa sổ; **(2) nhóm soạn văn bản** — nhảy theo từ, chọn tới cuối dòng, xóa cả từ; **(3) nhóm chụp và dán ảnh màn hình**. Với phần tự động hóa, ba thứ đáng làm hơn cả: **mẫu sẵn** cho những tài liệu bạn viết lại hằng tuần, **công thức và bảng tính** thay cho cộng tay, và **gõ tắt** cho những cụm từ bạn gõ mỗi ngày. Cảnh báo: tự động hóa thứ bạn chỉ làm **một lần một năm** là lỗ; quy tắc là **tần suất × thời gian mỗi lần** phải lớn hơn thời gian bạn bỏ ra để dựng.",
+      "noteHtml": "<p>Phải nói rõ giới hạn, vì mục này dễ bị bán quá: thí nghiệm so tốc độ chỉ có <strong>6 người</strong>, và bài <strong>không công bố số giây tiết kiệm cho mỗi thao tác</strong> — nên đừng tin bất kỳ con số &quot;tiết kiệm X giờ mỗi năm&quot; nào lan truyền trên mạng, kể cả khi nó được gán cho bài này. Cái đứng vững là hai điều: phím tắt nhanh hơn trong thí nghiệm nhỏ, và <strong>phần lớn người có kinh nghiệm không dùng</strong>. Ba nhóm nên học trước, mỗi nhóm 10 phút: <strong>(1) nhóm sửa và tìm</strong> — sao chép, dán, hoàn tác, tìm, thay thế, chuyển cửa sổ; <strong>(2) nhóm soạn văn bản</strong> — nhảy theo từ, chọn tới cuối dòng, xóa cả từ; <strong>(3) nhóm chụp và dán ảnh màn hình</strong>. Với phần tự động hóa, ba thứ đáng làm hơn cả: <strong>mẫu sẵn</strong> cho những tài liệu bạn viết lại hằng tuần, <strong>công thức và bảng tính</strong> thay cho cộng tay, và <strong>gõ tắt</strong> cho những cụm từ bạn gõ mỗi ngày. Cảnh báo: tự động hóa thứ bạn chỉ làm <strong>một lần một năm</strong> là lỗ; quy tắc là <strong>tần suất × thời gian mỗi lần</strong> phải lớn hơn thời gian bạn bỏ ra để dựng.</p>\n"
+    },
+    {
+      "id": "entry-chon-cho-o-thi-dat-thoi-gian-di-lam-len-truoc-cat",
+      "legacyId": "4-18",
+      "chapterNum": 4,
+      "chapterSlug": "04-dung-lang-phi-thoi-gian",
+      "n": 18,
+      "title": "Chọn chỗ ở thì đặt thời gian đi làm lên trước, cắt thời gian một chiều",
+      "tags": {
+        "money": "nhiều",
+        "time": "vừa",
+        "will": "không",
+        "benefit": "lớn",
+        "lens": "thời-gian"
+      },
+      "grade": "B",
+      "cost": "Đắt nhất trong chương này: có thể phải trả tiền thuê cao hơn, hoặc ở chỗ nhỏ hơn, cộng chi phí chuyển nhà và một lần ở giữa hai lựa chọn. Cái mất thêm là **không gian sống** — đây là đánh đổi thật, không phải mẹo.",
+      "costHtml": "Đắt nhất trong chương này: có thể phải trả tiền thuê cao hơn, hoặc ở chỗ nhỏ hơn, cộng chi phí chuyển nhà và một lần ở giữa hai lựa chọn. Cái mất thêm là <strong>không gian sống</strong> — đây là đánh đổi thật, không phải mẹo.",
+      "plain": "10 km ở Hà Nội mất 33 phút, ở TP.HCM 32 phút; giờ cao điểm là 44 và 40 phút (số 2025). Ở Đức, người đi làm xa hơn thấy cuộc sống tệ hơn, và khoản đó không được bù bằng lương hay nhà. Bớt 30 phút mỗi chiều là 5 giờ mỗi tuần.",
+      "plainHtml": "10 km ở Hà Nội mất 33 phút, ở TP.HCM 32 phút; giờ cao điểm là 44 và 40 phút (số 2025). Ở Đức, người đi làm xa hơn thấy cuộc sống tệ hơn, và khoản đó không được bù bằng lương hay nhà. Bớt 30 phút mỗi chiều là 5 giờ mỗi tuần.",
+      "benefit": "Dữ liệu giao thông 2025 của TomTom cho hai thành phố lớn: một chặng **10 km** mất trung bình **31 phút 55 giây** ở TP.HCM và **33 phút 20 giây** ở Hà Nội; vào **giờ cao điểm** thì thành **40 phút 32 giây** (TP.HCM, tốc độ 14,8 km/h) và **44 phút 7 giây** (Hà Nội, 13,6 km/h). Tính cả năm, người đi lại giờ cao điểm mất thêm **127 giờ** ở TP.HCM và **148 giờ** ở Hà Nội — tức khoảng **5 đến 6 ngày** mỗi năm chỉ để đứng đường. Về phần \"có đáng đổi không\", Stutzer & Frey (2008) dùng dữ liệu bảng của Đức (GSOEP) nhiều năm và thấy: người có **thời gian đi làm dài hơn báo cáo mức hài lòng với cuộc sống thấp hơn một cách hệ thống**, và kết quả vẫn vững sau khi loại trừ nhiều cách giải thích khác — nghĩa là trên thị trường lao động và nhà ở, khoản mất này **không được bù đủ**. Phép tính của bạn: bớt **30 phút** mỗi chiều, tức **1 giờ** mỗi ngày, **5 giờ** mỗi tuần, khoảng **250 giờ** mỗi năm — bằng hơn **6 tuần** làm việc 40 giờ.",
+      "benefitHtml": "Dữ liệu giao thông 2025 của TomTom cho hai thành phố lớn: một chặng <strong>10 km</strong> mất trung bình <strong>31 phút 55 giây</strong> ở TP.HCM và <strong>33 phút 20 giây</strong> ở Hà Nội; vào <strong>giờ cao điểm</strong> thì thành <strong>40 phút 32 giây</strong> (TP.HCM, tốc độ 14,8 km/h) và <strong>44 phút 7 giây</strong> (Hà Nội, 13,6 km/h). Tính cả năm, người đi lại giờ cao điểm mất thêm <strong>127 giờ</strong> ở TP.HCM và <strong>148 giờ</strong> ở Hà Nội — tức khoảng <strong>5 đến 6 ngày</strong> mỗi năm chỉ để đứng đường. Về phần &quot;có đáng đổi không&quot;, Stutzer &amp; Frey (2008) dùng dữ liệu bảng của Đức (GSOEP) nhiều năm và thấy: người có <strong>thời gian đi làm dài hơn báo cáo mức hài lòng với cuộc sống thấp hơn một cách hệ thống</strong>, và kết quả vẫn vững sau khi loại trừ nhiều cách giải thích khác — nghĩa là trên thị trường lao động và nhà ở, khoản mất này <strong>không được bù đủ</strong>. Phép tính của bạn: bớt <strong>30 phút</strong> mỗi chiều, tức <strong>1 giờ</strong> mỗi ngày, <strong>5 giờ</strong> mỗi tuần, khoảng <strong>250 giờ</strong> mỗi năm — bằng hơn <strong>6 tuần</strong> làm việc 40 giờ.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "TomTom Traffic Index 2025 (dữ liệu năm 2025, công bố 2026), trang TP.HCM <https://www.tomtom.com/traffic-index/city/ho-chi-minh> và Hà Nội <https://www.tomtom.com/traffic-index/city/ha-noi>; Stutzer, A., & Frey, B. S. (2008). Stress that doesn't pay: The commuting paradox. Scandinavian Journal of Economics 110(2):339–366. <https://doi.org/10.1111/j.1467-9442.2008.00542.x>; Chatterjee, K., Chng, S., Clark, B., Davis, A., De Vos, J., Ettema, D., Handy, S., Martin, A., & Reardon, L. (2020). Commuting and wellbeing: A critical overview of the literature. Transport Reviews 40(1):5–34. <https://doi.org/10.1080/01441647.2019.1649317>.",
+        "html": "TomTom Traffic Index 2025 (dữ liệu năm 2025, công bố 2026), trang TP.HCM <a href=\"https://www.tomtom.com/traffic-index/city/ho-chi-minh\">https://www.tomtom.com/traffic-index/city/ho-chi-minh</a> và Hà Nội <a href=\"https://www.tomtom.com/traffic-index/city/ha-noi\">https://www.tomtom.com/traffic-index/city/ha-noi</a>; Stutzer, A., &amp; Frey, B. S. (2008). Stress that doesn&#39;t pay: The commuting paradox. Scandinavian Journal of Economics 110(2):339–366. <a href=\"https://doi.org/10.1111/j.1467-9442.2008.00542.x\">https://doi.org/10.1111/j.1467-9442.2008.00542.x</a>; Chatterjee, K., Chng, S., Clark, B., Davis, A., De Vos, J., Ettema, D., Handy, S., Martin, A., &amp; Reardon, L. (2020). Commuting and wellbeing: A critical overview of the literature. Transport Reviews 40(1):5–34. <a href=\"https://doi.org/10.1080/01441647.2019.1649317\">https://doi.org/10.1080/01441647.2019.1649317</a>.",
+        "urls": [
+          "https://www.tomtom.com/traffic-index/city/ho-chi-minh",
+          "https://www.tomtom.com/traffic-index/city/ha-noi",
+          "https://doi.org/10.1111/j.1467-9442.2008.00542.x",
+          "https://doi.org/10.1080/01441647.2019.1649317"
+        ]
+      },
+      "note": "Phải nói phần **ngược lại**, vì đây là mục dễ bị đọc thành \"cứ dọn gần chỗ làm\". Chatterjee và cộng sự (2020) rà soát toàn bộ tài liệu và kết luận: quan hệ giữa **độ dài đi làm** và **hài lòng với cuộc sống nói chung** chưa ổn định; nhiều người **bù lại được** bằng công việc tốt hơn hoặc nhà tốt hơn, và một phần cái gọi là \"tác động của đi làm\" thực ra là tác động của **thu nhập, loại việc, và việc nhà**. Nên mức bằng chứng để **B**, không phải A. Cách dùng đúng: **(1)** tính thời gian **một chiều, giờ cao điểm, đúng chiều đi và chiều về** — đừng tính lúc 14 giờ ngày Chủ nhật; **(2)** nhân với số ngày đi làm thật trong tháng, rồi quy ra tiền nếu bạn muốn so với chênh lệch tiền nhà; **(3)** nhớ rằng **chênh 15 phút mỗi chiều không đáng đổi nhà**, còn **chênh 45 phút mỗi chiều thì đáng bàn** — ranh giới này là kinh nghiệm, không phải số từ nghiên cứu; **(4)** một biến thể rẻ hơn đổi nhà: **đổi giờ đi làm** — lệch cao điểm 30 phút có thể tiết kiệm phần lớn khoản chênh mà không tốn đồng nào, và **đổi cách đi** (xe buýt, xe đạp, đi bộ một đoạn) đôi khi nhanh hơn vì không kẹt ở chỗ kẹt. Điều **không** nên: dọn tới sát chỗ làm rồi đổi việc sau 6 tháng — bài học của chính mục này là **thời gian đi làm mới là thứ đau**, nên hãy tối ưu cho khả năng đổi việc, không chỉ cho chỗ làm hiện tại.",
+      "noteHtml": "<p>Phải nói phần <strong>ngược lại</strong>, vì đây là mục dễ bị đọc thành &quot;cứ dọn gần chỗ làm&quot;. Chatterjee và cộng sự (2020) rà soát toàn bộ tài liệu và kết luận: quan hệ giữa <strong>độ dài đi làm</strong> và <strong>hài lòng với cuộc sống nói chung</strong> chưa ổn định; nhiều người <strong>bù lại được</strong> bằng công việc tốt hơn hoặc nhà tốt hơn, và một phần cái gọi là &quot;tác động của đi làm&quot; thực ra là tác động của <strong>thu nhập, loại việc, và việc nhà</strong>. Nên mức bằng chứng để <strong>B</strong>, không phải A. Cách dùng đúng: <strong>(1)</strong> tính thời gian <strong>một chiều, giờ cao điểm, đúng chiều đi và chiều về</strong> — đừng tính lúc 14 giờ ngày Chủ nhật; <strong>(2)</strong> nhân với số ngày đi làm thật trong tháng, rồi quy ra tiền nếu bạn muốn so với chênh lệch tiền nhà; <strong>(3)</strong> nhớ rằng <strong>chênh 15 phút mỗi chiều không đáng đổi nhà</strong>, còn <strong>chênh 45 phút mỗi chiều thì đáng bàn</strong> — ranh giới này là kinh nghiệm, không phải số từ nghiên cứu; <strong>(4)</strong> một biến thể rẻ hơn đổi nhà: <strong>đổi giờ đi làm</strong> — lệch cao điểm 30 phút có thể tiết kiệm phần lớn khoản chênh mà không tốn đồng nào, và <strong>đổi cách đi</strong> (xe buýt, xe đạp, đi bộ một đoạn) đôi khi nhanh hơn vì không kẹt ở chỗ kẹt. Điều <strong>không</strong> nên: dọn tới sát chỗ làm rồi đổi việc sau 6 tháng — bài học của chính mục này là <strong>thời gian đi làm mới là thứ đau</strong>, nên hãy tối ưu cho khả năng đổi việc, không chỉ cho chỗ làm hiện tại.</p>\n"
+    }
+  ]
+}

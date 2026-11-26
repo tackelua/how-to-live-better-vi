@@ -1,0 +1,354 @@
+{
+  "num": 35,
+  "slug": "35-bao-lu-nang-nong-va-muoi",
+  "title": "Bão, lũ và muỗi: việc cần làm trước, trong và sau",
+  "sourceFile": "book/35-bao-lu-nang-nong-va-muoi.md",
+  "introHtml": "<p>Chương này nói về những rủi ro theo mùa mà gần như năm nào người Việt cũng gặp: bão, nước lũ và ngập, sạt lở đất, sốt xuất huyết, và cúm gia cầm. Phần lớn các chương trước viết về thói quen hằng ngày; chương này viết về những dịp mà một quyết định trong vài phút, như có lội qua dòng nước hay không, có khởi động lại xe chết máy hay không, quyết định kết quả.</p>\n\n<p>Về thang bằng chứng: <strong>1 mục hạng A, 1 mục hạng B, 8 mục hạng C</strong>. Mục A là vắc xin sốt xuất huyết, có thử nghiệm ngẫu nhiên có đối chứng với hơn 20.000 người. Mục B là dấu hiệu nguy hiểm của sốt xuất huyết, theo hướng dẫn của Tổ chức Y tế Thế giới. Tám mục C là khuyến cáo của cơ quan chức năng về bão, điện, nước, sạt lở, xe ngập, muỗi và cúm gia cầm: đây là hướng dẫn an toàn đã được công bố, không phải kết quả thử nghiệm đo được &quot;làm theo thì giảm bao nhiêu ca chết&quot;. Đọc con số trong chương này theo đúng nghĩa đó.</p>\n\n<p>Về bối cảnh Việt Nam: các hướng dẫn trong chương lấy từ Cục Quản lý đê điều và Phòng, chống thiên tai, Bộ Nông nghiệp và Môi trường, Bộ Y tế, Cục Phòng bệnh và ngành điện. Nhiều bài hướng dẫn chỉ nói chung là &quot;ngập sâu&quot;, &quot;nước chảy xiết&quot; mà không có mốc độ sâu, nên chương nói thẳng chỗ nào là mốc của nước ngoài và chỗ nào là suy luận của người biên soạn. Số khẩn cấp ở Việt Nam: <strong>115</strong> cấp cứu y tế, <strong>114</strong> cứu hỏa và cứu nạn. Chương về lội nước lũ và đường ngập nước chảy xiết nằm ở <a href=\"/chuong/01-dung-chet-som#entry-nuoc-lu-ngam-tran-duong-ngap-nuoc-chay-xiet-khong-loi-khong\">chương 1 mục 41</a>.</p>\n",
+  "groupsHtml": [
+    "<strong>Nhóm mục</strong>: <strong>Bão và nhà cửa</strong>: <a href=\"/chuong/35-bao-lu-nang-nong-va-muoi#entry-truoc-bao-chang-nha-tia-cay-du-tru-nuoc-va-thuoc-khi\" title=\"refs:truoc-bao-chang-nha-tia-cay-du-tru-nuoc-va-thuoc-khi,nha-hoac-duong-ngap-nuoc-rut-phich-cup-cau-dao-tong-tranh\">mục 1 đến 2</a> · <strong>Sau lũ</strong>: <a href=\"/chuong/35-bao-lu-nang-nong-va-muoi#entry-sau-lu-loc-nuoc-duc-khu-trung-bang-cloramin-b-hoac-vien\">mục 3</a> · <strong>Sạt lở và xe cộ</strong>: <a href=\"/chuong/35-bao-lu-nang-nong-va-muoi#entry-mua-keo-dai-tuong-nut-cay-nghieng-nuoc-suoi-duc-roi-xa\" title=\"refs:mua-keo-dai-tuong-nut-cay-nghieng-nuoc-suoi-duc-roi-xa,o-to-chet-may-giua-vung-ngap-tat-may-khong-khoi-dong\">mục 4 đến 5</a> · <strong>Muỗi và sốt xuất huyết</strong>: <a href=\"/chuong/35-bao-lu-nang-nong-va-muoi#entry-moi-tuan-mot-lan-thau-rua-day-kin-hoac-bo-moi-vat\" title=\"refs:moi-tuan-mot-lan-thau-rua-day-kin-hoac-bo-moi-vat,mac-quan-ao-che-tay-chan-dung-thuoc-chong-muoi-co-deet,sot-xuat-huyet-het-sot-o-ngay-3-den-7-chua-phai,vac-xin-sot-xuat-huyet-hai-mui-cach-nhau-ba-thang-giam\">mục 6 đến 9</a> · <strong>Gia cầm</strong>: <a href=\"/chuong/35-bao-lu-nang-nong-va-muoi#entry-gia-cam-om-hoac-chet-khong-an-khong-giet-mo-khong-ban\">mục 10</a>"
+  ],
+  "entriesCount": 10,
+  "gradeCounts": {
+    "A": 1,
+    "B": 1,
+    "C": 8
+  },
+  "freeCount": 5,
+  "readingMinutes": 21,
+  "entries": [
+    {
+      "id": "entry-truoc-bao-chang-nha-tia-cay-du-tru-nuoc-va-thuoc-khi",
+      "legacyId": "35-1",
+      "chapterNum": 35,
+      "chapterSlug": "35-bao-lu-nang-nong-va-muoi",
+      "n": 1,
+      "title": "Trước bão chằng nhà, tỉa cây, dự trữ nước và thuốc; khi bão đang đổ bộ thì ở trong nhà kiên cố, không ra ngoài",
+      "tags": {
+        "money": "ít",
+        "time": "ít",
+        "will": "có",
+        "benefit": "lớn",
+        "lens": "tử-vong"
+      },
+      "grade": "C",
+      "cost": "Vật liệu chằng chống rẻ: tre, gỗ, băng dính bản rộng, bao cát, vài thanh nẹp. Mất nửa ngày để làm và vài trăm nghìn đồng cho nước uống, thực phẩm khô và thuốc dự trữ. Cái khó là phải làm xong trước khi gió mạnh lên, vì sau đó ra ngoài leo mái là nguy hiểm nhất.",
+      "costHtml": "Vật liệu chằng chống rẻ: tre, gỗ, băng dính bản rộng, bao cát, vài thanh nẹp. Mất nửa ngày để làm và vài trăm nghìn đồng cho nước uống, thực phẩm khô và thuốc dự trữ. Cái khó là phải làm xong trước khi gió mạnh lên, vì sau đó ra ngoài leo mái là nguy hiểm nhất.",
+      "plain": "Trước bão phải chốt cửa, bịt khe mái, tỉa cây cạnh nhà và dự trữ đủ thực phẩm, nước, thuốc. Khi bão đang đổ bộ thì ở trong nhà chắc chắn, đừng ra ngoài trừ khi khẩn cấp. Nhà yếu thì đi nơi trú an toàn khi chính quyền yêu cầu.",
+      "plainHtml": "Trước bão phải chốt cửa, bịt khe mái, tỉa cây cạnh nhà và dự trữ đủ thực phẩm, nước, thuốc. Khi bão đang đổ bộ thì ở trong nhà chắc chắn, đừng ra ngoài trừ khi khẩn cấp. Nhà yếu thì đi nơi trú an toàn khi chính quyền yêu cầu.",
+      "benefit": "Cục Quản lý đê điều và Phòng, chống thiên tai hướng dẫn trước bão: chủ động dự trữ thực phẩm, nước uống, thuốc men và vật dụng cần thiết đủ dùng; chằng chống nhà cửa, tỉa cành cây, tháo biển quảng cáo không an toàn; chọn chỗ trú an toàn cho từng người và đi sơ tán khi chính quyền yêu cầu; đưa tài sản và phương tiện lên chỗ cao. Trong bão: \"Tuyệt đối không ra ngoài khi bão đang đổ bộ, trừ trường hợp khẩn cấp\", và không ở lại trên thuyền, chòi canh hay lồng bè. Bộ Nông nghiệp và Môi trường hướng dẫn cách bảo vệ nhà: chốt cửa bằng tre hoặc gỗ, dán băng dính bản rộng lên kính để hạn chế vỡ, bịt ô cửa, khe mái và lỗ thông gió bằng gỗ dán hoặc tôn, nhất là nhà cấp bốn cũ; mái ngói thì dùng bao cát hoặc túi nước, mái tôn hoặc fibroximăng thì gia cố thanh nẹp cách nhau khoảng 1,5 đến 2 m; chủ động chặt tỉa cây xanh cạnh nhà.",
+      "benefitHtml": "Cục Quản lý đê điều và Phòng, chống thiên tai hướng dẫn trước bão: chủ động dự trữ thực phẩm, nước uống, thuốc men và vật dụng cần thiết đủ dùng; chằng chống nhà cửa, tỉa cành cây, tháo biển quảng cáo không an toàn; chọn chỗ trú an toàn cho từng người và đi sơ tán khi chính quyền yêu cầu; đưa tài sản và phương tiện lên chỗ cao. Trong bão: &quot;Tuyệt đối không ra ngoài khi bão đang đổ bộ, trừ trường hợp khẩn cấp&quot;, và không ở lại trên thuyền, chòi canh hay lồng bè. Bộ Nông nghiệp và Môi trường hướng dẫn cách bảo vệ nhà: chốt cửa bằng tre hoặc gỗ, dán băng dính bản rộng lên kính để hạn chế vỡ, bịt ô cửa, khe mái và lỗ thông gió bằng gỗ dán hoặc tôn, nhất là nhà cấp bốn cũ; mái ngói thì dùng bao cát hoặc túi nước, mái tôn hoặc fibroximăng thì gia cố thanh nẹp cách nhau khoảng 1,5 đến 2 m; chủ động chặt tỉa cây xanh cạnh nhà.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Cục Quản lý đê điều và Phòng, chống thiên tai, hướng dẫn ứng phó bão số 3 (đăng ngày 23/7/2025 trên Luật sư Việt Nam): <https://lsvn.vn/huong-dan-ky-nang-ung-pho-voi-bao-va-mua-lu-sau-bao-a160825.html>; Bộ Nông nghiệp và Môi trường hướng dẫn người dân bảo vệ nhà cửa trước bão (đăng ngày 27/9/2025 trên Luật sư Việt Nam, dẫn Cục Quản lý đê điều và Phòng, chống thiên tai): <https://lsvn.vn/bo-nong-nghiep-va-moi-truong-huong-dan-nguoi-dan-bao-ve-nha-cua-truoc-bao-a163757.html>. Tra ngày 5/11/2026.",
+        "html": "Cục Quản lý đê điều và Phòng, chống thiên tai, hướng dẫn ứng phó bão số 3 (đăng ngày 23/7/2025 trên Luật sư Việt Nam): <a href=\"https://lsvn.vn/huong-dan-ky-nang-ung-pho-voi-bao-va-mua-lu-sau-bao-a160825.html\">https://lsvn.vn/huong-dan-ky-nang-ung-pho-voi-bao-va-mua-lu-sau-bao-a160825.html</a>; Bộ Nông nghiệp và Môi trường hướng dẫn người dân bảo vệ nhà cửa trước bão (đăng ngày 27/9/2025 trên Luật sư Việt Nam, dẫn Cục Quản lý đê điều và Phòng, chống thiên tai): <a href=\"https://lsvn.vn/bo-nong-nghiep-va-moi-truong-huong-dan-nguoi-dan-bao-ve-nha-cua-truoc-bao-a163757.html\">https://lsvn.vn/bo-nong-nghiep-va-moi-truong-huong-dan-nguoi-dan-bao-ve-nha-cua-truoc-bao-a163757.html</a>. Tra ngày 5/11/2026.",
+        "urls": [
+          "https://lsvn.vn/huong-dan-ky-nang-ung-pho-voi-bao-va-mua-lu-sau-bao-a160825.html",
+          "https://lsvn.vn/bo-nong-nghiep-va-moi-truong-huong-dan-nguoi-dan-bao-ve-nha-cua-truoc-bao-a163757.html"
+        ]
+      },
+      "note": "Cả hai bài là bản đăng lại trên một trang pháp luật, tôi chưa mở được bản gốc trên trang của cơ quan, và chưa thấy văn bản có số hiệu; vì vậy mục để C. Hai điều các bài không nói và tôi cũng không tự thêm: không có mốc \"dự trữ đủ bao nhiêu ngày\", và không có hướng dẫn riêng về lúc mắt bão đi qua. Ba chỗ hay sai. Một: tranh thủ ra ngoài chằng mái khi gió đã mạnh, hoặc ra xem cây đổ, vì chính lúc đó người ta bị gạch ngói, cành cây và tôn bay trúng. Hai: dán băng dính chữ X lên kính rồi tin rằng kính không vỡ; băng dính chỉ hạn chế mảnh văng, không làm kính chịu được gió. Ba: nhà cấp bốn cũ, mái tôn không có xà gồ chắc mà vẫn ở lại vì \"bão trước cũng không sao\"; nhà yếu thì đi nơi trú theo lệnh sơ tán, nhất là vùng ven biển và cửa sông.",
+      "noteHtml": "<p>Cả hai bài là bản đăng lại trên một trang pháp luật, tôi chưa mở được bản gốc trên trang của cơ quan, và chưa thấy văn bản có số hiệu; vì vậy mục để C. Hai điều các bài không nói và tôi cũng không tự thêm: không có mốc &quot;dự trữ đủ bao nhiêu ngày&quot;, và không có hướng dẫn riêng về lúc mắt bão đi qua. Ba chỗ hay sai. Một: tranh thủ ra ngoài chằng mái khi gió đã mạnh, hoặc ra xem cây đổ, vì chính lúc đó người ta bị gạch ngói, cành cây và tôn bay trúng. Hai: dán băng dính chữ X lên kính rồi tin rằng kính không vỡ; băng dính chỉ hạn chế mảnh văng, không làm kính chịu được gió. Ba: nhà cấp bốn cũ, mái tôn không có xà gồ chắc mà vẫn ở lại vì &quot;bão trước cũng không sao&quot;; nhà yếu thì đi nơi trú theo lệnh sơ tán, nhất là vùng ven biển và cửa sông.</p>\n"
+    },
+    {
+      "id": "entry-nha-hoac-duong-ngap-nuoc-rut-phich-cup-cau-dao-tong-tranh",
+      "legacyId": "35-2",
+      "chapterNum": 35,
+      "chapterSlug": "35-bao-lu-nang-nong-va-muoi",
+      "n": 2,
+      "title": "Nhà hoặc đường ngập nước: rút phích, cúp cầu dao tổng, tránh xa cột điện và dây đứt, báo điện lực hoặc gọi 114",
+      "tags": {
+        "money": "0",
+        "time": "ít",
+        "will": "không",
+        "benefit": "lớn",
+        "lens": "tử-vong"
+      },
+      "grade": "C",
+      "cost": "Không tốn tiền. Mất vài phút để đi một vòng rút phích và cúp cầu dao khi nước còn chưa vào nhà. Cái mất là mất điện, nên phải chuẩn bị đèn pin và sạc dự phòng từ trước.",
+      "costHtml": "Không tốn tiền. Mất vài phút để đi một vòng rút phích và cúp cầu dao khi nước còn chưa vào nhà. Cái mất là mất điện, nên phải chuẩn bị đèn pin và sạc dự phòng từ trước.",
+      "plain": "Khi nước sắp vào nhà thì rút thiết bị khỏi ổ cắm và cúp cầu dao tổng. Đừng đứng trú dưới chân cột điện, đừng chạm vào cột, dây chằng hay hộp điện kế. Thấy dây điện đứt thì tránh xa, cảnh báo người khác và báo điện lực.",
+      "plainHtml": "Khi nước sắp vào nhà thì rút thiết bị khỏi ổ cắm và cúp cầu dao tổng. Đừng đứng trú dưới chân cột điện, đừng chạm vào cột, dây chằng hay hộp điện kế. Thấy dây điện đứt thì tránh xa, cảnh báo người khác và báo điện lực.",
+      "benefit": "Tổng công ty Điện lực Thành phố Hồ Chí Minh khuyến cáo, đăng trên cổng thông tin Bộ Công Thương: rút thiết bị khỏi ổ cắm; khi nước ngập ổ cắm gắn cố định trên tường thì cúp cầu giao hoặc CB tổng trong nhà; khi sàn ướt do mưa dột hoặc ngập thì nên ngắt nguồn điện; không chạm vào cột điện, dây nối đất, dây chằng cột, thùng điện kế và cầu dao ngoài trời, không tự sửa đường dây hay thiết bị điện ngoài trời; không đứng trú mưa ở chân cột điện hoặc dưới mái trạm biến áp; thấy dây điện đứt thì tránh xa, cảnh báo người xung quanh, lập rào chắn và báo trung tâm chăm sóc khách hàng của điện lực; khẩn cấp thì gọi 114. Khuyến cáo cũng nói nên đặt đường dây, ổ cắm và thiết bị điện cao hơn mức nước thường ngập, và lắp thiết bị chống rò điện phù hợp.",
+      "benefitHtml": "Tổng công ty Điện lực Thành phố Hồ Chí Minh khuyến cáo, đăng trên cổng thông tin Bộ Công Thương: rút thiết bị khỏi ổ cắm; khi nước ngập ổ cắm gắn cố định trên tường thì cúp cầu giao hoặc CB tổng trong nhà; khi sàn ướt do mưa dột hoặc ngập thì nên ngắt nguồn điện; không chạm vào cột điện, dây nối đất, dây chằng cột, thùng điện kế và cầu dao ngoài trời, không tự sửa đường dây hay thiết bị điện ngoài trời; không đứng trú mưa ở chân cột điện hoặc dưới mái trạm biến áp; thấy dây điện đứt thì tránh xa, cảnh báo người xung quanh, lập rào chắn và báo trung tâm chăm sóc khách hàng của điện lực; khẩn cấp thì gọi 114. Khuyến cáo cũng nói nên đặt đường dây, ổ cắm và thiết bị điện cao hơn mức nước thường ngập, và lắp thiết bị chống rò điện phù hợp.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Tổng công ty Điện lực TP. Hồ Chí Minh khuyến cáo ngày 28/9/2016, đăng trên cổng thông tin Bộ Công Thương: <https://moit.gov.vn/tin-tuc/thi-truong-nuoc-ngoai/nganh-dien-khuyen-cao-nguy-co-ro-dien-do-ngap-nuoc-mua-mua-l.html>. Tra ngày 5/11/2026.",
+        "html": "Tổng công ty Điện lực TP. Hồ Chí Minh khuyến cáo ngày 28/9/2016, đăng trên cổng thông tin Bộ Công Thương: <a href=\"https://moit.gov.vn/tin-tuc/thi-truong-nuoc-ngoai/nganh-dien-khuyen-cao-nguy-co-ro-dien-do-ngap-nuoc-mua-mua-l.html\">https://moit.gov.vn/tin-tuc/thi-truong-nuoc-ngoai/nganh-dien-khuyen-cao-nguy-co-ro-dien-do-ngap-nuoc-mua-mua-l.html</a>. Tra ngày 5/11/2026.",
+        "urls": [
+          "https://moit.gov.vn/tin-tuc/thi-truong-nuoc-ngoai/nganh-dien-khuyen-cao-nguy-co-ro-dien-do-ngap-nuoc-mua-mua-l.html"
+        ]
+      },
+      "note": "Bài khuyến cáo từ năm 2016, nên chỉ lấy những nguyên tắc ít thay đổi; số tổng đài của điện lực nơi bạn ở phải tra lại trên hóa đơn hoặc trang của điện lực, tôi không chép. Bài không có phần kiểm tra hệ thống điện sau khi nước rút, nên tôi không viết điều đó thành khuyến cáo; nhà từng ngập thì nhờ thợ điện hoặc điện lực xem lại trước khi đóng cầu dao. Ba chỗ hay sai. Một: rút phích khi đang đứng trong nước hoặc chân ướt; việc cúp cầu dao tổng nên làm sớm, khi còn đứng trên chỗ khô. Hai: lội nước đi lấy đồ gần cột điện hoặc hộp điện kế. Ba: tự nối lại dây điện đứt hoặc dùng sào gạt dây; việc đó là việc của ngành điện. Với người chết điện giật, mục sơ cứu ở [chương 13 mục 18](13-cap-cuu-nhung-phut-quyet-dinh.md#entry-co-nguoi-bi-dien-giat-cat-cau-dao-truoc-dung-que-kho) nói cách làm.",
+      "noteHtml": "<p>Bài khuyến cáo từ năm 2016, nên chỉ lấy những nguyên tắc ít thay đổi; số tổng đài của điện lực nơi bạn ở phải tra lại trên hóa đơn hoặc trang của điện lực, tôi không chép. Bài không có phần kiểm tra hệ thống điện sau khi nước rút, nên tôi không viết điều đó thành khuyến cáo; nhà từng ngập thì nhờ thợ điện hoặc điện lực xem lại trước khi đóng cầu dao. Ba chỗ hay sai. Một: rút phích khi đang đứng trong nước hoặc chân ướt; việc cúp cầu dao tổng nên làm sớm, khi còn đứng trên chỗ khô. Hai: lội nước đi lấy đồ gần cột điện hoặc hộp điện kế. Ba: tự nối lại dây điện đứt hoặc dùng sào gạt dây; việc đó là việc của ngành điện. Với người chết điện giật, mục sơ cứu ở <a href=\"/chuong/13-cap-cuu-nhung-phut-quyet-dinh#entry-co-nguoi-bi-dien-giat-cat-cau-dao-truoc-dung-que-kho\">chương 13 mục 18</a> nói cách làm.</p>\n"
+    },
+    {
+      "id": "entry-sau-lu-loc-nuoc-duc-khu-trung-bang-cloramin-b-hoac-vien",
+      "legacyId": "35-3",
+      "chapterNum": 35,
+      "chapterSlug": "35-bao-lu-nang-nong-va-muoi",
+      "n": 3,
+      "title": "Sau lũ: lọc nước đục, khử trùng bằng Cloramin B hoặc viên khử khuẩn theo nhãn, rồi đun sôi trước khi uống",
+      "tags": {
+        "money": "ít",
+        "time": "ít",
+        "will": "có",
+        "benefit": "vừa",
+        "lens": "mắc-bệnh"
+      },
+      "grade": "C",
+      "cost": "Cloramin B hoặc viên khử khuẩn thường được phát miễn phí ở vùng lũ, nếu mua thì vài chục nghìn đồng cho cả đợt. Thêm vài chục phút lọc, khử trùng và đun sôi cho mỗi lần lấy nước.",
+      "costHtml": "Cloramin B hoặc viên khử khuẩn thường được phát miễn phí ở vùng lũ, nếu mua thì vài chục nghìn đồng cho cả đợt. Thêm vài chục phút lọc, khử trùng và đun sôi cho mỗi lần lấy nước.",
+      "plain": "Nước sau lũ phải qua ba bước: lọc cho trong, khử trùng bằng chế phẩm của ngành y tế theo liều ghi trên nhãn, đợi ít nhất nửa giờ, rồi đun sôi trước khi uống. Đừng trộn chế phẩm với xà phòng hay axit, và đừng khử trùng cùng lúc với đánh phèn.",
+      "plainHtml": "Nước sau lũ phải qua ba bước: lọc cho trong, khử trùng bằng chế phẩm của ngành y tế theo liều ghi trên nhãn, đợi ít nhất nửa giờ, rồi đun sôi trước khi uống. Đừng trộn chế phẩm với xà phòng hay axit, và đừng khử trùng cùng lúc với đánh phèn.",
+      "benefit": "Cục Phòng bệnh (Bộ Y tế) hướng dẫn dùng Cloramin B, viên khử khuẩn hoặc chế phẩm do ngành y tế hướng dẫn để khử trùng nước; không khử trùng đồng thời với đánh phèn vì phèn làm mất tác dụng khử trùng của clo; ngửi thấy mùi clo thì việc khử trùng mới có tác dụng, nếu quá nhiều clo thì mở nắp chờ thêm nửa giờ đến một giờ cho bớt mùi; nước đã khử trùng dùng được cho sinh hoạt, nhưng phải đun sôi trước khi uống trực tiếp; bể và dụng cụ chứa nước phải thau rửa, khử trùng bằng chế phẩm được Bộ Y tế cấp phép. Một bài đăng lại từ báo Sức khỏe và Đời sống thêm: để dung dịch trong bể ít nhất 30 phút trước khi dùng; đeo găng, khẩu trang và kính khi pha; không trộn với xà phòng, chất tẩy hoặc dung dịch axit vì có thể sinh khí clo độc; nước đục thì lọc trước vì chất hữu cơ làm giảm tác dụng của clo; nước có mùi hôi nặng hoặc nghi lẫn dầu, phân bón, thuốc trừ sâu thì liên hệ trung tâm y tế dự phòng hoặc đơn vị cấp nước.",
+      "benefitHtml": "Cục Phòng bệnh (Bộ Y tế) hướng dẫn dùng Cloramin B, viên khử khuẩn hoặc chế phẩm do ngành y tế hướng dẫn để khử trùng nước; không khử trùng đồng thời với đánh phèn vì phèn làm mất tác dụng khử trùng của clo; ngửi thấy mùi clo thì việc khử trùng mới có tác dụng, nếu quá nhiều clo thì mở nắp chờ thêm nửa giờ đến một giờ cho bớt mùi; nước đã khử trùng dùng được cho sinh hoạt, nhưng phải đun sôi trước khi uống trực tiếp; bể và dụng cụ chứa nước phải thau rửa, khử trùng bằng chế phẩm được Bộ Y tế cấp phép. Một bài đăng lại từ báo Sức khỏe và Đời sống thêm: để dung dịch trong bể ít nhất 30 phút trước khi dùng; đeo găng, khẩu trang và kính khi pha; không trộn với xà phòng, chất tẩy hoặc dung dịch axit vì có thể sinh khí clo độc; nước đục thì lọc trước vì chất hữu cơ làm giảm tác dụng của clo; nước có mùi hôi nặng hoặc nghi lẫn dầu, phân bón, thuốc trừ sâu thì liên hệ trung tâm y tế dự phòng hoặc đơn vị cấp nước.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "VnEconomy (16/10/2025), Cục Phòng bệnh Bộ Y tế hướng dẫn người dân các biện pháp làm sạch nước để sử dụng sau mưa lũ: <https://vneconomy.vn/cuc-phong-benh-bo-y-te-huong-dan-nguoi-dan-cac-bien-phap-lam-sach-nuoc-de-su-dung-sau-mua-lu.htm>; Znews (10/10/2025), bài của ThS.BS Nguyễn Minh Hiền đăng lại từ Sức khỏe và Đời sống, hướng dẫn dùng Cloramin B khử trùng bể nước sau mưa lũ: <https://znews.vn/huong-dan-dung-cloramin-b-khu-trung-be-nuoc-sau-mua-lu-post1592585.html>. Tra ngày 5/11/2026.",
+        "html": "VnEconomy (16/10/2025), Cục Phòng bệnh Bộ Y tế hướng dẫn người dân các biện pháp làm sạch nước để sử dụng sau mưa lũ: <a href=\"https://vneconomy.vn/cuc-phong-benh-bo-y-te-huong-dan-nguoi-dan-cac-bien-phap-lam-sach-nuoc-de-su-dung-sau-mua-lu.htm\">https://vneconomy.vn/cuc-phong-benh-bo-y-te-huong-dan-nguoi-dan-cac-bien-phap-lam-sach-nuoc-de-su-dung-sau-mua-lu.htm</a>; Znews (10/10/2025), bài của ThS.BS Nguyễn Minh Hiền đăng lại từ Sức khỏe và Đời sống, hướng dẫn dùng Cloramin B khử trùng bể nước sau mưa lũ: <a href=\"https://znews.vn/huong-dan-dung-cloramin-b-khu-trung-be-nuoc-sau-mua-lu-post1592585.html\">https://znews.vn/huong-dan-dung-cloramin-b-khu-trung-be-nuoc-sau-mua-lu-post1592585.html</a>. Tra ngày 5/11/2026.",
+        "urls": [
+          "https://vneconomy.vn/cuc-phong-benh-bo-y-te-huong-dan-nguoi-dan-cac-bien-phap-lam-sach-nuoc-de-su-dung-sau-mua-lu.htm",
+          "https://znews.vn/huong-dan-dung-cloramin-b-khu-trung-be-nuoc-sau-mua-lu-post1592585.html"
+        ]
+      },
+      "note": "Tôi cố ý không chép liều pha (gam trên lít). Bài trên Znews có ví dụ liều, nhưng tính ra không khớp với mức clo mà chính bài nêu, và bài của Cục Phòng bệnh để phần liều trong hình minh họa, không có trong chữ. Liều đúng là liều ghi trên nhãn sản phẩm, hoặc hỏi trạm y tế xã, trung tâm y tế dự phòng. Clo không diệt được hóa chất: nước từng lẫn dầu, xăng, phân bón hoặc thuốc trừ sâu thì không dùng được dù đã khử trùng. Chương này chưa nói về bệnh sau lũ như tiêu chảy, đau mắt đỏ, bệnh do xoắn khuẩn; vết thương hở khi lội nước lũ thì rửa sạch bằng nước sạch và xà phòng, sốt sau khi lội nước lũ thì đi khám và nói rõ mình đã lội nước.",
+      "noteHtml": "<p>Tôi cố ý không chép liều pha (gam trên lít). Bài trên Znews có ví dụ liều, nhưng tính ra không khớp với mức clo mà chính bài nêu, và bài của Cục Phòng bệnh để phần liều trong hình minh họa, không có trong chữ. Liều đúng là liều ghi trên nhãn sản phẩm, hoặc hỏi trạm y tế xã, trung tâm y tế dự phòng. Clo không diệt được hóa chất: nước từng lẫn dầu, xăng, phân bón hoặc thuốc trừ sâu thì không dùng được dù đã khử trùng. Chương này chưa nói về bệnh sau lũ như tiêu chảy, đau mắt đỏ, bệnh do xoắn khuẩn; vết thương hở khi lội nước lũ thì rửa sạch bằng nước sạch và xà phòng, sốt sau khi lội nước lũ thì đi khám và nói rõ mình đã lội nước.</p>\n"
+    },
+    {
+      "id": "entry-mua-keo-dai-tuong-nut-cay-nghieng-nuoc-suoi-duc-roi-xa",
+      "legacyId": "35-4",
+      "chapterNum": 35,
+      "chapterSlug": "35-bao-lu-nang-nong-va-muoi",
+      "n": 4,
+      "title": "Mưa kéo dài, tường nứt, cây nghiêng, nước suối đục: rời xa sườn dốc và khe suối, báo chính quyền",
+      "tags": {
+        "money": "0",
+        "time": "ít",
+        "will": "có",
+        "benefit": "lớn",
+        "lens": "tử-vong"
+      },
+      "grade": "C",
+      "cost": "Không tốn tiền. Cái mất là bỏ nhà tạm thời, có thể vài ngày, dù chưa chắc sạt lở xảy ra. Với nhà ở sườn đồi hoặc ven suối, cái giá của việc sơ tán thừa ngắn hơn nhiều so với cái giá của việc sơ tán thiếu.",
+      "costHtml": "Không tốn tiền. Cái mất là bỏ nhà tạm thời, có thể vài ngày, dù chưa chắc sạt lở xảy ra. Với nhà ở sườn đồi hoặc ven suối, cái giá của việc sơ tán thừa ngắn hơn nhiều so với cái giá của việc sơ tán thiếu.",
+      "plain": "Mưa lớn nhiều ngày, vết nứt trên tường nhà hoặc sườn đồi, cây nghiêng, nước suối đục là các dấu hiệu nguy cơ sạt lở và lũ quét. Thấy vậy thì báo chính quyền và người xung quanh, tránh sườn đồi, ven sông suối, và di chuyển thật xa chỗ nguy hiểm lên nơi cao.",
+      "plainHtml": "Mưa lớn nhiều ngày, vết nứt trên tường nhà hoặc sườn đồi, cây nghiêng, nước suối đục là các dấu hiệu nguy cơ sạt lở và lũ quét. Thấy vậy thì báo chính quyền và người xung quanh, tránh sườn đồi, ven sông suối, và di chuyển thật xa chỗ nguy hiểm lên nơi cao.",
+      "benefit": "Hướng dẫn kỹ năng an toàn trước sạt lở đất, dẫn khuyến cáo của UNICEF và đăng trên báo Lào Cai ngày 14/7/2024, nêu các dấu hiệu: mưa kéo dài nhiều ngày hoặc mưa lớn, vết nứt trên tường nhà hoặc sườn đồi, cây nghiêng, nước sông suối đục, mặt đất phồng hoặc rung và có tiếng động lạ từ dưới đất. Khi có nguy cơ: theo dõi cảnh báo lũ quét và sạt lở, báo chính quyền địa phương và người xung quanh, tránh sườn đồi và khu vực gần sông suối, di chuyển thật xa khỏi nơi nguy hiểm lên chỗ cao; lực lượng địa phương theo dõi và di dời dân khi nguy cơ cao vì ưu tiên bảo vệ tính mạng. Cục Quản lý đê điều và Phòng, chống thiên tai cũng nhắc không đi qua ngầm, tràn, cầu, cống, đường ngập sâu nước chảy xiết (xem [chương 1 mục 41](01-dung-chet-som.md#entry-nuoc-lu-ngam-tran-duong-ngap-nuoc-chay-xiet-khong-loi-khong)).",
+      "benefitHtml": "Hướng dẫn kỹ năng an toàn trước sạt lở đất, dẫn khuyến cáo của UNICEF và đăng trên báo Lào Cai ngày 14/7/2024, nêu các dấu hiệu: mưa kéo dài nhiều ngày hoặc mưa lớn, vết nứt trên tường nhà hoặc sườn đồi, cây nghiêng, nước sông suối đục, mặt đất phồng hoặc rung và có tiếng động lạ từ dưới đất. Khi có nguy cơ: theo dõi cảnh báo lũ quét và sạt lở, báo chính quyền địa phương và người xung quanh, tránh sườn đồi và khu vực gần sông suối, di chuyển thật xa khỏi nơi nguy hiểm lên chỗ cao; lực lượng địa phương theo dõi và di dời dân khi nguy cơ cao vì ưu tiên bảo vệ tính mạng. Cục Quản lý đê điều và Phòng, chống thiên tai cũng nhắc không đi qua ngầm, tràn, cầu, cống, đường ngập sâu nước chảy xiết (xem <a href=\"/chuong/01-dung-chet-som#entry-nuoc-lu-ngam-tran-duong-ngap-nuoc-chay-xiet-khong-loi-khong\">chương 1 mục 41</a>).",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Báo Lào Cai điện tử (14/7/2024), Hướng dẫn kỹ năng an toàn trước sạt lở đất (dẫn UNICEF, đăng lại từ VTV): <https://baolaocai.vn/huong-dan-ky-nang-an-toan-truoc-sat-lo-dat-post386920.html>. Tra ngày 5/11/2026.",
+        "html": "Báo Lào Cai điện tử (14/7/2024), Hướng dẫn kỹ năng an toàn trước sạt lở đất (dẫn UNICEF, đăng lại từ VTV): <a href=\"https://baolaocai.vn/huong-dan-ky-nang-an-toan-truoc-sat-lo-dat-post386920.html\">https://baolaocai.vn/huong-dan-ky-nang-an-toan-truoc-sat-lo-dat-post386920.html</a>. Tra ngày 5/11/2026.",
+        "urls": [
+          "https://baolaocai.vn/huong-dan-ky-nang-an-toan-truoc-sat-lo-dat-post386920.html"
+        ]
+      },
+      "note": "Nguồn là bài báo dẫn lại khuyến cáo của UNICEF, không phải văn bản của cơ quan phòng chống thiên tai Việt Nam; mục để C vì lý do đó. Bài không nói chạy theo hướng nào, nên tôi không đặt ra quy tắc hướng chạy. Hai điều thực tế. Một: sạt lở thường đến sau mưa, có khi mưa đã tạnh, nên không về lại nhà dưới sườn dốc ngay khi trời tạnh nếu dấu hiệu chưa hết. Hai: nhà ở chân dốc hoặc ven suối nên biết trước chỗ trú an toàn và đường đi tới đó, vì lúc mưa lớn không thể vừa đi vừa tìm.",
+      "noteHtml": "<p>Nguồn là bài báo dẫn lại khuyến cáo của UNICEF, không phải văn bản của cơ quan phòng chống thiên tai Việt Nam; mục để C vì lý do đó. Bài không nói chạy theo hướng nào, nên tôi không đặt ra quy tắc hướng chạy. Hai điều thực tế. Một: sạt lở thường đến sau mưa, có khi mưa đã tạnh, nên không về lại nhà dưới sườn dốc ngay khi trời tạnh nếu dấu hiệu chưa hết. Hai: nhà ở chân dốc hoặc ven suối nên biết trước chỗ trú an toàn và đường đi tới đó, vì lúc mưa lớn không thể vừa đi vừa tìm.</p>\n"
+    },
+    {
+      "id": "entry-o-to-chet-may-giua-vung-ngap-tat-may-khong-khoi-dong",
+      "legacyId": "35-5",
+      "chapterNum": 35,
+      "chapterSlug": "35-bao-lu-nang-nong-va-muoi",
+      "n": 5,
+      "title": "Ô tô chết máy giữa vùng ngập: tắt máy, không khởi động lại, ngắt ắc quy, gọi cứu hộ; xem điều khoản ngập nước trong bảo hiểm",
+      "tags": {
+        "money": "nhiều",
+        "time": "ít",
+        "will": "có",
+        "benefit": "vừa",
+        "lens": "tiền"
+      },
+      "grade": "C",
+      "cost": "Cứu hộ kéo xe tốn vài trăm nghìn đến vài triệu đồng tùy quãng đường. Nhưng sửa một động cơ bị nước vào có thể tốn hàng chục đến hàng trăm triệu đồng, nên khoản kéo xe thường là khoản rẻ nhất trong cả vụ.",
+      "costHtml": "Cứu hộ kéo xe tốn vài trăm nghìn đến vài triệu đồng tùy quãng đường. Nhưng sửa một động cơ bị nước vào có thể tốn hàng chục đến hàng trăm triệu đồng, nên khoản kéo xe thường là khoản rẻ nhất trong cả vụ.",
+      "plain": "Xe chết máy trong nước thì tắt máy ngay, tuyệt đối không bấm khởi động lại, vì nước vào buồng đốt có thể làm hỏng động cơ. Ngắt ắc quy, gọi cứu hộ, chụp ảnh hiện trạng và báo bảo hiểm. Đừng cố tăng ga lái ra khi nước đã quá nửa bánh.",
+      "plainHtml": "Xe chết máy trong nước thì tắt máy ngay, tuyệt đối không bấm khởi động lại, vì nước vào buồng đốt có thể làm hỏng động cơ. Ngắt ắc quy, gọi cứu hộ, chụp ảnh hiện trạng và báo bảo hiểm. Đừng cố tăng ga lái ra khi nước đã quá nửa bánh.",
+      "benefit": "Báo Văn Hóa (13/10/2025), dẫn các chuyên gia kỹ thuật ô tô: nếu xe chết máy trong vùng ngập thì tắt máy ngay và \"tuyệt đối không khởi động lại để tránh thủy kích\"; ngắt nguồn điện bằng cách tháo cực âm ắc quy; khi nước đã lên quá nửa bánh xe thì không tăng ga hoặc cố lái ra khỏi vùng ngập. Về bảo hiểm: kiểm tra điều khoản \"ngập nước, thủy kích\" trong bảo hiểm vật chất, vì nếu hợp đồng không có thì công ty bảo hiểm có thể từ chối bồi thường; một số gói có mức khấu trừ 10% hoặc tối thiểu 3 triệu đồng mỗi vụ; nên chụp ảnh hiện trạng, giữ nguyên tình trạng xe và liên hệ giám định viên ngay; nếu thiệt hại quá nặng thì có thể coi là tổn thất toàn phần và bồi thường 100% giá trị bảo hiểm.",
+      "benefitHtml": "Báo Văn Hóa (13/10/2025), dẫn các chuyên gia kỹ thuật ô tô: nếu xe chết máy trong vùng ngập thì tắt máy ngay và &quot;tuyệt đối không khởi động lại để tránh thủy kích&quot;; ngắt nguồn điện bằng cách tháo cực âm ắc quy; khi nước đã lên quá nửa bánh xe thì không tăng ga hoặc cố lái ra khỏi vùng ngập. Về bảo hiểm: kiểm tra điều khoản &quot;ngập nước, thủy kích&quot; trong bảo hiểm vật chất, vì nếu hợp đồng không có thì công ty bảo hiểm có thể từ chối bồi thường; một số gói có mức khấu trừ 10% hoặc tối thiểu 3 triệu đồng mỗi vụ; nên chụp ảnh hiện trạng, giữ nguyên tình trạng xe và liên hệ giám định viên ngay; nếu thiệt hại quá nặng thì có thể coi là tổn thất toàn phần và bồi thường 100% giá trị bảo hiểm.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Báo Văn Hóa (13/10/2025), Bí quyết \"cứu sống\" xe ngập nước: chuyên gia khuyên đừng tự sửa tại nhà: <https://baovanhoa.vn/xe/bi-quyet-cuu-song-xe-ngap-nuoc-chuyen-gia-khuyen-dung-tu-sua-tai-nha-174363.html>. Tra ngày 5/11/2026.",
+        "html": "Báo Văn Hóa (13/10/2025), Bí quyết &quot;cứu sống&quot; xe ngập nước: chuyên gia khuyên đừng tự sửa tại nhà: <a href=\"https://baovanhoa.vn/xe/bi-quyet-cuu-song-xe-ngap-nuoc-chuyen-gia-khuyen-dung-tu-sua-tai-nha-174363.html\">https://baovanhoa.vn/xe/bi-quyet-cuu-song-xe-ngap-nuoc-chuyen-gia-khuyen-dung-tu-sua-tai-nha-174363.html</a>. Tra ngày 5/11/2026.",
+        "urls": [
+          "https://baovanhoa.vn/xe/bi-quyet-cuu-song-xe-ngap-nuoc-chuyen-gia-khuyen-dung-tu-sua-tai-nha-174363.html"
+        ]
+      },
+      "note": "Bài chỉ nói về ô tô, trích \"chuyên gia kỹ thuật\" không nêu tên, không đề cập xe máy và không giải thích rõ thủy kích là gì (nước lọt vào buồng đốt khi động cơ hút); các mức khấu trừ là ví dụ của một số gói chứ không phải mức chung của mọi hợp đồng. Mục để C và chỉ nên đọc như lời khuyên thực hành. Tôi chưa có nguồn đáng tin cho xe máy bị ngập nên không nêu; nếu xe máy chết máy ở chỗ ngập, nguyên tắc \"không khởi động lại\" có lẽ vẫn đúng nhưng đó là suy luận. Mục này không khuyến khích lái xe vào vùng ngập: nếu nước chảy xiết thì quay lại hoặc dừng ở chỗ cao, xem [chương 1 mục 41](01-dung-chet-som.md#entry-nuoc-lu-ngam-tran-duong-ngap-nuoc-chay-xiet-khong-loi-khong). Còn lại, nhà bạn ở vùng thường ngập thì nên đọc điều khoản bảo hiểm trước mùa mưa chứ không đợi đến khi xe đã chìm.",
+      "noteHtml": "<p>Bài chỉ nói về ô tô, trích &quot;chuyên gia kỹ thuật&quot; không nêu tên, không đề cập xe máy và không giải thích rõ thủy kích là gì (nước lọt vào buồng đốt khi động cơ hút); các mức khấu trừ là ví dụ của một số gói chứ không phải mức chung của mọi hợp đồng. Mục để C và chỉ nên đọc như lời khuyên thực hành. Tôi chưa có nguồn đáng tin cho xe máy bị ngập nên không nêu; nếu xe máy chết máy ở chỗ ngập, nguyên tắc &quot;không khởi động lại&quot; có lẽ vẫn đúng nhưng đó là suy luận. Mục này không khuyến khích lái xe vào vùng ngập: nếu nước chảy xiết thì quay lại hoặc dừng ở chỗ cao, xem <a href=\"/chuong/01-dung-chet-som#entry-nuoc-lu-ngam-tran-duong-ngap-nuoc-chay-xiet-khong-loi-khong\">chương 1 mục 41</a>. Còn lại, nhà bạn ở vùng thường ngập thì nên đọc điều khoản bảo hiểm trước mùa mưa chứ không đợi đến khi xe đã chìm.</p>\n"
+    },
+    {
+      "id": "entry-moi-tuan-mot-lan-thau-rua-day-kin-hoac-bo-moi-vat",
+      "legacyId": "35-6",
+      "chapterNum": 35,
+      "chapterSlug": "35-bao-lu-nang-nong-va-muoi",
+      "n": 6,
+      "title": "Mỗi tuần một lần thau rửa, đậy kín hoặc bỏ mọi vật chứa nước đọng quanh nhà để muỗi không đẻ",
+      "tags": {
+        "money": "0",
+        "time": "ít",
+        "will": "có",
+        "benefit": "vừa",
+        "lens": "mắc-bệnh"
+      },
+      "grade": "C",
+      "cost": "Không tốn tiền. Mất khoảng 15 đến 30 phút mỗi tuần để đi một vòng quanh nhà: chum, vại, lu, bể chứa nước, chậu cây, chai lọ, lốp xe cũ, khay nước tủ lạnh. Khó nhất là làm đều mỗi tuần, nhất là khi trời không mưa.",
+      "costHtml": "Không tốn tiền. Mất khoảng 15 đến 30 phút mỗi tuần để đi một vòng quanh nhà: chum, vại, lu, bể chứa nước, chậu cây, chai lọ, lốp xe cũ, khay nước tủ lạnh. Khó nhất là làm đều mỗi tuần, nhất là khi trời không mưa.",
+      "plain": "Muỗi vằn đẻ trứng ở chỗ có nước đọng, nên loại bỏ nơi muỗi đẻ là cách hiệu quả nhất. Đậy kín các vật chứa nước, thau rửa bể, lu ít nhất mỗi tuần một lần, bỏ lốp xe và chai lọ có nước đọng. Muỗi vằn đốt nhiều nhất vào sáng sớm và chiều tối.",
+      "plainHtml": "Muỗi vằn đẻ trứng ở chỗ có nước đọng, nên loại bỏ nơi muỗi đẻ là cách hiệu quả nhất. Đậy kín các vật chứa nước, thau rửa bể, lu ít nhất mỗi tuần một lần, bỏ lốp xe và chai lọ có nước đọng. Muỗi vằn đốt nhiều nhất vào sáng sớm và chiều tối.",
+      "benefit": "Tổ chức Y tế Thế giới tại Việt Nam (đăng ngày 2/10/2024) nêu loại bỏ nơi muỗi đẻ trứng là biện pháp hiệu quả nhất; cần đậy kín hoặc xử lý các vật chứa nước như lu, vại, chai lọ, lốp xe cũ; thau rửa các bể, lu chứa nước ít nhất mỗi tuần một lần. Muỗi Aedes aegypti đốt chủ yếu vào sáng sớm và chiều tối. Theo cùng tài liệu, tỷ lệ mắc mới sốt xuất huyết trên thế giới đã tăng hơn 30 lần trong 50 năm qua, ước tính 50 đến 100 triệu ca mỗi năm ở hơn 100 nước có bệnh lưu hành, và khoảng 3 tỷ người sống ở những nước đó.",
+      "benefitHtml": "Tổ chức Y tế Thế giới tại Việt Nam (đăng ngày 2/10/2024) nêu loại bỏ nơi muỗi đẻ trứng là biện pháp hiệu quả nhất; cần đậy kín hoặc xử lý các vật chứa nước như lu, vại, chai lọ, lốp xe cũ; thau rửa các bể, lu chứa nước ít nhất mỗi tuần một lần. Muỗi Aedes aegypti đốt chủ yếu vào sáng sớm và chiều tối. Theo cùng tài liệu, tỷ lệ mắc mới sốt xuất huyết trên thế giới đã tăng hơn 30 lần trong 50 năm qua, ước tính 50 đến 100 triệu ca mỗi năm ở hơn 100 nước có bệnh lưu hành, và khoảng 3 tỷ người sống ở những nước đó.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Tổ chức Y tế Thế giới tại Việt Nam (2/10/2024), Hỏi đáp về bệnh sốt xuất huyết Dengue: <https://www.who.int/vietnam/vi/news/questions-and-answers/q-a-detail/dengue-and-severe-dengue>. Tra ngày 5/11/2026.",
+        "html": "Tổ chức Y tế Thế giới tại Việt Nam (2/10/2024), Hỏi đáp về bệnh sốt xuất huyết Dengue: <a href=\"https://www.who.int/vietnam/vi/news/questions-and-answers/q-a-detail/dengue-and-severe-dengue\">https://www.who.int/vietnam/vi/news/questions-and-answers/q-a-detail/dengue-and-severe-dengue</a>. Tra ngày 5/11/2026.",
+        "urls": [
+          "https://www.who.int/vietnam/vi/news/questions-and-answers/q-a-detail/dengue-and-severe-dengue"
+        ]
+      },
+      "note": "Tài liệu là hỏi đáp của WHO, nêu khuyến cáo chứ không nêu kết quả đo \"thau rửa mỗi tuần thì giảm bao nhiêu ca\"; bằng chứng cho từng biện pháp diệt lăng quăng ở cấp hộ gia đình khá lẫn lộn, nên mục để C. Phần \"mỗi tuần một lần\" khớp với chu kỳ muỗi từ trứng thành muỗi trưởng thành thường kéo dài khoảng một tuần, nhưng con số chu kỳ này tôi chưa kiểm được trong tài liệu nên chỉ coi là cách hiểu để nhớ, không phải căn cứ. Ba chỗ hay sót: khay hứng nước dưới tủ lạnh và chậu cây, máng thoát nước mái bị tắc, và lốp xe, hộp nhựa, gáo dừa ở sân sau hoặc ban công. Nhà có bể chứa nước lớn không thau rửa được thì đậy kín hoàn toàn, vì muỗi chui vào qua khe nhỏ.",
+      "noteHtml": "<p>Tài liệu là hỏi đáp của WHO, nêu khuyến cáo chứ không nêu kết quả đo &quot;thau rửa mỗi tuần thì giảm bao nhiêu ca&quot;; bằng chứng cho từng biện pháp diệt lăng quăng ở cấp hộ gia đình khá lẫn lộn, nên mục để C. Phần &quot;mỗi tuần một lần&quot; khớp với chu kỳ muỗi từ trứng thành muỗi trưởng thành thường kéo dài khoảng một tuần, nhưng con số chu kỳ này tôi chưa kiểm được trong tài liệu nên chỉ coi là cách hiểu để nhớ, không phải căn cứ. Ba chỗ hay sót: khay hứng nước dưới tủ lạnh và chậu cây, máng thoát nước mái bị tắc, và lốp xe, hộp nhựa, gáo dừa ở sân sau hoặc ban công. Nhà có bể chứa nước lớn không thau rửa được thì đậy kín hoàn toàn, vì muỗi chui vào qua khe nhỏ.</p>\n"
+    },
+    {
+      "id": "entry-mac-quan-ao-che-tay-chan-dung-thuoc-chong-muoi-co-deet",
+      "legacyId": "35-7",
+      "chapterNum": 35,
+      "chapterSlug": "35-bao-lu-nang-nong-va-muoi",
+      "n": 7,
+      "title": "Mặc quần áo che tay chân, dùng thuốc chống muỗi có DEET, IR3535 hoặc icaridin, ngủ trong màn kể cả ban ngày khi nhà có người sốt",
+      "tags": {
+        "money": "ít",
+        "time": "ít",
+        "will": "có",
+        "benefit": "vừa",
+        "lens": "mắc-bệnh"
+      },
+      "grade": "C",
+      "cost": "Màn, lưới chắn cửa và lọ thuốc chống muỗi tốn vài chục đến vài trăm nghìn đồng cho một gia đình. Cái khó là nhớ xịt lại vào sáng sớm và chiều tối, đúng lúc muỗi vằn đốt nhiều nhất.",
+      "costHtml": "Màn, lưới chắn cửa và lọ thuốc chống muỗi tốn vài chục đến vài trăm nghìn đồng cho một gia đình. Cái khó là nhớ xịt lại vào sáng sớm và chiều tối, đúng lúc muỗi vằn đốt nhiều nhất.",
+      "plain": "Muỗi vằn đốt cả ban ngày, nhiều nhất lúc sáng sớm và chiều tối. Mặc quần áo che kín tay chân, dùng thuốc chống muỗi có DEET, IR3535 hoặc icaridin, lắp lưới cửa. Nhà có người đang sốt thì ngủ trong màn kể cả ban ngày để muỗi không đốt người bệnh rồi lây sang người khác.",
+      "plainHtml": "Muỗi vằn đốt cả ban ngày, nhiều nhất lúc sáng sớm và chiều tối. Mặc quần áo che kín tay chân, dùng thuốc chống muỗi có DEET, IR3535 hoặc icaridin, lắp lưới cửa. Nhà có người đang sốt thì ngủ trong màn kể cả ban ngày để muỗi không đốt người bệnh rồi lây sang người khác.",
+      "benefit": "Tổ chức Y tế Thế giới tại Việt Nam khuyến cáo mặc quần áo che kín tay chân và dùng thuốc chống muỗi có DEET, IR3535 hoặc icaridin; lắp lưới chắn ở cửa, dùng điều hòa và ngủ trong màn, kể cả ban ngày, đặc biệt khi người bệnh đang sốt; muỗi Aedes aegypti đốt chủ yếu vào sáng sớm và chiều tối. Tài liệu cũng nêu chưa có thuốc điều trị đặc hiệu cho sốt xuất huyết.",
+      "benefitHtml": "Tổ chức Y tế Thế giới tại Việt Nam khuyến cáo mặc quần áo che kín tay chân và dùng thuốc chống muỗi có DEET, IR3535 hoặc icaridin; lắp lưới chắn ở cửa, dùng điều hòa và ngủ trong màn, kể cả ban ngày, đặc biệt khi người bệnh đang sốt; muỗi Aedes aegypti đốt chủ yếu vào sáng sớm và chiều tối. Tài liệu cũng nêu chưa có thuốc điều trị đặc hiệu cho sốt xuất huyết.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Tổ chức Y tế Thế giới tại Việt Nam (2/10/2024), Hỏi đáp về bệnh sốt xuất huyết Dengue: <https://www.who.int/vietnam/vi/news/questions-and-answers/q-a-detail/dengue-and-severe-dengue>. Tra ngày 5/11/2026.",
+        "html": "Tổ chức Y tế Thế giới tại Việt Nam (2/10/2024), Hỏi đáp về bệnh sốt xuất huyết Dengue: <a href=\"https://www.who.int/vietnam/vi/news/questions-and-answers/q-a-detail/dengue-and-severe-dengue\">https://www.who.int/vietnam/vi/news/questions-and-answers/q-a-detail/dengue-and-severe-dengue</a>. Tra ngày 5/11/2026.",
+        "urls": [
+          "https://www.who.int/vietnam/vi/news/questions-and-answers/q-a-detail/dengue-and-severe-dengue"
+        ]
+      },
+      "note": "Tài liệu của WHO không nêu nồng độ hoạt chất, thời gian bảo vệ hay cách dùng cho trẻ nhỏ và phụ nữ có thai, và tôi không tự bổ sung các con số đó; nhãn sản phẩm và bác sĩ nhi khoa là nơi hỏi, nhất là với trẻ dưới 2 tuổi. Thuốc xịt, nhang và đèn diệt côn trùng bán ở chợ không có trong danh sách của WHO nên mục này không đánh giá chúng. Mục này nhắm vào việc ngăn đốt cá nhân; việc loại bỏ nơi muỗi đẻ ở [mục 6](35-bao-lu-nang-nong-va-muoi.md#entry-moi-tuan-mot-lan-thau-rua-day-kin-hoac-bo-moi-vat) vẫn là việc đầu tiên.",
+      "noteHtml": "<p>Tài liệu của WHO không nêu nồng độ hoạt chất, thời gian bảo vệ hay cách dùng cho trẻ nhỏ và phụ nữ có thai, và tôi không tự bổ sung các con số đó; nhãn sản phẩm và bác sĩ nhi khoa là nơi hỏi, nhất là với trẻ dưới 2 tuổi. Thuốc xịt, nhang và đèn diệt côn trùng bán ở chợ không có trong danh sách của WHO nên mục này không đánh giá chúng. Mục này nhắm vào việc ngăn đốt cá nhân; việc loại bỏ nơi muỗi đẻ ở <a href=\"/chuong/35-bao-lu-nang-nong-va-muoi#entry-moi-tuan-mot-lan-thau-rua-day-kin-hoac-bo-moi-vat\">mục 6</a> vẫn là việc đầu tiên.</p>\n"
+    },
+    {
+      "id": "entry-sot-xuat-huyet-het-sot-o-ngay-3-den-7-chua-phai",
+      "legacyId": "35-8",
+      "chapterNum": 35,
+      "chapterSlug": "35-bao-lu-nang-nong-va-muoi",
+      "n": 8,
+      "title": "Sốt xuất huyết: hết sốt ở ngày 3 đến 7 chưa phải là khỏi; đau bụng dữ dội, nôn liên tục, chảy máu, mệt lả thì đi viện ngay; dùng paracetamol, không dùng aspirin hay ibuprofen",
+      "tags": {
+        "money": "0",
+        "time": "ít",
+        "will": "ít",
+        "benefit": "lớn",
+        "lens": "tử-vong"
+      },
+      "grade": "B",
+      "cost": "Không tốn tiền để biết các dấu hiệu. Chi phí nằm ở những lần đi viện khám thừa, và ở việc phải theo dõi người bệnh sát trong vài ngày, kể cả ban đêm.",
+      "costHtml": "Không tốn tiền để biết các dấu hiệu. Chi phí nằm ở những lần đi viện khám thừa, và ở việc phải theo dõi người bệnh sát trong vài ngày, kể cả ban đêm.",
+      "plain": "Giai đoạn nguy hiểm thường vào ngày thứ 3 đến thứ 7, và lúc đó hết sốt chưa phải là khỏi. Đau bụng dữ dội, nôn liên tục, chảy máu, thở nhanh, mệt lả thì đến cơ sở y tế ngay. Hạ sốt bằng paracetamol, không dùng aspirin hay ibuprofen.",
+      "plainHtml": "Giai đoạn nguy hiểm thường vào ngày thứ 3 đến thứ 7, và lúc đó hết sốt chưa phải là khỏi. Đau bụng dữ dội, nôn liên tục, chảy máu, thở nhanh, mệt lả thì đến cơ sở y tế ngay. Hạ sốt bằng paracetamol, không dùng aspirin hay ibuprofen.",
+      "benefit": "Tổ chức Y tế Thế giới tại Việt Nam: giai đoạn nguy kịch kéo dài khoảng 3 đến 7 ngày sau khi xuất hiện dấu hiệu đầu tiên; các dấu hiệu cảnh báo gồm đau bụng dữ dội, nôn liên tục, chảy máu lợi hoặc chân răng, nôn ra máu, thở nhanh, mệt mỏi hoặc bồn chồn; thân nhiệt giảm trong giai đoạn này không có nghĩa là người bệnh đang hồi phục; khi nghi ngờ cần đến cơ sở y tế gần nhất ngay vì nguy cơ gồm thoát huyết tương dẫn tới sốc, chảy máu nặng và tổn thương tạng. Có thể dùng paracetamol để hạ sốt và giảm đau khớp; không dùng aspirin hoặc ibuprofen vì có thể làm tăng nguy cơ chảy máu. Khi được chăm sóc y tế đúng cách và phát hiện sớm, tỷ lệ tử vong dưới 1%.",
+      "benefitHtml": "Tổ chức Y tế Thế giới tại Việt Nam: giai đoạn nguy kịch kéo dài khoảng 3 đến 7 ngày sau khi xuất hiện dấu hiệu đầu tiên; các dấu hiệu cảnh báo gồm đau bụng dữ dội, nôn liên tục, chảy máu lợi hoặc chân răng, nôn ra máu, thở nhanh, mệt mỏi hoặc bồn chồn; thân nhiệt giảm trong giai đoạn này không có nghĩa là người bệnh đang hồi phục; khi nghi ngờ cần đến cơ sở y tế gần nhất ngay vì nguy cơ gồm thoát huyết tương dẫn tới sốc, chảy máu nặng và tổn thương tạng. Có thể dùng paracetamol để hạ sốt và giảm đau khớp; không dùng aspirin hoặc ibuprofen vì có thể làm tăng nguy cơ chảy máu. Khi được chăm sóc y tế đúng cách và phát hiện sớm, tỷ lệ tử vong dưới 1%.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Tổ chức Y tế Thế giới tại Việt Nam (2/10/2024), Hỏi đáp về bệnh sốt xuất huyết Dengue: <https://www.who.int/vietnam/vi/news/questions-and-answers/q-a-detail/dengue-and-severe-dengue>. Tra ngày 5/11/2026.",
+        "html": "Tổ chức Y tế Thế giới tại Việt Nam (2/10/2024), Hỏi đáp về bệnh sốt xuất huyết Dengue: <a href=\"https://www.who.int/vietnam/vi/news/questions-and-answers/q-a-detail/dengue-and-severe-dengue\">https://www.who.int/vietnam/vi/news/questions-and-answers/q-a-detail/dengue-and-severe-dengue</a>. Tra ngày 5/11/2026.",
+        "urls": [
+          "https://www.who.int/vietnam/vi/news/questions-and-answers/q-a-detail/dengue-and-severe-dengue"
+        ]
+      },
+      "note": "Tôi để B vì đây là hướng dẫn lâm sàng của tổ chức y tế quốc tế, nhưng tôi đọc nó qua bản hỏi đáp chứ không qua hướng dẫn chẩn đoán và điều trị của Bộ Y tế, và chưa kiểm số liệu \"dưới 1%\" với dữ liệu Việt Nam. Trang không nêu liều paracetamol, nên liều theo cân nặng và tờ hướng dẫn của thuốc, đặc biệt ở trẻ em. Hai bẫy hay gặp. Một: thấy con hết sốt, ăn được một chút thì cho đi học hoặc đi làm lại ngay; đây đúng là lúc cần theo dõi sát nhất. Hai: tự mua thuốc hạ sốt kiểu \"giảm đau kháng viêm\" cho đỡ nhức mình; nhiều thuốc cảm có sẵn aspirin hoặc ibuprofen, nên đọc kỹ thành phần trước khi cho người đang sốt (chương 34 nói thêm về thuốc trùng hoạt chất).",
+      "noteHtml": "<p>Tôi để B vì đây là hướng dẫn lâm sàng của tổ chức y tế quốc tế, nhưng tôi đọc nó qua bản hỏi đáp chứ không qua hướng dẫn chẩn đoán và điều trị của Bộ Y tế, và chưa kiểm số liệu &quot;dưới 1%&quot; với dữ liệu Việt Nam. Trang không nêu liều paracetamol, nên liều theo cân nặng và tờ hướng dẫn của thuốc, đặc biệt ở trẻ em. Hai bẫy hay gặp. Một: thấy con hết sốt, ăn được một chút thì cho đi học hoặc đi làm lại ngay; đây đúng là lúc cần theo dõi sát nhất. Hai: tự mua thuốc hạ sốt kiểu &quot;giảm đau kháng viêm&quot; cho đỡ nhức mình; nhiều thuốc cảm có sẵn aspirin hoặc ibuprofen, nên đọc kỹ thành phần trước khi cho người đang sốt (chương 34 nói thêm về thuốc trùng hoạt chất).</p>\n"
+    },
+    {
+      "id": "entry-vac-xin-sot-xuat-huyet-hai-mui-cach-nhau-ba-thang-giam",
+      "legacyId": "35-9",
+      "chapterNum": 35,
+      "chapterSlug": "35-bao-lu-nang-nong-va-muoi",
+      "n": 9,
+      "title": "Vắc xin sốt xuất huyết: hai mũi cách nhau ba tháng, giảm khoảng 61% ca có triệu chứng và 84% ca phải nhập viện, nhưng không chặn hết ca bệnh",
+      "tags": {
+        "money": "nhiều",
+        "time": "ít",
+        "will": "ít",
+        "benefit": "vừa",
+        "lens": "mắc-bệnh"
+      },
+      "grade": "A",
+      "cost": "Giá thị trường ghi trên một trang của bệnh viện tư là khoảng 1.300.000 đến 1.400.000 đồng một mũi, tức khoảng 2,6 đến 2,8 triệu đồng cho hai mũi. Đây không phải giá niêm yết, nên hỏi lại ở nơi tiêm. Thêm hai lần đến cơ sở tiêm cách nhau ba tháng.",
+      "costHtml": "Giá thị trường ghi trên một trang của bệnh viện tư là khoảng 1.300.000 đến 1.400.000 đồng một mũi, tức khoảng 2,6 đến 2,8 triệu đồng cho hai mũi. Đây không phải giá niêm yết, nên hỏi lại ở nơi tiêm. Thêm hai lần đến cơ sở tiêm cách nhau ba tháng.",
+      "plain": "Trong thử nghiệm trên hơn 20.000 người, vắc xin giảm khoảng 61% ca sốt xuất huyết có xác nhận và khoảng 84% ca phải nhập viện sau chừng 4,5 năm. Tiêm hai mũi cách nhau ba tháng. Vắc xin không phòng hết mọi ca, nên vẫn phải diệt muỗi và tránh muỗi đốt.",
+      "plainHtml": "Trong thử nghiệm trên hơn 20.000 người, vắc xin giảm khoảng 61% ca sốt xuất huyết có xác nhận và khoảng 84% ca phải nhập viện sau chừng 4,5 năm. Tiêm hai mũi cách nhau ba tháng. Vắc xin không phòng hết mọi ca, nên vẫn phải diệt muỗi và tránh muỗi đốt.",
+      "benefit": "Thử nghiệm giai đoạn 3 ngẫu nhiên, mù đôi, có đối chứng giả dược của vắc xin TAK-003 (Qdenga), báo cáo kết quả 4,5 năm trên Lancet Global Health năm 2024 (tập 12, số 2, trang e257–e270): 20.099 người được chia ngẫu nhiên (13.401 dùng vắc xin, 6.698 dùng giả dược); hiệu quả chống sốt xuất huyết có xác nhận bằng xét nghiệm virus là 61,2% (khoảng tin cậy 95%: 56,0 đến 65,8) và chống ca nhập viện là 84,1% (77,8 đến 88,6). Biến cố nặng gặp ở 5,0% nhóm tiêm và 5,9% nhóm giả dược; trong 17 ca tử vong, 11 ca ở nhóm tiêm và 6 ca ở nhóm giả dược, không ca nào được đánh giá là liên quan đến vắc xin. Tổ chức Y tế Thế giới khuyến cáo TAK-003 cho trẻ 6 đến 16 tuổi ở nơi có gánh nặng bệnh và mức lây truyền cao, hai liều cách nhau 3 tháng, và nhấn mạnh vắc xin nằm trong chiến lược chung có kiểm soát muỗi và \"không ngăn được mọi ca sốt xuất huyết\". Theo một trang của Bệnh viện Tâm Anh, Cục Quản lý Dược cấp phép vắc xin này tại Việt Nam vào tháng 5/2024, chỉ định cho trẻ từ 4 tuổi và người lớn, chống chỉ định với người quá mẫn với thành phần vắc xin, người suy giảm miễn dịch bẩm sinh hoặc mắc phải, người nhiễm HIV kèm bằng chứng suy giảm miễn dịch, và phụ nữ có thai hoặc đang cho con bú.",
+      "benefitHtml": "Thử nghiệm giai đoạn 3 ngẫu nhiên, mù đôi, có đối chứng giả dược của vắc xin TAK-003 (Qdenga), báo cáo kết quả 4,5 năm trên Lancet Global Health năm 2024 (tập 12, số 2, trang e257–e270): 20.099 người được chia ngẫu nhiên (13.401 dùng vắc xin, 6.698 dùng giả dược); hiệu quả chống sốt xuất huyết có xác nhận bằng xét nghiệm virus là 61,2% (khoảng tin cậy 95%: 56,0 đến 65,8) và chống ca nhập viện là 84,1% (77,8 đến 88,6). Biến cố nặng gặp ở 5,0% nhóm tiêm và 5,9% nhóm giả dược; trong 17 ca tử vong, 11 ca ở nhóm tiêm và 6 ca ở nhóm giả dược, không ca nào được đánh giá là liên quan đến vắc xin. Tổ chức Y tế Thế giới khuyến cáo TAK-003 cho trẻ 6 đến 16 tuổi ở nơi có gánh nặng bệnh và mức lây truyền cao, hai liều cách nhau 3 tháng, và nhấn mạnh vắc xin nằm trong chiến lược chung có kiểm soát muỗi và &quot;không ngăn được mọi ca sốt xuất huyết&quot;. Theo một trang của Bệnh viện Tâm Anh, Cục Quản lý Dược cấp phép vắc xin này tại Việt Nam vào tháng 5/2024, chỉ định cho trẻ từ 4 tuổi và người lớn, chống chỉ định với người quá mẫn với thành phần vắc xin, người suy giảm miễn dịch bẩm sinh hoặc mắc phải, người nhiễm HIV kèm bằng chứng suy giảm miễn dịch, và phụ nữ có thai hoặc đang cho con bú.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Tricou V và cs. (2024). Long-term efficacy and safety of a tetravalent dengue vaccine (TAK-003): 4.5-year results from a phase 3, randomised, double-blind, placebo-controlled trial. The Lancet Global Health 12(2):e257–e270 (số liệu đọc từ bản tóm tắt trên cơ sở dữ liệu BVS): <https://pesquisa.bvsalud.org/brasil/resource/pt/mdl-38245116>; Tổ chức Y tế Thế giới, trang bệnh sốt xuất huyết của Chương trình tiêm chủng (khuyến cáo TAK-003 cho trẻ 6 đến 16 tuổi, hai liều cách nhau 3 tháng, tiền thẩm định ngày 10/5/2024): <https://www.who.int/teams/immunization-vaccines-and-biologicals/diseases/dengue>; Bệnh viện Đa khoa Tâm Anh, trang vắc xin Qdenga (cấp phép tháng 5/2024, chỉ định từ 4 tuổi, chống chỉ định, giá tham khảo): <https://tamanhhospital.vn/tiem-chung/vac-xin-qdenga/>. Tra ngày 5/11/2026.",
+        "html": "Tricou V và cs. (2024). Long-term efficacy and safety of a tetravalent dengue vaccine (TAK-003): 4.5-year results from a phase 3, randomised, double-blind, placebo-controlled trial. The Lancet Global Health 12(2):e257–e270 (số liệu đọc từ bản tóm tắt trên cơ sở dữ liệu BVS): <a href=\"https://pesquisa.bvsalud.org/brasil/resource/pt/mdl-38245116\">https://pesquisa.bvsalud.org/brasil/resource/pt/mdl-38245116</a>; Tổ chức Y tế Thế giới, trang bệnh sốt xuất huyết của Chương trình tiêm chủng (khuyến cáo TAK-003 cho trẻ 6 đến 16 tuổi, hai liều cách nhau 3 tháng, tiền thẩm định ngày 10/5/2024): <a href=\"https://www.who.int/teams/immunization-vaccines-and-biologicals/diseases/dengue\">https://www.who.int/teams/immunization-vaccines-and-biologicals/diseases/dengue</a>; Bệnh viện Đa khoa Tâm Anh, trang vắc xin Qdenga (cấp phép tháng 5/2024, chỉ định từ 4 tuổi, chống chỉ định, giá tham khảo): <a href=\"https://tamanhhospital.vn/tiem-chung/vac-xin-qdenga/\">https://tamanhhospital.vn/tiem-chung/vac-xin-qdenga/</a>. Tra ngày 5/11/2026.",
+        "urls": [
+          "https://pesquisa.bvsalud.org/brasil/resource/pt/mdl-38245116",
+          "https://www.who.int/teams/immunization-vaccines-and-biologicals/diseases/dengue",
+          "https://tamanhhospital.vn/tiem-chung/vac-xin-qdenga/"
+        ]
+      },
+      "note": "Hạng A vì kết quả đến từ thử nghiệm ngẫu nhiên có đối chứng giả dược với cỡ mẫu lớn; mục A này chỉ đúng với phần hiệu quả và an toàn trong thử nghiệm. Ba giới hạn. Một: thử nghiệm làm ở nhiều nước, không phải riêng ở Việt Nam, và khuyến cáo của WHO dành cho trẻ 6 đến 16 tuổi ở nơi lây truyền cao, hẹp hơn chỉ định được cấp phép ở Việt Nam (từ 4 tuổi và người lớn); thông tin cấp phép và chỉ định ở Việt Nam tôi chỉ đọc qua trang của một bệnh viện, chưa đọc quyết định cấp phép của Cục Quản lý Dược, nên cần hỏi lại cơ sở tiêm. Hai: tôi không có số liệu theo từng nhóm tuổi hay theo người từng mắc hay chưa mắc trong bản tóm tắt đã đọc (trang bệnh viện nêu hiệu quả thấp hơn ở người từng mắc, nhưng đó là số thứ cấp nên tôi không chép). Ba: vắc xin chưa nằm trong chương trình tiêm chủng mở rộng, nên đây là khoản tự chi trả. Quyết định tiêm hay không nên bàn với bác sĩ, nhất là với người từng mắc sốt xuất huyết, người có bệnh nền hoặc đang dùng thuốc ức chế miễn dịch.",
+      "noteHtml": "<p>Hạng A vì kết quả đến từ thử nghiệm ngẫu nhiên có đối chứng giả dược với cỡ mẫu lớn; mục A này chỉ đúng với phần hiệu quả và an toàn trong thử nghiệm. Ba giới hạn. Một: thử nghiệm làm ở nhiều nước, không phải riêng ở Việt Nam, và khuyến cáo của WHO dành cho trẻ 6 đến 16 tuổi ở nơi lây truyền cao, hẹp hơn chỉ định được cấp phép ở Việt Nam (từ 4 tuổi và người lớn); thông tin cấp phép và chỉ định ở Việt Nam tôi chỉ đọc qua trang của một bệnh viện, chưa đọc quyết định cấp phép của Cục Quản lý Dược, nên cần hỏi lại cơ sở tiêm. Hai: tôi không có số liệu theo từng nhóm tuổi hay theo người từng mắc hay chưa mắc trong bản tóm tắt đã đọc (trang bệnh viện nêu hiệu quả thấp hơn ở người từng mắc, nhưng đó là số thứ cấp nên tôi không chép). Ba: vắc xin chưa nằm trong chương trình tiêm chủng mở rộng, nên đây là khoản tự chi trả. Quyết định tiêm hay không nên bàn với bác sĩ, nhất là với người từng mắc sốt xuất huyết, người có bệnh nền hoặc đang dùng thuốc ức chế miễn dịch.</p>\n"
+    },
+    {
+      "id": "entry-gia-cam-om-hoac-chet-khong-an-khong-giet-mo-khong-ban",
+      "legacyId": "35-10",
+      "chapterNum": 35,
+      "chapterSlug": "35-bao-lu-nang-nong-va-muoi",
+      "n": 10,
+      "title": "Gia cầm ốm hoặc chết: không ăn, không giết mổ, không bán, báo thú y; đi chợ gia cầm sống thì đeo khẩu trang và rửa tay bằng xà phòng",
+      "tags": {
+        "money": "0",
+        "time": "ít",
+        "will": "ít",
+        "benefit": "lớn",
+        "lens": "tử-vong"
+      },
+      "grade": "C",
+      "cost": "Không tốn tiền, trừ khoản thiệt do bỏ con gia cầm ốm. Khó ở chỗ nhiều hộ nuôi nhỏ lẻ không nỡ bỏ và vẫn giết mổ ăn để khỏi phí.",
+      "costHtml": "Không tốn tiền, trừ khoản thiệt do bỏ con gia cầm ốm. Khó ở chỗ nhiều hộ nuôi nhỏ lẻ không nỡ bỏ và vẫn giết mổ ăn để khỏi phí.",
+      "plain": "Gia cầm ốm hoặc chết thì đừng ăn, đừng giết mổ, đừng đem bán, hãy báo chính quyền và thú y. Ăn chín, uống sôi, rửa tay bằng xà phòng. Vào chợ gia cầm sống thì đeo khẩu trang. Sốt, ho, đau ngực hoặc khó thở sau khi tiếp xúc gia cầm thì đi khám ngay.",
+      "plainHtml": "Gia cầm ốm hoặc chết thì đừng ăn, đừng giết mổ, đừng đem bán, hãy báo chính quyền và thú y. Ăn chín, uống sôi, rửa tay bằng xà phòng. Vào chợ gia cầm sống thì đeo khẩu trang. Sốt, ho, đau ngực hoặc khó thở sau khi tiếp xúc gia cầm thì đi khám ngay.",
+      "benefit": "Bộ Y tế, trong khuyến cáo đăng ngày 8/4/2024 sau khi Việt Nam ghi nhận ca nhiễm cúm A/H9 và cúm A/H5N1 ở người, trong đó một bệnh nhân A/H5N1 tử vong: không ăn gia cầm ốm, chết hoặc không rõ nguồn gốc; ăn chín, uống sôi và rửa tay bằng xà phòng trước khi ăn; không giết mổ, vận chuyển hay mua bán gia cầm và sản phẩm gia cầm không rõ nguồn gốc; hạn chế tiếp xúc hoặc ăn động vật hoang dã, đặc biệt là chim; gia cầm ốm hoặc chết thì không giết mổ, không sử dụng, báo ngay cho chính quyền địa phương và đơn vị thú y; người chăn nuôi, buôn bán, vận chuyển, giết mổ phải tuân thủ nghiêm các biện pháp phòng dịch thường quy; vào chợ gia cầm sống nên đeo khẩu trang và rửa tay bằng xà phòng sau khi tiếp xúc gia cầm hoặc sau khi đi chợ; có sốt, ho, đau ngực, khó thở thì đến cơ sở y tế ngay. Cùng bài nêu hiện chưa có thuốc điều trị đặc hiệu hay vắc xin phòng bệnh cho người.",
+      "benefitHtml": "Bộ Y tế, trong khuyến cáo đăng ngày 8/4/2024 sau khi Việt Nam ghi nhận ca nhiễm cúm A/H9 và cúm A/H5N1 ở người, trong đó một bệnh nhân A/H5N1 tử vong: không ăn gia cầm ốm, chết hoặc không rõ nguồn gốc; ăn chín, uống sôi và rửa tay bằng xà phòng trước khi ăn; không giết mổ, vận chuyển hay mua bán gia cầm và sản phẩm gia cầm không rõ nguồn gốc; hạn chế tiếp xúc hoặc ăn động vật hoang dã, đặc biệt là chim; gia cầm ốm hoặc chết thì không giết mổ, không sử dụng, báo ngay cho chính quyền địa phương và đơn vị thú y; người chăn nuôi, buôn bán, vận chuyển, giết mổ phải tuân thủ nghiêm các biện pháp phòng dịch thường quy; vào chợ gia cầm sống nên đeo khẩu trang và rửa tay bằng xà phòng sau khi tiếp xúc gia cầm hoặc sau khi đi chợ; có sốt, ho, đau ngực, khó thở thì đến cơ sở y tế ngay. Cùng bài nêu hiện chưa có thuốc điều trị đặc hiệu hay vắc xin phòng bệnh cho người.",
+      "vnLaw": "",
+      "vnLawHtml": "",
+      "sources": {
+        "raw": "Báo Lào Cai điện tử (8/4/2024), Bộ Y tế hướng dẫn cách phòng cúm gia cầm lây sang người: <https://baolaocai.vn/bo-y-te-huong-dan-cach-phong-cum-gia-cam-lay-sang-nnguoi-post382540.html>. Tra ngày 5/11/2026.",
+        "html": "Báo Lào Cai điện tử (8/4/2024), Bộ Y tế hướng dẫn cách phòng cúm gia cầm lây sang người: <a href=\"https://baolaocai.vn/bo-y-te-huong-dan-cach-phong-cum-gia-cam-lay-sang-nnguoi-post382540.html\">https://baolaocai.vn/bo-y-te-huong-dan-cach-phong-cum-gia-cam-lay-sang-nnguoi-post382540.html</a>. Tra ngày 5/11/2026.",
+        "urls": [
+          "https://baolaocai.vn/bo-y-te-huong-dan-cach-phong-cum-gia-cam-lay-sang-nnguoi-post382540.html"
+        ]
+      },
+      "note": "Bài đăng lại khuyến cáo của Bộ Y tế vào đầu năm 2024; hướng dẫn mới hơn có thể đã thay đổi, và thông tin \"chưa có vắc xin cho người\" cũng cần tra lại. Bài không nêu cụ thể trứng và thịt gia cầm phải nấu tới mức nào, chỉ nói \"ăn chín, uống sôi\", nên tôi không thêm nhiệt độ hay thời gian. Ba chỗ hay sai. Một: thấy gà vịt ốm thì vội làm thịt \"cho đỡ phí\" rồi bán hoặc ăn. Hai: để trẻ nhỏ chơi với gà, vịt, chim trong sân hoặc nhặt gia cầm chết. Ba: sau khi tiếp xúc gia cầm bệnh mà bị sốt, ho thì nghĩ là cảm thường và tự mua thuốc về uống; khi đi khám phải nói rõ mình đã tiếp xúc gia cầm.",
+      "noteHtml": "<p>Bài đăng lại khuyến cáo của Bộ Y tế vào đầu năm 2024; hướng dẫn mới hơn có thể đã thay đổi, và thông tin &quot;chưa có vắc xin cho người&quot; cũng cần tra lại. Bài không nêu cụ thể trứng và thịt gia cầm phải nấu tới mức nào, chỉ nói &quot;ăn chín, uống sôi&quot;, nên tôi không thêm nhiệt độ hay thời gian. Ba chỗ hay sai. Một: thấy gà vịt ốm thì vội làm thịt &quot;cho đỡ phí&quot; rồi bán hoặc ăn. Hai: để trẻ nhỏ chơi với gà, vịt, chim trong sân hoặc nhặt gia cầm chết. Ba: sau khi tiếp xúc gia cầm bệnh mà bị sốt, ho thì nghĩ là cảm thường và tự mua thuốc về uống; khi đi khám phải nói rõ mình đã tiếp xúc gia cầm.</p>\n"
+    }
+  ]
+}

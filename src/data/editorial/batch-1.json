@@ -1,0 +1,88 @@
+{
+  "chapters": [
+    {
+      "num": 1,
+      "pillarId": "suc-khoe-tuoi-tho",
+      "deck": "Những biện pháp có bằng chứng vững giúp phòng tai nạn sinh hoạt, giao thông, tiêm ngừa đúng và phát hiện sớm bệnh nặng.",
+      "highlights": [
+        "Thắt dây an toàn cả hai hàng ghế và đội mũ cài quai giảm mạnh tử vong.",
+        "Không sạc xe điện trong nhà, tránh nấm mọc hoang và không qua đường ngập chảy xiết.",
+        "Đo huyết áp tại nhà, tầm soát đái tháo đường, viêm gan B và ung thư đúng tuổi."
+      ],
+      "quickWinIds": [
+        "entry-that-day-an-toan-ca-ghe-truoc-lan-ghe-sau",
+        "entry-dung-hai-dung-mua-dung-an-nam-moc-hoang-moi-meo-nhan"
+      ]
+    },
+    {
+      "num": 2,
+      "pillarId": "suc-khoe-tuoi-tho",
+      "deck": "Cách điều chỉnh những thói quen ăn uống, vận động, ngủ nghỉ và cai chất gây hại dựa trên nghiên cứu dài hạn.",
+      "highlights": [
+        "Cai thuốc lá bằng ngày bỏ hẳn kết hợp thuốc hỗ trợ và giữ nhà không khói thuốc.",
+        "Dùng muối giảm natri, ăn đủ rau quả và giảm đồ uống có đường, thịt chế biến.",
+        "Đi bộ 7.000–8.000 bước mỗi ngày, uống thuốc bệnh mạn đều và tránh ngủ trưa quá dài."
+      ],
+      "quickWinIds": [
+        "entry-khong-hut-trong-nha-va-tren-xe-cung-dung-de-khach-hut",
+        "entry-ruou-bia-uong-it-nhat-co-the-va-biet-rang-muc-an"
+      ]
+    },
+    {
+      "num": 3,
+      "pillarId": "nang-luong-thoi-gian",
+      "deck": "Giữ sức chú ý, chất lượng giấc ngủ và sự bình tĩnh hằng ngày bằng những thay đổi nhỏ đã qua thử nghiệm.",
+      "highlights": [
+        "Gom thông báo theo khung giờ cố định và làm từng việc một để giữ sự chú ý.",
+        "Ngủ đủ 7–8 tiếng, giữ giờ thức cố định và ngưng caffeine ít nhất 6 giờ trước ngủ.",
+        "Chợp mắt 10 phút buổi chiều và làm dịu cơ thể thay vì xả giận mạnh."
+      ],
+      "quickWinIds": [
+        "entry-ngu-du-7-den-8-tieng-dung-coi-6-tieng-la-du",
+        "entry-tat-thong-bao-khong-can-thiet-de-dien-thoai-ra-ngoai-tam"
+      ]
+    },
+    {
+      "num": 4,
+      "pillarId": "nang-luong-thoi-gian",
+      "deck": "Phương pháp lấy lại thời gian dựa trên bằng chứng về lập kế hoạch cụ thể, cắt cuộc họp và hạn chế trì hoãn.",
+      "highlights": [
+        "Viết rõ giờ, chỗ bắt đầu và đặt sẵn điều kiện dừng trước khi làm việc lớn.",
+        "Ước thời gian theo việc tương tự đã làm thật và chia nhỏ việc lớn thành từng bước.",
+        "Cắt bớt họp không cần thiết, họp ngắn kiểu đứng và đặt giới hạn cứng cho video ngắn."
+      ],
+      "quickWinIds": [
+        "entry-viet-dinh-lam-thanh-may-gio-o-dau-gap-chuyen-gi-thi",
+        "entry-dat-gioi-han-cung-cho-video-ngan-va-luot-vo-dinh"
+      ]
+    },
+    {
+      "num": 5,
+      "pillarId": "tien-bac-su-nghiep",
+      "deck": "Bảo vệ túi tiền theo luật Việt Nam và số liệu thực tế: từ gói cước, thuế, bảo hiểm đến đầu tư.",
+      "highlights": [
+        "Tắt gia hạn tự động, so lại gói cước mỗi năm và quyết toán thuế đủ giảm trừ.",
+        "Giữ quỹ dự phòng rút trong ngày, trả đủ dư nợ thẻ và tránh bẫy lãi cao.",
+        "Đầu tư dài hạn qua quỹ chỉ số phí thấp, ít giao dịch và đọc kỹ hợp đồng."
+      ],
+      "quickWinIds": [
+        "entry-moi-nam-lam-mot-lan-quyet-toan-thue-thu-nhap-ca-nhan",
+        "entry-tra-du-du-no-the-moi-thang-neu-buoc-phai-vay-doi"
+      ]
+    },
+    {
+      "num": 6,
+      "pillarId": "nang-luong-thoi-gian",
+      "deck": "Điểm mặt những viên uống, xét nghiệm và mẹo sức khỏe phổ biến nhưng thử nghiệm cho thấy lợi ích bằng không.",
+      "highlights": [
+        "Đa vitamin, dầu cá, vitamin C hay glucosamine đều không chứng minh được lợi ích như kỳ vọng.",
+        "Không chụp PET-CT toàn thân hay khám tổng quát đại trà thay cho sàng lọc đúng tuổi.",
+        "Đừng để chatbot AI tự phán bệnh, phán luật và tránh tốn tiền cho đồ thải độc."
+      ],
+      "quickWinIds": [
+        "entry-dung-de-chatbot-ai-tu-phan-benh-va-phan-luat-tim-dung",
+        "entry-dung-mong-an-sang-hay-nhin-an-16-8-giup-ban-giam"
+      ]
+    }
+  ]
+}

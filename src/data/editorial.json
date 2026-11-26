@@ -1,0 +1,596 @@
+{
+  "chapters": {
+    "01-dung-chet-som": {
+      "num": 1,
+      "slug": "01-dung-chet-som",
+      "pillarId": "suc-khoe-tuoi-tho",
+      "deck": "Những biện pháp có bằng chứng vững giúp phòng tai nạn sinh hoạt, giao thông, tiêm ngừa đúng và phát hiện sớm bệnh nặng.",
+      "highlights": [
+        "Thắt dây an toàn cả hai hàng ghế và đội mũ cài quai giảm mạnh tử vong.",
+        "Không sạc xe điện trong nhà, tránh nấm mọc hoang và không qua đường ngập chảy xiết.",
+        "Đo huyết áp tại nhà, tầm soát đái tháo đường, viêm gan B và ung thư đúng tuổi."
+      ],
+      "quickWinIds": [
+        "entry-that-day-an-toan-ca-ghe-truoc-lan-ghe-sau",
+        "entry-dung-hai-dung-mua-dung-an-nam-moc-hoang-moi-meo-nhan"
+      ]
+    },
+    "02-dung-chet-dan": {
+      "num": 2,
+      "slug": "02-dung-chet-dan",
+      "pillarId": "suc-khoe-tuoi-tho",
+      "deck": "Cách điều chỉnh những thói quen ăn uống, vận động, ngủ nghỉ và cai chất gây hại dựa trên nghiên cứu dài hạn.",
+      "highlights": [
+        "Cai thuốc lá bằng ngày bỏ hẳn kết hợp thuốc hỗ trợ và giữ nhà không khói thuốc.",
+        "Dùng muối giảm natri, ăn đủ rau quả và giảm đồ uống có đường, thịt chế biến.",
+        "Đi bộ 7.000–8.000 bước mỗi ngày, uống thuốc bệnh mạn đều và tránh ngủ trưa quá dài."
+      ],
+      "quickWinIds": [
+        "entry-khong-hut-trong-nha-va-tren-xe-cung-dung-de-khach-hut",
+        "entry-ruou-bia-uong-it-nhat-co-the-va-biet-rang-muc-an"
+      ]
+    },
+    "03-dung-lang-phi-suc-luc": {
+      "num": 3,
+      "slug": "03-dung-lang-phi-suc-luc",
+      "pillarId": "nang-luong-thoi-gian",
+      "deck": "Giữ sức chú ý, chất lượng giấc ngủ và sự bình tĩnh hằng ngày bằng những thay đổi nhỏ đã qua thử nghiệm.",
+      "highlights": [
+        "Gom thông báo theo khung giờ cố định và làm từng việc một để giữ sự chú ý.",
+        "Ngủ đủ 7–8 tiếng, giữ giờ thức cố định và ngưng caffeine ít nhất 6 giờ trước ngủ.",
+        "Chợp mắt 10 phút buổi chiều và làm dịu cơ thể thay vì xả giận mạnh."
+      ],
+      "quickWinIds": [
+        "entry-ngu-du-7-den-8-tieng-dung-coi-6-tieng-la-du",
+        "entry-tat-thong-bao-khong-can-thiet-de-dien-thoai-ra-ngoai-tam"
+      ]
+    },
+    "04-dung-lang-phi-thoi-gian": {
+      "num": 4,
+      "slug": "04-dung-lang-phi-thoi-gian",
+      "pillarId": "nang-luong-thoi-gian",
+      "deck": "Phương pháp lấy lại thời gian dựa trên bằng chứng về lập kế hoạch cụ thể, cắt cuộc họp và hạn chế trì hoãn.",
+      "highlights": [
+        "Viết rõ giờ, chỗ bắt đầu và đặt sẵn điều kiện dừng trước khi làm việc lớn.",
+        "Ước thời gian theo việc tương tự đã làm thật và chia nhỏ việc lớn thành từng bước.",
+        "Cắt bớt họp không cần thiết, họp ngắn kiểu đứng và đặt giới hạn cứng cho video ngắn."
+      ],
+      "quickWinIds": [
+        "entry-viet-dinh-lam-thanh-may-gio-o-dau-gap-chuyen-gi-thi",
+        "entry-dat-gioi-han-cung-cho-video-ngan-va-luot-vo-dinh"
+      ]
+    },
+    "05-dung-lang-phi-tien": {
+      "num": 5,
+      "slug": "05-dung-lang-phi-tien",
+      "pillarId": "tien-bac-su-nghiep",
+      "deck": "Bảo vệ túi tiền theo luật Việt Nam và số liệu thực tế: từ gói cước, thuế, bảo hiểm đến đầu tư.",
+      "highlights": [
+        "Tắt gia hạn tự động, so lại gói cước mỗi năm và quyết toán thuế đủ giảm trừ.",
+        "Giữ quỹ dự phòng rút trong ngày, trả đủ dư nợ thẻ và tránh bẫy lãi cao.",
+        "Đầu tư dài hạn qua quỹ chỉ số phí thấp, ít giao dịch và đọc kỹ hợp đồng."
+      ],
+      "quickWinIds": [
+        "entry-moi-nam-lam-mot-lan-quyet-toan-thue-thu-nhap-ca-nhan",
+        "entry-tra-du-du-no-the-moi-thang-neu-buoc-phai-vay-doi"
+      ]
+    },
+    "06-nhung-thu-vo-dung": {
+      "num": 6,
+      "slug": "06-nhung-thu-vo-dung",
+      "pillarId": "nang-luong-thoi-gian",
+      "deck": "Điểm mặt những viên uống, xét nghiệm và mẹo sức khỏe phổ biến nhưng thử nghiệm cho thấy lợi ích bằng không.",
+      "highlights": [
+        "Đa vitamin, dầu cá, vitamin C hay glucosamine đều không chứng minh được lợi ích như kỳ vọng.",
+        "Không chụp PET-CT toàn thân hay khám tổng quát đại trà thay cho sàng lọc đúng tuổi.",
+        "Đừng để chatbot AI tự phán bệnh, phán luật và tránh tốn tiền cho đồ thải độc."
+      ],
+      "quickWinIds": [
+        "entry-dung-de-chatbot-ai-tu-phan-benh-va-phan-luat-tim-dung",
+        "entry-dung-mong-an-sang-hay-nhin-an-16-8-giup-ban-giam"
+      ]
+    },
+    "07-khong-co-tien-thi-song-the-nao": {
+      "num": 7,
+      "slug": "07-khong-co-tien-thi-song-the-nao",
+      "pillarId": "tien-bac-su-nghiep",
+      "deck": "Khi thu nhập đứt gãy, đi đúng thứ tự thủ tục giúp bạn giữ trọn quyền lợi bảo hiểm, trợ giúp và việc làm.",
+      "highlights": [
+        "Nộp hồ sơ thất nghiệp trong 3 tháng để nhận trợ cấp và thẻ BHYT.",
+        "Kiện đòi lương được miễn án phí; tra cứu trợ giúp pháp lý nếu thuộc diện.",
+        "Tận dụng quỹ học nghề miễn phí; từ chối chỗ giữ giấy tờ, đòi đặt cọc."
+      ],
+      "quickWinIds": [
+        "entry-tim-viec-co-phuong-phap-hoc-ky-nang-dat-muc-tieu-nho",
+        "entry-mat-viec-thi-nop-ho-so-tro-cap-that-nghiep-ngay-han"
+      ]
+    },
+    "08-dung-tu-chuoc-hoa-vao-than": {
+      "num": 8,
+      "slug": "08-dung-tu-chuoc-hoa-vao-than",
+      "pillarId": "phap-luat-an-toan",
+      "deck": "Hiểu đúng ranh giới pháp luật Việt Nam giúp bạn giữ trọn tiền bạc, tài sản và tự do trước rủi ro.",
+      "highlights": [
+        "Nghi bị lừa chuyển tiền hãy gọi 113 ngay; luôn cúp máy gọi lại số cũ.",
+        "Đọc kỹ trước khi ký giấy, ghi âm chuyện tiền bạc, gọi luật sư nếu bị giữ.",
+        "Dừng lại cứu người khi tai nạn, tuyệt đối không lái xe sau khi uống cồn."
+      ],
+      "quickWinIds": [
+        "entry-moi-nam-tu-kiem-tra-bao-cao-tin-dung-mot-lan-tim",
+        "entry-doc-het-to-giay-truoc-khi-ky-khong-ky-ho-khong-ky"
+      ]
+    },
+    "09-ranh-gioi-phap-luat-nguoi-thuong-de-vap": {
+      "num": 9,
+      "slug": "09-ranh-gioi-phap-luat-nguoi-thuong-de-vap",
+      "pillarId": "phap-luat-an-toan",
+      "deck": "Nhiều thói quen tưởng vô hại trên mạng hay ngoài đời đều mang mức phạt nặng hoặc án tù rõ ràng.",
+      "highlights": [
+        "Không chuyển tiếp tin chưa kiểm chứng, ảnh chế xúc phạm hay lưu tài liệu cấm.",
+        "Không cho thuê thẻ ngân hàng, căn cước hay đứng tên làm hồ sơ vay hộ.",
+        "Tránh đánh bạc từ 5 triệu đồng, giữ người đòi nợ hay cất công cụ hỗ trợ."
+      ],
+      "quickWinIds": [
+        "entry-tin-bao-dich-cong-an-khong-ro-that-gia-thi-khong-chuyen",
+        "entry-viec-nhe-luong-cao-ma-bat-ban-dung-the-cua-minh-de"
+      ]
+    },
+    "10-yeu-va-ket-hon-co-dang-khong": {
+      "num": 10,
+      "slug": "10-yeu-va-ket-hon-co-dang-khong",
+      "pillarId": "tinh-yeu-gia-dinh",
+      "deck": "Nhìn hôn nhân qua dữ liệu quan hệ, thời gian việc nhà và luật tài sản giúp bạn lựa chọn tỉnh táo.",
+      "highlights": [
+        "Chất lượng quan hệ đo bằng cảm giác được tôn trọng, không qua lý lịch đối phương.",
+        "Thỏa thuận rõ việc nhà, tài sản riêng, tiền cho tặng và nợ trước khi cưới.",
+        "Tổ chức đám cưới vẫn phải đăng ký kết hôn; bế tắc nên đi trị liệu cặp đôi."
+      ],
+      "quickWinIds": [
+        "entry-quan-he-tot-hay-xau-thi-do-bang-cam-giac-cua-chinh",
+        "entry-gio-lam-viec-nha-la-mot-khoan-tien-dem-truoc-chia-truoc"
+      ]
+    },
+    "11-nhung-vach-do-nguoi-lam-ky-thuat-hay-vap": {
+      "num": 11,
+      "slug": "11-nhung-vach-do-nguoi-lam-ky-thuat-hay-vap",
+      "pillarId": "phap-luat-an-toan",
+      "deck": "Một đoạn mã chạy trơn tru vẫn có thể thành chứng cứ nếu người làm kỹ thuật vượt ranh giới pháp luật.",
+      "highlights": [
+        "Hỏi rõ nguồn tiền, mục đích trước khi nhận việc; tránh app cờ bạc, lừa đảo.",
+        "Không cào dữ liệu sau đăng nhập hay kiểm thử hệ thống khi chưa có văn bản.",
+        "Nghỉ việc phải bàn giao tài khoản, không mang mã nguồn đi, tuân thủ giấy phép GPL."
+      ],
+      "quickWinIds": [
+        "entry-truoc-khi-nhan-lam-hoi-ro-ai-tra-tien-san-pham-dung",
+        "entry-nghi-viec-thi-ban-giao-quyen-truy-cap-khong-xoa-du-lieu"
+      ]
+    },
+    "12-kinh-doanh-nho-mo-van-hanh-dong": {
+      "num": 12,
+      "slug": "12-kinh-doanh-nho-mo-van-hanh-dong",
+      "pillarId": "tien-bac-su-nghiep",
+      "deck": "Biết rõ giới hạn trách nhiệm, nghĩa vụ thuế và cách rút lui giúp người kinh doanh nhỏ tránh mất trắng.",
+      "highlights": [
+        "Chỉ bỏ vốn chấp nhận mất, không bảo lãnh cá nhân và chọn đúng loại hình.",
+        "Khai thuế đúng hạn, xuất hóa đơn thật và ký hợp đồng lao động bằng văn bản.",
+        "Giữ hóa đơn nhập hàng, không nói thực phẩm chữa bệnh, giải thể đúng luật khi đóng."
+      ],
+      "quickWinIds": [
+        "entry-chi-bo-vao-viec-kinh-doanh-so-tien-mat-het-van-con",
+        "entry-khong-ky-bao-lanh-ca-nhan-cho-khoan-vay-cua-cong-ty"
+      ]
+    },
+    "13-cap-cuu-nhung-phut-quyet-dinh": {
+      "num": 13,
+      "slug": "13-cap-cuu-nhung-phut-quyet-dinh",
+      "pillarId": "khan-cap-bien-co",
+      "deck": "Nhớ đúng số cấp cứu Việt Nam và bước xử trí đầu tiên giúp bạn kịp thời cứu người trước khi xe tới.",
+      "highlights": [
+        "Ghi nhớ bốn số Việt Nam: 115 cấp cứu, 113 công an, 114 cứu hỏa, 112 cứu nạn.",
+        "Gặp người ngừng thở gọi 115 và ép tim ngay; nghi đột quỵ đừng chờ, đừng tự chở.",
+        "Rửa bỏng bằng nước sạch chảy 20 phút, không bôi kem đánh răng hay nước mắm."
+      ],
+      "quickWinIds": [
+        "entry-nguoi-guc-goi-khong-tinh-khong-tho-binh-thuong-ep-tim-ngoai",
+        "entry-bong-lam-mat-bang-nuoc-sach-chay-20-phut-khong-boi-kem"
+      ]
+    },
+    "14-nhung-tai-khoan-va-du-lieu-cua-ban": {
+      "num": 14,
+      "slug": "14-nhung-tai-khoan-va-du-lieu-cua-ban",
+      "pillarId": "phap-luat-an-toan",
+      "deck": "Mười phút siết chặt bảo mật hôm nay giúp bạn giữ an toàn tài khoản, tiền bạc và quyền dữ liệu cá nhân.",
+      "highlights": [
+        "Bật xác thực hai lớp trên máy thay vì tin nhắn; đặt mật khẩu riêng cho hộp thư.",
+        "Mất điện thoại phải khóa SIM trước, rồi khóa ngân hàng; thẻ bị trừ lạ gọi khóa ngay.",
+        "Từ 01/01/2026, bạn có quyền gửi email yêu cầu xem, sửa hoặc xóa dữ liệu cá nhân."
+      ],
+      "quickWinIds": [
+        "entry-mat-khau-dung-ma-van-mat-tai-khoan-bat-xac-thuc-hai",
+        "entry-vao-muc-thiet-bi-va-ung-dung-ben-thu-ba-dang-xuat"
+      ]
+    },
+    "15-thue-va-mua-nha": {
+      "num": 15,
+      "slug": "15-thue-va-mua-nha",
+      "pillarId": "tien-bac-su-nghiep",
+      "deck": "Kiểm tra đúng giấy tờ trước khi ký và giữ chứng từ thanh toán giúp bạn bảo vệ khoản chi lớn nhất đời.",
+      "highlights": [
+        "Ghi rõ tiền cọc, hạn trả cọc trong hợp đồng và chỉ chuyển cho người đứng tên.",
+        "Trước khi đặt bút mua nhà, tự kiểm tra trang thay đổi sổ, giải chấp và quy hoạch.",
+        "Mua nhà hình thành trong tương lai chỉ đặt cọc tối đa 5% và phải có bảo lãnh."
+      ],
+      "quickWinIds": [
+        "entry-nha-bi-ban-khi-dang-thue-hop-dong-thue-di-theo-nha",
+        "entry-hop-dong-mau-va-phu-luc-in-ban-da-cong-khai-ra"
+      ]
+    },
+    "16-benh-man-tinh-song-tiep-the-nao": {
+      "num": 16,
+      "slug": "16-benh-man-tinh-song-tiep-the-nao",
+      "pillarId": "suc-khoe-tuoi-tho",
+      "deck": "Hiểu đúng quyền lợi bảo hiểm y tế, giữ đơn dài ngày và theo dõi chỉ số giúp bạn kiểm soát bệnh mạn tính.",
+      "highlights": [
+        "Bệnh mạn tính ổn định thuộc danh mục được kê đơn tới 90 ngày, lĩnh trong 5 ngày.",
+        "Khám tại trạm y tế xã hưởng 100% BHYT và giữ hồ sơ theo dõi bệnh mạn tính.",
+        "Không bỏ thuốc theo đơn để thử thực phẩm bảo vệ sức khỏe; giữ sổ ghi chỉ số."
+      ],
+      "quickWinIds": [
+        "entry-tiem-chung-va-kham-suc-khoe-dinh-ky-nguoi-co-benh-man",
+        "entry-kham-dinh-ky-o-tram-y-te-xa-huong-100-chi-phi"
+      ]
+    },
+    "17-trong-nha-co-nguoi-cao-tuoi": {
+      "num": 17,
+      "slug": "17-trong-nha-co-nguoi-cao-tuoi",
+      "pillarId": "tinh-yeu-gia-dinh",
+      "deck": "Lo sớm giấy tờ, khóa chặt tiền dưỡng già và nhận biết dấu hiệu bệnh giúp bạn bảo vệ cha mẹ khi tuổi cao.",
+      "highlights": [
+        "Lập giấy ủy quyền ghi rõ thời hạn và viết di chúc khi cha mẹ còn minh mẫn.",
+        "Mở tài khoản đồng sở hữu hai tên để giữ tiền dưỡng già, tránh lời mời lãi cao.",
+        "Quên việc mới xảy ra hay lạc đường cần đi khám chuyên khoa, đừng coi là lẫn."
+      ],
+      "quickWinIds": [
+        "entry-tien-duong-gia-mot-tai-khoan-hai-ten-mo-o-quay-nguyen",
+        "entry-uy-quyen-lam-giay-khi-ong-ba-con-ky-duoc-ghi-ro"
+      ]
+    },
+    "18-nuoi-con-tien-bac-va-thoi-gian": {
+      "num": 18,
+      "slug": "18-nuoi-con-tien-bac-va-thoi-gian",
+      "pillarId": "tinh-yeu-gia-dinh",
+      "deck": "Tính đủ các khoản pháp luật chi trả thay và quỹ thời gian chăm con giúp bạn quyết định bằng con số thực tế.",
+      "highlights": [
+        "Kiểm đủ trợ cấp sinh con, mức giảm trừ thuế mới và thẻ BHYT trẻ dưới 6 tuổi.",
+        "Mẹ nghỉ thai sản 6 tháng, con thứ hai 7 tháng; luật cấm sa thải khi mang thai.",
+        "Miễn học phí công lập đến hết phổ thông, nhưng cần tính kỹ quỹ thời gian chăm con."
+      ],
+      "quickWinIds": [
+        "entry-nam-khoan-phap-luat-tra-thay-khi-sinh-con-va-muc-dang",
+        "entry-mang-thai-khong-phai-ly-do-de-bi-sa-thai-cat-luong"
+      ]
+    },
+    "19-dang-lam-nghi-viec-va-tai-nan-lao-dong": {
+      "num": 19,
+      "slug": "19-dang-lam-nghi-viec-va-tai-nan-lao-dong",
+      "pillarId": "tien-bac-su-nghiep",
+      "deck": "Nắm rõ mức sàn luật lao động và giữ chứng cứ sớm giúp bạn bảo vệ trọn tiền lương, ngày phép và quyền lợi.",
+      "highlights": [
+        "Làm thêm ngày thường tối thiểu 150%, ngày nghỉ 200%, ngày lễ 300%; nhớ giữ bảng kê.",
+        "Đừng ký đơn xin nghỉ cá nhân thay cho thông báo cho thôi việc, kẻo mất trợ cấp.",
+        "Giữ một bản gốc hợp đồng lao động và kiểm tra sổ bảo hiểm xã hội mỗi quý."
+      ],
+      "quickWinIds": [
+        "entry-phep-nam-12-14-16-ngay-them-01-ngay-moi-05-nam",
+        "entry-bi-cho-nghi-nua-thang-luong-moi-nam-hoac-mot-thang-moi"
+      ]
+    },
+    "20-cham-tre-so-sinh": {
+      "num": 20,
+      "slug": "20-cham-tre-so-sinh",
+      "pillarId": "tinh-yeu-gia-dinh",
+      "deck": "Phân biệt rõ quy định pháp luật, hướng dẫn y tế và khuyến cáo quốc tế giúp bạn chăm trẻ sơ sinh an toàn hơn.",
+      "highlights": [
+        "Hỏi trước khi ra viện xem trẻ đã được tiêm viêm gan B và vitamin K1 chưa.",
+        "Trẻ dưới 3 tháng sốt từ 38°C hoặc vàng da sớm cần đi khám ngay, không chờ.",
+        "Đặt trẻ nằm ngửa trên mặt phẳng cứng; không cho trẻ dưới 1 tuổi ăn mật ong."
+      ],
+      "quickWinIds": [
+        "entry-mui-vac-xin-viem-gan-b-trong-24-gio-dau-mien-phi",
+        "entry-tiem-vitamin-k-mot-mui-trong-ngay-dau-va-cau-hoi-phai"
+      ]
+    },
+    "21-ra-nuoc-ngoai": {
+      "num": 21,
+      "slug": "21-ra-nuoc-ngoai",
+      "pillarId": "phap-luat-an-toan",
+      "deck": "Hiểu rõ giới hạn bảo hộ công dân và chuẩn bị đủ giấy tờ, bảo hiểm giúp bạn vững vàng khi ra nước ngoài.",
+      "highlights": [
+        "Lưu số trực bảo hộ (+84) 981.84.84.84 và số cơ quan đại diện tại ba nơi.",
+        "Kiểm tra hộ chiếu còn hạn ít nhất 6 tháng và đọc kỹ mục vận chuyển y tế.",
+        "Mang quá 5.000 USD hoặc 15 triệu đồng phải khai hải quan; không cho mượn hộ chiếu."
+      ],
+      "quickWinIds": [
+        "entry-luu-so-truc-bao-ho-cong-dan-vao-ba-cho-va-luu",
+        "entry-truoc-khi-mua-ve-tra-khuyen-cao-cua-bo-ngoai-giao-kiem"
+      ]
+    },
+    "22-nghi-ngoi-va-giai-tri": {
+      "num": 22,
+      "slug": "22-nghi-ngoi-va-giai-tri",
+      "pillarId": "nang-luong-thoi-gian",
+      "deck": "Tách bạch nguyên tắc an toàn nơi vui chơi và các cách vận động, hít thở có bằng chứng giúp hạ căng thẳng thực chất.",
+      "highlights": [
+        "Vào karaoke hay quán bar, hãy kiểm tra hai lối thoát hiểm mở được trước khi ngồi.",
+        "Đi bộ nhanh hoặc chạy đều giúp giảm triệu chứng trầm cảm theo tổng hợp nghiên cứu.",
+        "Đội mũ bảo hiểm khi đi xe đạp điện và tránh xông hơi sau khi uống rượu."
+      ],
+      "quickWinIds": [
+        "entry-nguoi-du-tieu-chuan-tram-cam-di-bo-nhanh-hoac-chay-tinh",
+        "entry-dap-xe-xe-dap-dien-patin-truot-van-doi-mu-bao-hiem"
+      ]
+    },
+    "23-hoc-gi-thi-dang": {
+      "num": 23,
+      "slug": "23-hoc-gi-thi-dang",
+      "pillarId": "nang-luong-thoi-gian",
+      "deck": "Đánh giá đúng giá trị bằng cấp, quyền lợi học nghề và áp dụng phương pháp tự kiểm tra giúp việc học sinh lời thật.",
+      "highlights": [
+        "Gấp sách tự trả lời và chia buổi học ra nhiều ngày giúp nhớ lâu hơn đọc lại.",
+        "Trước khi mua chứng chỉ, hỏi rõ đơn vị cấp, văn bản quy định và nơi tra cứu.",
+        "Người đang hưởng trợ cấp thất nghiệp được quỹ hỗ trợ tối đa 4,5 triệu đồng học phí."
+      ],
+      "quickWinIds": [
+        "entry-hoc-xong-mot-bai-thi-gap-sach-lai-tu-tra-loi-dung",
+        "entry-cung-chung-ay-gio-chia-ra-nhieu-ngay-thay-vi-hoc-mot"
+      ]
+    },
+    "24-di-kham": {
+      "num": 24,
+      "slug": "24-di-kham",
+      "pillarId": "suc-khoe-tuoi-tho",
+      "deck": "Hiểu đúng mức hưởng bảo hiểm theo cấp bệnh viện, quyền cấp cứu và hồ sơ bệnh án giúp bạn đi khám chủ động hơn.",
+      "highlights": [
+        "Khám tại trạm y tế hưởng 100%; tự vào nội trú chuyên sâu còn 40% mức hưởng.",
+        "Đang cấp cứu luôn được xử trí trước kể cả khi chưa kịp mang tiền hay giấy tờ.",
+        "Viết đơn giữ bản sao hồ sơ bệnh án và xin bảng kê chi phí khi ra viện."
+      ],
+      "quickWinIds": [
+        "entry-khong-tien-khong-giay-to-khong-noi-duoc-minh-la-ai-cap",
+        "entry-truoc-khi-dong-y-lam-rang-xin-bang-gia-ghi-tung-buoc"
+      ]
+    },
+    "25-nguoi-mat-roi-phai-lam-gi": {
+      "num": 25,
+      "slug": "25-nguoi-mat-roi-phai-lam-gi",
+      "pillarId": "khan-cap-bien-co",
+      "deck": "Giữa tuần đầu tang gia rối bời, trình tự pháp lý đúng giúp giữ hiện trường, khai tử kịp hạn và tránh mất tiền oan.",
+      "highlights": [
+        "Xác định chết bình thường hay bất thường trước khi gọi y tế hoặc công an.",
+        "Khai tử trong 15 ngày tại xã nơi cư trú cuối cùng trước khi chia di sản.",
+        "Xin bảng giá niêm yết trước khi đặt cọc; chỉ trả nợ trong phạm vi di sản."
+      ],
+      "quickWinIds": [
+        "entry-trong-nha-co-nguoi-mat-xac-dinh-chet-binh-thuong-hay-bat",
+        "entry-giay-bao-tu-va-trich-luc-khai-tu-ai-cap-xin-o"
+      ]
+    },
+    "26-dung-website-hay-nen-tang": {
+      "num": 26,
+      "slug": "26-dung-website-hay-nen-tang",
+      "pillarId": "tien-bac-su-nghiep",
+      "deck": "Xây website hay nền tảng bền vững cần chốt đúng giấy phép, dòng tiền và nghĩa vụ dữ liệu ngay trước khi viết mã.",
+      "highlights": [
+        "Không tự giữ tiền hộ người bán khi chưa có giấy phép trung gian thanh toán.",
+        "Mở mạng xã hội, livestream hay sàn bán hàng đều phải xin phép trước khi chạy.",
+        "Báo lộ dữ liệu trong 72 giờ và nhắc trước 07 ngày làm việc khi gia hạn."
+      ],
+      "quickWinIds": [
+        "entry-ban-goi-tu-dong-gia-han-nhac-truoc-khi-het-han-nhac",
+        "entry-dung-de-tien-cua-nguoi-mua-di-qua-tai-khoan-cua-ban"
+      ]
+    },
+    "27-mang-thai-va-sinh-de": {
+      "num": 27,
+      "slug": "27-mang-thai-va-sinh-de",
+      "pillarId": "tinh-yeu-gia-dinh",
+      "deck": "Bảo vệ mẹ và bé từ trước lúc thụ thai đến sau sinh bằng lịch khám chuẩn, dấu hiệu gọi 115 và thủ tục đúng.",
+      "highlights": [
+        "Uống axit folic trước khi có thai ít nhất 3 tháng; kiêng tuyệt đối rượu, thuốc lá.",
+        "Khám thai tối thiểu 6 lần, xét nghiệm HIV, giang mai, viêm gan B từ lần đầu.",
+        "Vỡ ối, chảy máu hoặc thai máy giảm gọi 115; khai sinh trong 60 ngày."
+      ],
+      "quickWinIds": [
+        "entry-uong-axit-folic-tu-truoc-khi-co-thai-khong-phai-tu-luc",
+        "entry-suot-thai-ky-khong-hut-thuoc-khong-uong-ruou-bia-va-nguoi"
+      ]
+    },
+    "28-dung-vi-ngoai-hinh-pha-suc-khoe": {
+      "num": 28,
+      "slug": "28-dung-vi-ngoai-hinh-pha-suc-khoe",
+      "pillarId": "suc-khoe-tuoi-tho",
+      "deck": "Làm đẹp và giữ dáng an toàn bắt đầu từ soi giấy phép cơ sở, tránh thuốc trôi nổi và không nhịn ăn cực đoan.",
+      "highlights": [
+        "Không nhịn ăn hay móc họng giảm cân; hãy kiểm soát cân bằng tăng vận động.",
+        "Chỉ tiêm chất làm đầy tại bệnh viện hoặc phòng khám có giấy phép đúng phạm vi.",
+        "Tránh sản phẩm giảm cân rao nhanh và tra phiếu công bố mỹ phẩm trước khi bôi."
+      ],
+      "quickWinIds": [
+        "entry-dung-giam-can-bang-cach-an-qua-it-nhin-an-hay-moc",
+        "entry-dung-mua-ca-phe-keo-tra-enzyme-rao-la-giam-can-nhanh"
+      ]
+    },
+    "29-ung-pho-sau-cu-soc-lon": {
+      "num": 29,
+      "slug": "29-ung-pho-sau-cu-soc-lon",
+      "pillarId": "khan-cap-bien-co",
+      "deck": "Đi qua những tuần đầu sau biến cố lớn bằng cách không ở một mình, giữ nhịp sinh hoạt và hoãn quyết định lớn.",
+      "highlights": [
+        "Không ngủ một mình sau mất người thân; đi lấy kết quả nặng cùng một người.",
+        "Hoãn bán nhà, nghỉ việc hay quyết định không lấy lại được trong ba tháng đầu.",
+        "Nộp trợ cấp thất nghiệp trong 3 tháng, giữ bảo hiểm y tế, tránh dựa vào rượu."
+      ],
+      "quickWinIds": [
+        "entry-nhung-ngay-dau-sau-khi-nguoi-than-mat-dung-ngu-mot-minh",
+        "entry-tuan-nhan-chan-doan-nang-dung-di-lay-ket-qua-mot-minh"
+      ]
+    },
+    "30-con-di-hoc": {
+      "num": 30,
+      "slug": "30-con-di-hoc",
+      "pillarId": "tinh-yeu-gia-dinh",
+      "deck": "Đồng hành cùng con tuổi đi học từ xử trí cấp cứu trong ngày, giữ mắt sáng đến kỷ luật không đòn roi.",
+      "highlights": [
+        "Đau cấp cứu đưa đi viện ngay; báo trường bằng văn bản khi con bị bắt nạt.",
+        "Cho con ra ngoài trời mỗi ngày ngừa cận thị và trám bít răng hàm vừa mọc.",
+        "Không đánh mắng con, dạy vùng riêng tư và gọi tổng đài 111 khi cần hỗ trợ."
+      ],
+      "quickWinIds": [
+        "entry-day-con-thi-dung-danh-cung-dung-mang-con-la-dot-tre",
+        "entry-cho-tre-ra-ngoai-troi-moi-ngay-them-40-phut-moi-ngay"
+      ]
+    },
+    "31-sau-18-tuoi-co-may-duong": {
+      "num": 31,
+      "slug": "31-sau-18-tuoi-co-may-duong",
+      "pillarId": "nang-luong-thoi-gian",
+      "deck": "Nắm rõ ngưỡng tuổi, thủ tục và quyền lợi theo văn bản luật Việt Nam cho những ngã rẽ quan trọng sau tuổi 18.",
+      "highlights": [
+        "Tuổi đăng ký nghĩa vụ quân sự là 17, gọi nhập ngũ từ 18 đến hết 25.",
+        "Vào biên chế nhà nước qua thi, xét tuyển; không có suất chờ đủ năm tự vào.",
+        "Bằng tại chức do cơ sở được phép cấp có giá trị pháp lý ngang bằng chính quy."
+      ],
+      "quickWinIds": [
+        "entry-bay-con-duong-sau-tuoi-18-moi-duong-co-mot-nguong-tuoi",
+        "entry-vao-khu-vuc-nha-nuoc-co-bon-cua-va-khong-co-cua"
+      ]
+    },
+    "32-di-du-hoc": {
+      "num": 32,
+      "slug": "32-di-du-hoc",
+      "pillarId": "phap-luat-an-toan",
+      "deck": "Những quy định then chốt cần kiểm trước khi đóng tiền du học và trong thời gian giữ tư cách cư trú tại nước ngoài.",
+      "highlights": [
+        "Hỏi số giấy phép tư vấn du học và giữ chứng từ chuyển tiền qua ngân hàng.",
+        "Làm thêm quá giờ quy định ở Mỹ, Canada, Anh hay Úc đều vi phạm điều kiện visa.",
+        "Ở Mỹ, đổi chỗ ở phải báo cơ quan di trú trong vòng 10 ngày."
+      ],
+      "quickWinIds": [
+        "entry-my-doi-cho-o-thi-bao-co-quan-di-tru-trong-10",
+        "entry-truoc-khi-dong-tien-hoi-so-giay-phep-tu-van-du-hoc"
+      ]
+    },
+    "33-sau-khi-khuyet-tat": {
+      "num": 33,
+      "slug": "33-sau-khi-khuyet-tat",
+      "pillarId": "khan-cap-bien-co",
+      "deck": "Hướng dẫn cấp cứu, bảo vệ người chăm sóc và thủ tục giấy tờ quyền lợi cho người sau khi bị khuyết tật.",
+      "highlights": [
+        "Tổn thương tủy sống đột ngột đau đầu, vã mồ hôi: cho ngồi dậy, gọi 115 ngay.",
+        "Theo dõi sát nguy cơ tự tử trong mười năm đầu sau tổn thương tủy sống.",
+        "Giấy xác nhận khuyết tật do xã cấp, nhưng từng quyền lợi trợ cấp phải xin riêng."
+      ],
+      "quickWinIds": [
+        "entry-nhung-nam-dau-sau-ton-thuong-tuy-song-la-quang-nguy-hiem",
+        "entry-ton-thuong-tuy-song-ma-dot-ngot-dau-dau-du-doi-va"
+      ]
+    },
+    "34-thuoc-trong-nha": {
+      "num": 34,
+      "slug": "34-thuoc-trong-nha",
+      "pillarId": "suc-khoe-tuoi-tho",
+      "deck": "Cách nhận diện hoạt chất trùng lặp, dùng thuốc hạ sốt an toàn và tránh tai biến thuốc không cần đơn ngay tại nhà.",
+      "highlights": [
+        "Đọc kỹ thành phần trước khi uống để tránh cộng dồn hai hộp thuốc cùng chứa paracetamol.",
+        "Không dùng aspirin, nimesulide hay metamizole hạ sốt cho trẻ; đong sirô bằng ống có trong hộp.",
+        "Cảm thường không cần kháng sinh, và kháng sinh chỉ được bán lẻ khi có đơn thuốc."
+      ],
+      "quickWinIds": [
+        "entry-nguoi-tren-60-tuoi-tung-xuat-huyet-da-day-dang-uong-thuoc",
+        "entry-cam-thuong-khong-can-khang-sinh-va-khang-sinh-chi-duoc-ban"
+      ]
+    },
+    "35-bao-lu-nang-nong-va-muoi": {
+      "num": 35,
+      "slug": "35-bao-lu-nang-nong-va-muoi",
+      "pillarId": "khan-cap-bien-co",
+      "deck": "Việc cần làm trong vài phút quyết định khi đối mặt bão, ngập điện, sạt lở, sốt xuất huyết và cúm gia cầm.",
+      "highlights": [
+        "Khi nước sắp vào nhà, rút phích cắm và cúp cầu dao tổng, tránh xa cột điện.",
+        "Sốt xuất huyết hết sốt ở ngày 3 đến 7 vẫn có thể vào giai đoạn nguy kịch.",
+        "Mỗi tuần thau rửa, đậy kín vật chứa nước đọng để muỗi vằn không có chỗ đẻ."
+      ],
+      "quickWinIds": [
+        "entry-sot-xuat-huyet-het-sot-o-ngay-3-den-7-chua-phai",
+        "entry-nha-hoac-duong-ngap-nuoc-rut-phich-cup-cau-dao-tong-tranh"
+      ]
+    },
+    "36-xe-may-va-duong-pho": {
+      "num": 36,
+      "slug": "36-xe-may-va-duong-pho",
+      "pillarId": "khan-cap-bien-co",
+      "deck": "Những quy định mới về hạng bằng lái, trừ 12 điểm, chở người và mức phạt tiền người đi xe máy hay nhầm.",
+      "highlights": [
+        "Bằng lái có 12 điểm và không bị xóa điểm trừ khi đổi hoặc cấp lại.",
+        "Chạy lên vỉa hè, đi ngược chiều, vượt đèn đỏ bị phạt 4 đến 6 triệu đồng.",
+        "Bằng A1 mới và A1 cấp trước 01/01/2025 có giới hạn dung tích xe khác nhau."
+      ],
+      "quickWinIds": [
+        "entry-chay-len-via-he-di-nguoc-chieu-duong-mot-chieu-vuot-den",
+        "entry-xe-may-chi-duoc-cho-mot-nguoi-cho-hai-nguoi-khi-do"
+      ]
+    }
+  },
+  "essays": {
+    "phap-luat-viet-nam": {
+      "slug": "phap-luat-viet-nam",
+      "deck": "Hướng dẫn cách tra cứu quy định pháp luật Việt Nam theo tình huống thực tế và đối chiếu văn bản còn hiệu lực.",
+      "tag": "Pháp luật VN"
+    },
+    "bi-sa-thai-lam-gi-truoc": {
+      "slug": "bi-sa-thai-lam-gi-truoc",
+      "deck": "Danh sách việc cần làm theo từng mốc thời gian khi bị sa thải, kèm đối chiếu Bộ luật Lao động Việt Nam.",
+      "tag": "Tài chính & Việc làm"
+    },
+    "do-khan-cap-trong-nha": {
+      "slug": "do-khan-cap-trong-nha",
+      "deck": "Danh mục vật tư khẩn cấp cần dự trữ trong nhà, cách bố trí bộ phòng cháy, túi sơ cứu và lịch kiểm tra.",
+      "tag": "An toàn khẩn cấp"
+    },
+    "dong-ho-sinh-hoc-va-ca-dem": {
+      "slug": "dong-ho-sinh-hoc-va-ca-dem",
+      "deck": "Giải thích cơ chế đồng hồ sinh học trong não, lý do làm ca đêm gây lệch nhịp và cách dời bữa ăn giảm hại.",
+      "tag": "Sức khỏe"
+    },
+    "gap-nguoi-la-gap-nan-co-nen-dung": {
+      "slug": "gap-nguoi-la-gap-nan-co-nen-dung",
+      "deck": "Phân tích các chi phí, rủi ro pháp lý và những việc cần làm để tự bảo vệ khi dừng lại giúp người gặp nạn.",
+      "tag": "An toàn khẩn cấp"
+    },
+    "ket-hon-co-dang-khong": {
+      "slug": "ket-hon-co-dang-khong",
+      "deck": "Tách câu hỏi kết hôn thành năm khoản rõ ràng về sức khỏe, thời gian, tiền bạc, pháp lý và chất lượng quan hệ.",
+      "tag": "Gia đình"
+    },
+    "lam-nen-tang-can-giay-phep-gi": {
+      "slug": "lam-nen-tang-can-giay-phep-gi",
+      "deck": "Bảng đối chiếu loại hình dịch vụ, giấy phép bắt buộc, nghĩa vụ vận hành và cách chọn máy chủ khi xây dựng nền tảng.",
+      "tag": "Kinh doanh số"
+    },
+    "moi-chan-doan-benh-man-tinh": {
+      "slug": "moi-chan-doan-benh-man-tinh",
+      "deck": "Lộ trình hành động theo từng giai đoạn cho người mới chẩn đoán tăng huyết áp, tiểu đường, mỡ máu cao hay gút.",
+      "tag": "Sức khỏe"
+    },
+    "truoc-khi-doi-viec-doi-thanh-pho": {
+      "slug": "truoc-khi-doi-viec-doi-thanh-pho",
+      "deck": "Bốn bài toán sức khỏe, quan hệ, thời gian, tiền bạc và trình tự thủ tục bảo hiểm cần tính trước khi chuyển chỗ làm.",
+      "tag": "Tài chính & Việc làm"
+    },
+    "viec-can-lam-truoc-sau-khi-sinh": {
+      "slug": "viec-can-lam-truoc-sau-khi-sinh",
+      "deck": "Danh sách việc cần làm theo trình tự thời gian từ lúc chuẩn bị mang thai, đi sinh cho đến khi con tròn một tuổi.",
+      "tag": "Gia đình"
+    }
+  }
+}

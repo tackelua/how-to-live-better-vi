@@ -1,0 +1,22 @@
+{
+  "name": "how-to-live-better-vi",
+  "version": "1.0.0",
+  "description": "Cẩm nang Sống Đáng Giá (HowToLiveBetter tiếng Việt) — 36 chương Việt hóa, 10 chuyên đề dài, tự kiểm tra và tìm kiếm không dấu.",
+  "type": "module",
+  "scripts": {
+    "sync": "node scripts/sync-content.mjs",
+    "merge:editorial": "node scripts/merge-editorial.mjs",
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^5.18.2",
+    "gsap": "^3.15.1",
+    "marked": "^15.0.12",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3"
+  }
+}

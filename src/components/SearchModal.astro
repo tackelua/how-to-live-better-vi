@@ -1,0 +1,243 @@
+---
+import { withBase } from '@/lib/paths';
+---
+
+<div
+  id="search-modal"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="search-modal-label"
+  hidden
+  class="fixed inset-0 z-50 flex items-start justify-center bg-black/50 p-4 pt-12 sm:pt-20 backdrop-blur-[2px]"
+>
+  <div class="w-full max-w-2xl overflow-hidden rounded-xl border border-[var(--border-strong)] bg-[var(--surface)] shadow-2xl">
+    <div class="flex items-center gap-3 border-b border-[var(--border)] px-4 py-3">
+      <svg class="h-5 w-5 shrink-0 text-[var(--ink-muted)]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="11" cy="11" r="7" />
+        <path d="m20 20-3.5-3.5" />
+      </svg>
+      <label id="search-modal-label" for="search-input" class="sr-only">Tìm kiếm lời khuyên, chương, hoặc chuyên đề</label>
+      <input
+        id="search-input"
+        type="search"
+        autocomplete="off"
+        placeholder="Tìm mọi lời khuyên (gõ không dấu vẫn ra, vd: thue nha, huyet ap, sa thai)..."
+        class="w-full bg-transparent text-base text-[var(--ink)] placeholder:text-[var(--ink-muted)] focus:outline-none"
+      />
+      <button
+        type="button"
+        id="search-close-btn"
+        aria-label="Đóng tìm kiếm"
+        class="rounded border border-[var(--border)] px-2 py-1 font-mono-num text-xs text-[var(--ink-muted)] hover:text-[var(--ink)] cursor-pointer"
+      >
+        ESC
+      </button>
+    </div>
+
+    <div class="flex flex-wrap items-center gap-1.5 border-b border-[var(--border)] bg-[var(--bg)] px-4 py-2 text-xs">
+      <button type="button" data-search-type="all" class="search-filter-btn rounded-md px-2.5 py-1 font-medium cursor-pointer bg-[var(--accent)] text-[var(--accent-ink)]">Tất cả</button>
+      <button type="button" data-search-type="i" class="search-filter-btn rounded-md px-2.5 py-1 font-medium cursor-pointer text-[var(--ink-secondary)] hover:bg-[var(--surface-muted)]">Lời khuyên</button>
+      <button type="button" data-search-type="c" class="search-filter-btn rounded-md px-2.5 py-1 font-medium cursor-pointer text-[var(--ink-secondary)] hover:bg-[var(--surface-muted)]">Chương</button>
+      <button type="button" data-search-type="e" class="search-filter-btn rounded-md px-2.5 py-1 font-medium cursor-pointer text-[var(--ink-secondary)] hover:bg-[var(--surface-muted)]">Chuyên đề dài</button>
+      <span id="search-status" class="ml-auto font-mono-num text-[11px] text-[var(--ink-muted)]"></span>
+    </div>
+
+    <div id="search-results" class="max-h-[60vh] overflow-y-auto divide-y divide-[var(--border)]">
+      <div class="px-4 py-8 text-center text-sm text-[var(--ink-muted)]">
+        Nhập từ khóa để tra cứu ngay trong 785 lời khuyên, 36 chương và 10 bài chuyên đề.
+      </div>
+    </div>
+  </div>
+</div>
+
+<script define:vars={{ searchIndexUrl: withBase('/search-index.json'), basePrefix: withBase('/') }}>
+  function normalizeViClient(str) {
+    return String(str || '')
+      .toLowerCase()
+      .replace(/đ/g, 'd')
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+
+  function joinBase(urlPath) {
+    const cleanBase = basePrefix.endsWith('/') ? basePrefix.slice(0, -1) : basePrefix;
+    return `${cleanBase}${urlPath}`;
+  }
+
+  function initSearchModal() {
+    const modal = document.getElementById('search-modal');
+    const input = document.getElementById('search-input');
+    const resultsEl = document.getElementById('search-results');
+    const statusEl = document.getElementById('search-status');
+    const closeBtn = document.getElementById('search-close-btn');
+    if (!modal || !input || !resultsEl || !statusEl || !closeBtn) return;
+
+    let indexData = window.__HTLB_SEARCH_INDEX__ || null;
+    let activeType = 'all';
+    let selectedIndex = -1;
+
+    async function ensureIndex() {
+      if (indexData) return indexData;
+      statusEl.textContent = 'Đang tải chỉ mục...';
+      try {
+        const res = await fetch(searchIndexUrl);
+        indexData = await res.json();
+        window.__HTLB_SEARCH_INDEX__ = indexData;
+        statusEl.textContent = `${indexData.length} mục sẵn sàng`;
+      } catch {
+        statusEl.textContent = 'Không tải được dữ liệu tìm kiếm';
+        indexData = [];
+      }
+      return indexData;
+    }
+
+    function openModal() {
+      modal.hidden = false;
+      document.body.style.overflow = 'hidden';
+      ensureIndex().then(() => renderResults());
+      setTimeout(() => input.focus(), 10);
+    }
+
+    function closeModal() {
+      modal.hidden = true;
+      document.body.style.overflow = '';
+    }
+
+    function escapeHtml(s) {
+      return String(s).replace(/[&<>"]/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]));
+    }
+
+    function renderResults() {
+      if (!indexData) return;
+      const qRaw = input.value.trim();
+      const q = normalizeViClient(qRaw);
+      const tokens = q ? q.split(' ').filter(Boolean) : [];
+
+      let list = indexData.filter((item) => activeType === 'all' || item.t === activeType);
+
+      if (tokens.length > 0) {
+        list = list.filter((item) => tokens.every((tok) => item.n.includes(tok)));
+        // Boost title hits
+        list.sort((a, b) => {
+          const aTitle = normalizeViClient(a.title).includes(q) ? 0 : 1;
+          const bTitle = normalizeViClient(b.title).includes(q) ? 0 : 1;
+          if (aTitle !== bTitle) return aTitle - bTitle;
+          const order = { c: 0, e: 1, i: 2 };
+          return (order[a.t] ?? 9) - (order[b.t] ?? 9);
+        });
+      } else {
+        list = list.slice(0, 14);
+      }
+
+      const shown = list.slice(0, 30);
+      statusEl.textContent = tokens.length ? `${list.length} kết quả` : 'Gợi ý nhanh';
+
+      if (shown.length === 0) {
+        resultsEl.innerHTML = `<div class="px-4 py-8 text-center text-sm text-[var(--ink-muted)]">Không tìm thấy mục nào khớp với “${escapeHtml(qRaw)}”. Thử từ khóa ngắn hơn (vd: <em>bảo hiểm</em>, <em>ngủ</em>, <em>thuê nhà</em>).</div>`;
+        selectedIndex = -1;
+        return;
+      }
+
+      resultsEl.innerHTML = shown
+        .map((item, idx) => {
+          const badge = item.t === 'c' ? 'Chương' : item.t === 'e' ? 'Chuyên đề' : 'Mục';
+          const href = joinBase(item.url);
+          return `
+            <a href="${escapeHtml(href)}" data-search-row data-idx="${idx}" class="block px-4 py-3 no-underline transition-colors hover:bg-[var(--surface-muted)] focus:bg-[var(--surface-muted)]">
+              <div class="flex items-baseline justify-between gap-3">
+                <span class="font-medium text-sm text-[var(--ink)]">${escapeHtml(item.title)}</span>
+                <span class="shrink-0 font-mono-num text-[11px] text-[var(--ink-muted)]">${escapeHtml(badge)} · ${escapeHtml(item.sub)}</span>
+              </div>
+              ${item.plain ? `<p class="mt-1 text-xs text-[var(--ink-secondary)] line-clamp-2">${escapeHtml(item.plain)}</p>` : ''}
+            </a>
+          `;
+        })
+        .join('');
+
+      selectedIndex = -1;
+      resultsEl.querySelectorAll('a[data-search-row]').forEach((a) => {
+        a.addEventListener('click', () => closeModal());
+      });
+    }
+
+    document.querySelectorAll('[data-open-search]').forEach((btn) => {
+      btn.onclick = openModal;
+    });
+
+    closeBtn.onclick = closeModal;
+    modal.onclick = (e) => {
+      if (e.target === modal) closeModal();
+    };
+
+    input.oninput = () => renderResults();
+
+    document.querySelectorAll('.search-filter-btn').forEach((btn) => {
+      btn.onclick = () => {
+        activeType = btn.dataset.searchType || 'all';
+        document.querySelectorAll('.search-filter-btn').forEach((b) => {
+          const isAct = b === btn;
+          b.className = `search-filter-btn rounded-md px-2.5 py-1 font-medium cursor-pointer ${
+            isAct ? 'bg-[var(--accent)] text-[var(--accent-ink)]' : 'text-[var(--ink-secondary)] hover:bg-[var(--surface-muted)]'
+          }`;
+        });
+        renderResults();
+      };
+    });
+
+    input.onkeydown = (e) => {
+      const rows = Array.from(resultsEl.querySelectorAll('a[data-search-row]'));
+      if (e.key === 'ArrowDown') {
+        e.preventDefault();
+        selectedIndex = Math.min(rows.length - 1, selectedIndex + 1);
+        rows[selectedIndex]?.focus();
+      } else if (e.key === 'Enter' && selectedIndex === -1 && rows[0]) {
+        e.preventDefault();
+        rows[0].click();
+      }
+    };
+
+    resultsEl.onkeydown = (e) => {
+      const rows = Array.from(resultsEl.querySelectorAll('a[data-search-row]'));
+      if (e.key === 'ArrowDown') {
+        e.preventDefault();
+        selectedIndex = Math.min(rows.length - 1, selectedIndex + 1);
+        rows[selectedIndex]?.focus();
+      } else if (e.key === 'ArrowUp') {
+        e.preventDefault();
+        if (selectedIndex <= 0) {
+          selectedIndex = -1;
+          input.focus();
+        } else {
+          selectedIndex -= 1;
+          rows[selectedIndex]?.focus();
+        }
+      }
+    };
+
+    if (!window.__HTLB_SEARCH_KEYDOWN__) {
+      window.__HTLB_SEARCH_KEYDOWN__ = true;
+      document.addEventListener('keydown', (e) => {
+        if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+          e.preventDefault();
+          const m = document.getElementById('search-modal');
+          if (m?.hidden) {
+            document.querySelector('[data-open-search]')?.click();
+          } else if (m) {
+            m.hidden = true;
+            document.body.style.overflow = '';
+          }
+        } else if (e.key === 'Escape') {
+          const m = document.getElementById('search-modal');
+          if (m && !m.hidden) {
+            m.hidden = true;
+            document.body.style.overflow = '';
+          }
+        }
+      });
+    }
+  }
+
+  document.addEventListener('astro:page-load', initSearchModal);
+</script>

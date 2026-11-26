@@ -1,0 +1,50 @@
+[
+  {
+    "id": "suc-khoe-tuoi-tho",
+    "order": 1,
+    "name": "Thân Thể & Tuổi Thọ",
+    "shortName": "Sức khỏe",
+    "description": "Phòng ngừa tai nạn, tầm soát sớm, thói quen ăn ngủ vận động, thuốc men và chăm sóc khi mắc bệnh mạn tính.",
+    "chapters": [1, 2, 16, 24, 28, 34]
+  },
+  {
+    "id": "nang-luong-thoi-gian",
+    "order": 2,
+    "name": "Năng Lượng, Thời Gian & Học Hỏi",
+    "shortName": "Thời gian",
+    "description": "Giữ tỉnh táo tinh thần, cắt bỏ những thứ vô ích, nghỉ ngơi đúng cách và chọn kỹ năng đáng đầu tư.",
+    "chapters": [3, 4, 6, 22, 23, 31]
+  },
+  {
+    "id": "tien-bac-su-nghiep",
+    "order": 3,
+    "name": "Tiền Bạc, Nhà Cửa & Sự Nghiệp",
+    "shortName": "Tài chính",
+    "description": "Tránh tiêu tiền oan, ứng phó khi túng thiếu, thuê mua nhà, kinh doanh nhỏ, hợp đồng lao động và xây nền tảng.",
+    "chapters": [5, 7, 12, 15, 19, 26]
+  },
+  {
+    "id": "phap-luat-an-toan",
+    "order": 4,
+    "name": "Pháp Luật, An Toàn & Số Hóa",
+    "shortName": "Pháp luật",
+    "description": "Những vạch đỏ pháp lý người thường và người làm kỹ thuật hay vướng, bảo mật tài khoản, xuất cảnh và du học.",
+    "chapters": [8, 9, 11, 14, 21, 32]
+  },
+  {
+    "id": "tinh-yeu-gia-dinh",
+    "order": 5,
+    "name": "Tình Yêu, Gia Đình & Thế Hệ Sau",
+    "shortName": "Gia đình",
+    "description": "Yêu đương, kết hôn, mang thai, nuôi dạy trẻ từ sơ sinh tới đi học và đồng hành cùng người cao tuổi trong nhà.",
+    "chapters": [10, 17, 18, 20, 27, 30]
+  },
+  {
+    "id": "khan-cap-bien-co",
+    "order": 6,
+    "name": "Khẩn Cấp, Biến Cố & Bối Cảnh Việt Nam",
+    "shortName": "Khẩn cấp & VN",
+    "description": "Sơ cứu sinh tử, phục hồi sau biến cố lớn, hậu sự, bão lũ nắng nóng và an toàn giao thông xe máy tại Việt Nam.",
+    "chapters": [13, 25, 29, 33, 35, 36]
+  }
+]

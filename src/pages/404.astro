@@ -1,0 +1,31 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { withBase } from '@/lib/paths';
+---
+
+<BaseLayout title="Không tìm thấy trang · Sống Đáng Giá">
+  <div class="mx-auto max-w-2xl px-4 py-24 text-center sm:px-6">
+    <p class="font-mono-num text-sm text-[var(--ink-muted)]">404</p>
+    <h1 class="mt-3 font-display text-3xl sm:text-4xl font-semibold text-[var(--ink)]">
+      Trang bạn tìm không tồn tại
+    </h1>
+    <p class="mt-4 text-[var(--ink-secondary)]">
+      Liên kết có thể đã thay đổi hoặc nhập sai đường dẫn. Bạn có thể quay về mục lục chính hoặc dùng tìm kiếm nhanh để tra trực tiếp lời khuyên cần tìm.
+    </p>
+    <div class="mt-8 flex flex-wrap items-center justify-center gap-3">
+      <a
+        href={withBase('/')}
+        class="rounded-lg bg-[var(--accent)] px-4 py-2.5 text-sm font-medium text-[var(--accent-ink)] no-underline hover:bg-[var(--accent-hover)]"
+      >
+        Về trang chủ
+      </a>
+      <button
+        type="button"
+        data-open-search
+        class="rounded-lg border border-[var(--border-strong)] bg-[var(--surface)] px-4 py-2.5 text-sm font-medium text-[var(--ink)] cursor-pointer hover:border-[var(--accent)]"
+      >
+        Mở tìm kiếm (⌘K)
+      </button>
+    </div>
+  </div>
+</BaseLayout>
